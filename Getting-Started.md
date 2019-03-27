@@ -10,7 +10,7 @@ To reposition your displays, open the `/hekili` interface.  You can move the con
 
 ![Default Hekili Layout w/ Configuration Screen open](https://i.imgur.com/AN9BfaX.png)
 
-You can also adjust positioning, number of icons, size, spacing, keybindings, borders, visibility, and glow effects in the **Displays** section.  Each display (Primary, AOE, Defensives, Interrupts) can be configured independently.
+You can also adjust positioning, number of icons, size, spacing, keybindings, borders, visibility, and glow effects in the **Displays** section.  Each display (Primary, AOE, Defensives, Interrupts) can be configured independently.  The Notification panel has its own settings, and is where notification text appears when you toggle a feature on or off.
 
 ### Toggles:  Display Mode
 The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  However, sometimes you may want to see both single-target and AOE recommendations.  This can be controlled with the **Display Mode** toggle, which is `ALT-SHIFT-N` by default.  This setting is found in `/hekili` > Toggles.
