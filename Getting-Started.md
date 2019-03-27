@@ -1,30 +1,40 @@
 After following the [linked instructions](https://github.com/Hekili/hekili/wiki#installing) to install Hekili, start (or restart) your WoW client.  Upon starting WoW and entering the game on a supported specialization, you will be able to see a panel of four icons -- this is the addon's default layout.
 
+## Bare Essentials
 ![Default Hekili Layout](https://camo.githubusercontent.com/2e0aa4c2558ee1b59a20085a5a0f2ee790cdac98/68747470733a2f2f692e696d6775722e636f6d2f644d59545446762e706e67)
 
 In the display above, the addon is recommending your next four abilities in combat.  In the case of this Enhancement Shaman, that is Lightning Shield, Rockbiter, Flametongue, and Sundering.
 
-## Toggles
-The addon has a system that allows you to enable or disable certain types of recommendations in combat.  For example, the **Cooldowns** toggle lets you turn off recommendations for your big damage cooldowns until you toggle them back on.  This is useful because sometimes you are saving cooldowns for a specific phase of a boss fight, or you may simply wish to manage cooldown usage on your own.
+### Positioning
+To reposition your displays, open the `/hekili` interface.  You can move the configuration interface out of the way and click and drag the displays where you want them on your screen.
 
-The default toggle for **Cooldowns** is `ALT+SHIFT+R`.  When you press the toggle, you will see text stating `Cooldowns: ON` or `Cooldowns: OFF`.
+![Default Hekili Layout w/ Configuration Screen open](https://i.imgur.com/AN9BfaX.png)
 
-Toggles can be changed via `/hekili` in the **Toggles** section.
+You can also adjust positioning, number of icons, size, spacing, keybindings, borders, visibility, and glow effects in the **Displays** section.  Each display (Primary, AOE, Defensives, Interrupts) can be configured independently.
+
+### Toggles:  Display Mode
+The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  However, sometimes you may want to see both single-target and AOE recommendations.  This can be controlled with the **Display Mode** toggle, which is `ALT-SHIFT-N` by default.  This setting is found in `/hekili` > Toggles.
+
+The Display Mode toggle has two components.  Setting **Modes** lets you choose which display modes are used when pressing your keybinding.  The default is `Auto vs. Single`.
+
+Single Display Modes:
+* Auto vs. Single:  This switches between **Automatic**, the default, and **Single**, which causes the Primary display to show single-target recommendations, ignoring any detected enemies.
+* Single vs. AOE:  This switches between **Single** and **AOE**, leting you manually control whether the addon should show you single-target recommendations or AOE recommendations inside the Primary display.  The AOE display is unused in this scenario.
+
+Dual Display Modes:
+* Auto vs. Dual:  This switches between **Automatic**, the default, and **Dual**, which shows single-target recommendations and multi-target recommendations in the AOE display.
+* Reactive AOE:  This effectively disables the toggle feature.  The Primary display will show single-target recommendations, and if/when more enemies are detected, the AOE display will appear with multi-target recommendations.
+
+### Toggles:  Cooldowns, Interrupts, Potions, and Defensives
+By default, the addon does not show your damage cooldowns, interrupts, potions, or defensive abilities.  You can use a keybinding to toggle these on/off.  The defaults are:
+
+* Cooldowns: `ALT-SHIFT-R`
+* Interrupts: `ALT-SHIFT-I`
+* Defensives: `ALT-SHIFT-T`
+* Potions:  `NOT BOUND`
+
+When a toggle is turned off, any abilities in that category will be disabled.  For example, the **Cooldowns** toggle lets you turn off recommendations for your big damage cooldowns until you toggle them back on.  This is useful because sometimes you are saving cooldowns for a specific phase of a boss fight, or you may simply wish to manage cooldown usage on your own.
+
+For **Interrupts** and **Defensives**, you can check **Show Separately** on the `/hekili` > **Toggles** section in order to have those recommendations appear in their own displays rather than mixed into the Primary or AOE displays.
 
 ![Toggles section of Hekili configuration interface.](https://i.imgur.com/RpVPPbd.png)
-
-The key toggles to be aware of when first using the addon are **Cooldowns**, **Defensives** (for tanks), **Interrupts**, **Potions**, and **Display Mode**.
-
-### Cooldowns
-Cooldowns refer to your damage cooldowns that you will use during key phases of fights.  In general, if a damage ability has a cooldown larger than 60 seconds (and no cooldown reduction effects impacting that ability), it will be treated as a cooldown and will be subject to this toggle.  You can also manually adjust whether an ability is a cooldown via `/hekili` > **Abilities** (or **Gear and Trinkets**).
-
-When Cooldowns are toggled **OFF**, any ability linked to this toggle will not be available for recommendation.  Additionally, the addon will act as though the ability is on cooldown for its full cooldown duration.
-
-### Defensives
-Tanking specializations have active mitigation abilities that are important to use for survival purposes.  If Defensives are toggled **ON**, the addon will recommend these reactively (with consideration for things like incoming damage received and whether other defensive buffs are active).
-
-You can also specify whether you'd like your defensive abilities to **Show Separately**, in the Defensives display.
-
-![All displays shown, with Defensives and Interrupts blank.](https://i.imgur.com/I4avWYy.png)
-
-Enabling **Show Defensives** with **Show Separately** will make defensive abilities appear in the leftmost Defensive display (which can be moved independently of other displays), if and when a defensive ability is recommended.
