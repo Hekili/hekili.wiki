@@ -15,6 +15,6 @@ Hekili is a priority helper addon for **World of Warcraft**.  For the **Battle f
 * Warlocks:  Affliction, Demonology, Destruction
 * Warriors:  Arms, Fury, Protection\*
 
-\* - Tanking specializations are primarily DPS focused, but will recommend defensive/mitigation abilities *reactively*.  Tanks should always exercise careful *proactive* judgment with regard to their active mitigation and defensive cooldowns.
+\* Tanking specializations are primarily DPS focused, but will recommend defensive/mitigation abilities *reactively*.  Tanks should always exercise careful *proactive* judgment with regard to their active mitigation and defensive cooldowns.
 
-\*\* - Fire Mages, because of the complexities of casting-while-casting and reacting to critical strikes, are under continuous development.
+\*\* Fire Mages, because of the complexities of casting-while-casting and reacting to critical strikes, are under continuous development.
