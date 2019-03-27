@@ -1,6 +1,12 @@
 Welcome to the [Hekili](https://curseforge.com/wow/addons/hekili) wiki.
 
-Hekili is a priority helper addon for **World of Warcraft**.  For the **Battle for Azeroth** expansion, the following classes and specializations are supported.
+Hekili is a priority helper addon for **World of Warcraft**.  
+
+# Installing
+The addon must be installed in your `World of Warcraft\_retail_\AddOns` folder.  You can download the addon from [Curse](https://curseforge.com/wow/addons/hekili), [WoW Interface](https://www.wowinterface.com/downloads/info24608-Hekili-PriorityHelperforBattleforAzeroth.html), or from the [Releases](https://github.com/Hekili/hekili/releases) section on GitHub.
+
+# Specializations
+The addon is designed to support tanking and DPS specializations.  DPS priorities for healer specializations may be supported at a later date.  As of **27 March 2019**, the following classes and specializations are supported.
 
 * Death Knights:  Blood\*, Frost, Unholy
 * Demon Hunters:  Havoc, Vengeance\*
