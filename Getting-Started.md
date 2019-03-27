@@ -17,11 +17,11 @@ The addon's default mode is to show you the Primary display, which will automati
 
 The Display Mode toggle has two components.  Setting **Modes** lets you choose which display modes are used when pressing your keybinding.  The default is `Auto vs. Single`.
 
-Single Display Modes:
+**Single Display Modes**
 * Auto vs. Single:  This switches between **Automatic**, the default, and **Single**, which causes the Primary display to show single-target recommendations, ignoring any detected enemies.
 * Single vs. AOE:  This switches between **Single** and **AOE**, leting you manually control whether the addon should show you single-target recommendations or AOE recommendations inside the Primary display.  The AOE display is unused in this scenario.
 
-Dual Display Modes:
+**Dual Display Modes**
 * Auto vs. Dual:  This switches between **Automatic**, the default, and **Dual**, which shows single-target recommendations and multi-target recommendations in the AOE display.
 * Reactive AOE:  This effectively disables the toggle feature.  The Primary display will show single-target recommendations, and if/when more enemies are detected, the AOE display will appear with multi-target recommendations.
 
