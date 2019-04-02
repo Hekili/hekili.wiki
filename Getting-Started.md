@@ -22,7 +22,7 @@ The Display Mode toggle has two components.  Setting **Modes** lets you choose w
 * Single vs. AOE:  This switches between **Single** and **AOE**, leting you manually control whether the addon should show you single-target recommendations or AOE recommendations inside the Primary display.  The AOE display is unused in this scenario.
 
 **Dual Display Modes**
-* Auto vs. Dual:  This switches between **Automatic**, the default, and **Dual**, which shows single-target recommendations and multi-target recommendations in the AOE display.
+* Auto vs. Dual:  This switches between **Automatic**, the default, and **Dual**, which shows single-target recommendations in the Primary display and multi-target recommendations in the AOE display.
 * Reactive AOE:  This effectively disables the toggle feature.  The Primary display will show single-target recommendations, and if/when more enemies are detected, the AOE display will appear with multi-target recommendations.
 
 ### Toggles:  Cooldowns, Interrupts, Potions, and Defensives
