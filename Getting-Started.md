@@ -13,19 +13,17 @@ To reposition your displays, open the `/hekili` interface.  You can move the con
 You can also adjust positioning, number of icons, size, spacing, keybindings, borders, visibility, and glow effects in the **Displays** section.  Each display (Primary, AOE, Defensives, Interrupts) can be configured independently.  The Notification panel has its own settings, and is where notification text appears when you toggle a feature on or off.
 
 ### Toggles:  Display Mode
-The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  This is called "Automatic" mode and it generally works for most people.  However, sometimes you may want single-target recommendations despite there being multiple enemies, or you might want multi-target recommendations even before multiple enemies have been detected.  You can tell the addon what you want it to show you using the **Display Mode** toggle, which is `ALT-SHIFT-N` by default.  This setting is found in `/hekili` > Toggles.
+The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  This is called "Automatic" mode and it generally works for most people.  However, sometimes you may want single-target recommendations despite there being multiple enemies, or you might want multi-target recommendations even before multiple enemies have been detected.  You can tell the addon what you want it to show you using the **Mode** toggle, which is `ALT-SHIFT-N` by default.  This setting is found in `/hekili` > Toggles.
 
+![Display Modes](https://i.imgur.com/6L7VyTS.png)
 
+The Display Mode toggle has two components.  You have the toggle keybind to cycle through the modes you like to use, and a series of checkboxes to identify your preferred modes.
 
-The Display Mode toggle has two components.  Setting **Modes** lets you choose which display modes are used when pressing your keybinding.  The default is `Auto vs. Single`.
-
-**Single Display Modes**
-* Auto vs. Single:  This switches between **Automatic**, the default, and **Single**, which causes the Primary display to show single-target recommendations, ignoring any detected enemies.
-* Single vs. AOE:  This switches between **Single** and **AOE**, leting you manually control whether the addon should show you single-target recommendations or AOE recommendations inside the Primary display.  The AOE display is unused in this scenario.
-
-**Dual Display Modes**
-* Auto vs. Dual:  This switches between **Automatic**, the default, and **Dual**, which shows single-target recommendations in the Primary display and multi-target recommendations in the AOE display.
-* Reactive AOE:  This effectively disables the toggle feature.  The Primary display will show single-target recommendations, and if/when more enemies are detected, the AOE display will appear with multi-target recommendations.
+* Automatic is the default, as described above.
+* Single-Target will cause the Primary display to act as though there is only 1 target, even if multiple are detected.  This mode is useful if a boss has a bunch of adds that you can ignore while you focus on burning down your target.
+* AOE (Multi-Target) will cause the Primary display to act as though there are multiple targets, even if only one was detected.  This can be useful when playing a ranged specialization and there are distant targets that you have not yet injured.
+* Fixed Dual Display will cause the addon to show both the Primary display and the AOE display at all times.  The Primary display provides single-target recommendations, while the AOE display provides multi-target recommendations.
+* Reactive Dual Display will cause the addon to show single-target recommendations in the Primary display.  When additional targets are detected, the AOE display will also appear to provide multi-target recommendations.
 
 ### Toggles:  Cooldowns, Interrupts, Potions, and Defensives
 By default, the addon does not show your damage cooldowns, interrupts, potions, or defensive abilities.  You can use a keybinding to toggle these on/off.  The defaults are:
