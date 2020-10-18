@@ -3,7 +3,7 @@ Hekili is a priority helper addon for **World of Warcraft**.
 ![Default Hekili Layout](https://i.imgur.com/dMYTTFv.png)
 
 ## Installing
-The addon must be installed in your `World of Warcraft\_retail_\AddOns` folder.  You can download the addon from [Curse](https://curseforge.com/wow/addons/hekili), [WoW Interface](https://www.wowinterface.com/downloads/info24608-Hekili-PriorityHelperforBattleforAzeroth.html), or from the [Releases](https://github.com/Hekili/hekili/releases) section on GitHub.
+The addon must be installed in your `World of Warcraft\_retail_\Interface\AddOns` folder.  You can download the addon from [Curse](https://curseforge.com/wow/addons/hekili), [WoW Interface](https://www.wowinterface.com/downloads/info24608-Hekili-PriorityHelperforBattleforAzeroth.html), or from the [Releases](https://github.com/Hekili/hekili/releases) section on GitHub.
 
 For more details on what you should know when first using the addon, see [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started).
 
