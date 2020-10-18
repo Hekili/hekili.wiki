@@ -8,7 +8,7 @@ The addon must be installed in your `World of Warcraft\_retail_\AddOns` folder. 
 For more details on what you should know when first using the addon, see [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started).
 
 ## Specializations
-The addon is designed to support tanking and DPS specializations.  DPS priorities for healer specializations may be supported at a later date.  As of **February 2020**, the following classes and specializations are supported.
+The addon is designed to support tanking and DPS specializations.  DPS priorities for healer specializations may be supported at a later date.
 
 * Death Knights:  Blood\*, Frost, Unholy
 * Demon Hunters:  Havoc, Vengeance\*
