@@ -62,4 +62,4 @@ There are a few other fields here you can interact with.  **Caption**, if your D
 
 ![A screenshot of Hekili, with Regrowth recommended.  The player is at 66.7% health and Predatory Swiftness is up.](https://i.imgur.com/pk1ZtTm.png)
 
-In the screenshot above, I have paused the addon while Regrowth is recommended in the first recommendation slow.  (The default **Pause** keybind is **ALT-SHIFT-P**.)  While paused, I can mouseover and see why the recommendations I'm shown have been shown.
+In the screenshot above, I have paused the addon while Regrowth is recommended in the first recommendation slot.  (The default **Pause** keybind is **ALT-SHIFT-P**.)  While paused, I can mouseover and see why the recommendations I'm shown have been shown.
