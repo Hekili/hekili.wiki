@@ -109,7 +109,7 @@ Windwalker is one of my favorite specializations and always works well.  Over th
 Protection:  A  
 Retribution:  S
 
-These pink power rangers continue to be easy to model, so their rankings remain unchanged.  The Retribution priority will likely see some continued interation in early Shadowlands -- aligning Seraphim, Final Reckoning, and Execution Sentence in a Patchwerk simulation has proven a bit easier than in-game, so I'll be keeping my eye on it.
+These pink power rangers continue to be easy to model, so their rankings remain unchanged.  The Retribution priority will likely see some continued iteration in early Shadowlands -- aligning Seraphim, Final Reckoning, and Execution Sentence in a Patchwerk simulation has proven a bit easier than in-game, so I'll be keeping my eye on it.
 
 ### Priest
 Shadow:  B
