@@ -27,7 +27,7 @@ B | Guardian, Protection Warrior
 
 ## How They're Ranked
 
-There are several factors that impact these rankings that I've provided.
+There are several factors that impact these rankings.
 
 ### Melee vs. Ranged
 
