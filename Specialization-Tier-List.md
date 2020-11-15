@@ -87,7 +87,7 @@ Survival's big challenge remains that Wildfire Bombs are a ranged cone.  The add
 Beast Mastery and Marksmanship's rankings improved a bit because they have the option of using pet-based target detection now (though many Marksmanship players will opt for Lone Wolf).  Using pet-based target detection with a Blood Beast's Blood Bolt ability (note:  you don't have to use a Blood Beast, you just need to have tamed one to put Blood Bolt on your bar) is pretty phenomenal for Beast Cleave.  Barbed Shot is still a little risky in terms of daisy-chaining your bleeds...  If you know a fight's mechanics is going to force you to move out of range, you might want to refresh early.  Or not.  Play thoughtfully.
 
 ### Mage
-Arcane:  B
+Arcane:  B  
 Fire:  D  
 Frost:  B
 
@@ -130,7 +130,7 @@ Subtlety continues to require some pooling behavior, which can appear a bit misl
 Assassination continues to work well, with snapshots and Exsanguinate modeled as expected.
 
 ### Shaman
-Elemental:  C
+Elemental:  C  
 Enhancement:  S
 
 Elemental could probably even be a B now, as the class theorycrafters have done a great job of cleaning up the overly complicated priority that we saw in Battle for Azeroth.  I'm keeping it at a C for now.
@@ -148,7 +148,7 @@ Multidotting will be further improved in a future update that treats secondary t
 
 ## Warrior
 Arms:  A  
-Fury:  S
+Fury:  S  
 Protection:  B
 
 All melee, all good.  Arms sits at an A (rather than S) because of the long swing times of their two-handers, which makes Rage generation slow and spiky.  It's modeled accurately, but having to sit and wait can sometimes feel incorrect.
