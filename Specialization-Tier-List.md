@@ -1,4 +1,4 @@
-*Note:  Thanks to [@PandaTVoce](https://twitter.com/PandaTVoce/) / [Twitch](http://twitch.tv/pandatv) for supporting the upkeep of this article.
+**Note**:  Thanks to [@PandaTVoce](https://twitter.com/PandaTVoce/) / [Twitch](http://twitch.tv/pandatv) for supporting the upkeep of this article.
 
 ## Which Specializations Work Best with Hekili?
 
