@@ -57,7 +57,7 @@ Both specializations continue to play well with the addon, though Havoc comes pr
 
 Vengeance works well, though the active mitigation mechanics of Vengeance are a little underwhelming.  Remember that priorities can always change over the course of an expansion.
 
-### Death Knights
+### Death Knight
 Blood:  A  
 Frost:  A  
 Unholy:  B
@@ -66,7 +66,7 @@ All DK specializations continue to work well with the addon.  Unholy was held ba
 
 Blood works rather well.  The Ossuary and Bone Shield changes emphasize the need to keep Bone Shield stacks high.  The default priority does a pretty solid job of trying to keep Blood Shield up (i.e., refreshing before it falls off) while reserving RP so you can also Death Strike when you need to recover health or build a bigger shield.
 
-### Druids
+### Druid
 Balance:  B  
 Feral:  S  
 Guardian:  B  
@@ -77,7 +77,7 @@ Balance's revamp is simpler and easier to model, generally.  Stellar Drift seems
 
 Guardian works well, but Guardian is *so boring* that it's hard to rate it highly.  You don't really have fun buttons to push, though that is a subjective judgment.
 
-### Hunters
+### Hunter
 Beast Mastery:  A  
 Marksmanship:  B  
 Survival:  B
