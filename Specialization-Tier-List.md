@@ -154,5 +154,3 @@ Protection:  B
 All melee, all good.  Arms sits at an A (rather than S) because of the long swing times of their two-handers, which makes Rage generation slow and spiky.  It's modeled accurately, but having to sit and wait can sometimes feel incorrect.
 
 Protection continues to work by being cautious about dumping Rage that you might need for mitigation, which keeps it a tier below most other tanks.
-
-### Last Updated:  November 15, 2020
