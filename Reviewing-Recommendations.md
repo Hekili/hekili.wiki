@@ -59,4 +59,62 @@ You can access your snapshots via `/hekili` > **Snapshots**.  In the above scree
 
 For your own review, paste (`CTRL-V`) into your preferred text or document editor.  The snapshot will have details about your character, your gear, your talents, buffs and debuffs, etc., but will also show all the action priority entries that were ruled out before arrive at what it showed.  The content of the snapshot is fairly advanced.  Don't get overwhelmed.  It is critical information for troubleshooting, even if you're not able to interpret on your own.
 
+<details>
+<summary><h3>Example Snapshot (abbreviated)</h3></summary>
+
+```
+Demonology; Primary - Shadow Bolt(0.00), Grimoire: Felguard(1.48), Shadow Bolt(2.58)
+build: Dev-9.2.7 (20220914)
+level: 60 (60)
+class: WARLOCK
+spec: demonology
+
+talents: burning_rush
+    demonic_calling
+    demonic_consumption
+    dreadlash
+    from_the_shadows
+    grimoire_felguard
+    mortal_coil
+
+...details clipped for space... 
+
+New Recommendations for [ Primary ] requested at 12:36:22 ( 588567.08 ); using built-in ( Demonology ) priority.
+*** START OF NEW DISPLAY: Primary ***
+ - Dreadstalkers: 0, 0.00
+ - Vilefiend    : 0, 0.00
+ - Grim Felguard: 0, 0.00
+ - Wild Imps    : 0, 0.00
+ - Malicious Imp: 0, 0.00
+Next Demon Exp. : 0.00
+
+RECOMMENDATION #1 ( Offset: 0.00, GCD: 0.00, Casting: 0.00 ).
+
+    Resources: mana[ 50000.00 / 50000.00 ], soul_shards[ 3.00 / 5.00 ]
+    Checking if I'm casting ( No ) and if it is a channel ( No ).
+    No whitelist.
+    
+    Processing precombat action list [ Demonology - precombat ].
+        
+        Current recommendation was NO ACTION at +10.00s.
+        
+        1.   fel_domination ( precombat - 1 )
+        The action (fel_domination) is usable at (0.00 + 0.00).
+         - the action is ready before the current recommendation (at +0.00 vs. +10.00).
+         - this entry's criteria FAILS: time[0.00] > 0 & ! pet.alive[true]
+        0.01 - true
+        There are 1 recheck events.
+        Recheck #1 ( +0.01 ) NOT MET: time[0.00] > 0 & ! pet.alive[true]
+        Time spent on this action:  0.29ms
+        TimeData:Demonology-precombat-1:fel_domination:0.29:Ability Known, Enabled(0.03):Post-TTR and Essential(0.10):Post Cycle(0.00):Post Usable(0.01):Post Ready/Clash(0.02):Post Stack(0.01):Pre-Script(0.00):Post-Script(0.00):Pre-Recheck(0.06):Post-Recheck Times(0.01):Pre-Recheck Loop(0.00):Recheck Loop Start(0.00):Recheck Post-Usable(0.01):Recheck Post-Stack(0.00):Recheck Post-Script(0.00):Recheck Post-Channel(0.00):Recheck Loop End(0.03):Post Recheck Loop(0.00):Post Recheck(0.00)
+        
+        2.   summon_pet ( precombat - 2 )
+        The action (summon_pet) is unusable at (0.00 + 0.00) because cannot have an existing pet.
+        Time spent on this action:  0.13ms
+        TimeData:Demonology-precombat-2:summon_pet:0.13:Ability Known, Enabled(0.02):Post-TTR and Essential(0.10):Post Cycle(0.00):Post Usable(0.01)
+
+...remainder clipped for space...
+```
+</details>
+
 For reporting issues or sharing with the developer, paste your snapshot(s) into [Pastebin](https://pastebin.org) or a similar service.  When [submitting a ticket](https://github.com/Hekili/hekili/issues), provide the URL of your snapshot in your issue ticket.
