@@ -8,6 +8,4 @@ The addon must be installed in your `World of Warcraft\_retail_\Interface\AddOns
 For more details on what you should know when first using the addon, see [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started).
 
 ## Specializations
-The addon is designed to support tanking and DPS specializations.  DPS priorities for healer specializations may be supported at a later date.
-
-Tanking specializations are primarily DPS focused, but will recommend defensive/mitigation abilities *reactively*.  Tanks should always exercise careful *proactive* judgment with regard to their active mitigation and defensive cooldowns.
+The addon presents damage and tanking priorities for **all** specs in World of Warcraft's retail release, including healers.
