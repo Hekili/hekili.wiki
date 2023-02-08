@@ -2,7 +2,7 @@
 
 Here are the latest questions that have come up in Discord or on Twitter.
 
-### How do I make the addon recommend ________?
+### How do I make the addon recommend *X* when *Y*?
 
 **Warning**
 
