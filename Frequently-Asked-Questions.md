@@ -1,8 +1,26 @@
-# Frequently Asked Questions
-
 Here are the latest questions that have come up in Discord or on Twitter.
 
-### How do I make the addon recommend *X* when *Y*?
+## What icon is this?
+
+When an unfamiliar icon is displayed, it is *almost always* a trinket *or* the Frost Mage Water Elemental pet's Freeze spell.
+
+## I feel like `specialization` damage is low; is anybody else experiencing this?
+
+By default, your big DPS cooldowns are toggled off.  If you've toggled on your cooldown abilities (see `/hek` > Toggles) but are finding that your DPS is significantly lower than your sim *in similar circumstances*, [get a snapshot and Raidbots sim link and submit a ticket for investigation](https://github.com/Hekili/hekili/issues).
+
+## Why don't my cooldowns show up?
+
+Like above, your big DPS cooldowns may be toggled off.  You can turn them on using `ALT-SHIFT-R` by default or configure them in `/hek` > Toggles.
+
+## Why is the wrong keybinding shown for `ability`?
+
+Keybind detection relies on action bars being configured similar to Blizzard defaults.  That means if you have used action bar pages in a strange order, have abilities duplicated on hidden bars, or even use a bar addon that is not supported, the addon may not detect the correct keybinding.
+
+You can go to `/hek` > `Abilities` and set Override Keybind Text to the correct keybind to be displayed.
+
+### December 2023:  There is currently a Blizzard issue with macro detection that often impacts keybinding detection.
+
+## How do I modify the priority to recommend `ability`?
 
 **Warning**
 
