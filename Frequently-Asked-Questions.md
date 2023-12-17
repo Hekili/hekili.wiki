@@ -18,7 +18,7 @@ Keybind detection relies on action bars being configured similar to Blizzard def
 
 You can go to `/hek` > `Abilities` and set Override Keybind Text to the correct keybind to be displayed.
 
-### December 2023:  There is currently a Blizzard issue with macro detection that often impacts keybinding detection.
+* December 2023:  There is currently a Blizzard issue with macro detection that often impacts keybinding detection.
 
 ## How do I modify the priority to recommend `ability`?
 
