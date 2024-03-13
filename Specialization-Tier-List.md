@@ -2,7 +2,7 @@
 
 ## Which Specializations Work Best with Hekili?
 
-The short answer....
+The short answer...
 
 ### DPS
 
