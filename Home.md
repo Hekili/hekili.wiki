@@ -9,3 +9,5 @@ For more details on what you should know when first using the addon, see [Gettin
 
 ## Specializations
 The addon presents damage and tanking priorities for **all** specs in World of Warcraft's retail release, including healers.
+
+## FAQ
