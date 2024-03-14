@@ -4,7 +4,7 @@
 * [FAQ & Common Issues](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
 * Community-created Content
   * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide)
-  * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
+  * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs)
   * [Spec-Specific Tips, Tricks & Settings](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
 * [Report an issue](https://github.com/Hekili/hekili/wiki/Reporting-Issues)
 * [Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
