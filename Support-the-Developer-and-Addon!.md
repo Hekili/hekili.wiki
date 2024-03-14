@@ -3,7 +3,7 @@
 Join our Discord community!
 
 > [!WARNING]  
-> Any discussion of automation or botting using this addon is strictly prohibited
+> Any discussion of automation or botting using this addon is strictly prohibited in Discord (or anywhere).
 
 [<img src="https://github.com/Hekili/hekili/assets/139663837/e7c1b447-ca22-4ce2-964c-6df5eb112970" width="100">](https://www.patreon.com/hekili/posts)
 
