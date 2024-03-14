@@ -97,7 +97,7 @@ Here you can
 See the [configuration guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) for ability/item  recommendations.
 
 ## Snapshots and Reporting
-This section contains what you need to report an issue or receive help from the developer or a community member, either via a Github issue or in the Discord. For more information, see [Issues].
+This section contains what you need to report an issue or receive help from the developer or a community member, either via a Github issue or in the Discord. For more information, see [Report an issue](https://github.com/Hekili/hekili/wiki/Report-an-Issue).
 
 > [!TIP]
 > If you are having an issue with the rotation itself, the first question anyone will ask you is "do you have a snapshot". This means to take a snapshot _**when you see the issue**_ in the rotation. You can save some time by having this ready ahead of time. And always remember to read the [FAQ] First!
