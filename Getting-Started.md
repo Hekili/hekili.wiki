@@ -3,12 +3,16 @@
 * Upon entering the game, you will be able to see a panel of four icons -- this is the addon's default layout.
 
 ## Bare Essentials
-![Default Hekili Layout](https://camo.githubusercontent.com/2e0aa4c2558ee1b59a20085a5a0f2ee790cdac98/68747470733a2f2f692e696d6775722e636f6d2f644d59545446762e706e67)
+![Default Hekili Layout](https://i.imgur.com/dMYTTFv.png)
 
 In the display above, the addon is recommending your next four abilities in combat.  In the case of this Enhancement Shaman, that is Lightning Shield, Rockbiter, Flametongue, and Sundering.
 
 ### Positioning
 To reposition your displays, open the `/hekili` interface.  You can move the configuration interface out of the way and click and drag the displays where you want them on your screen.
+
+<p align="center">
+  <img src="https://i.imgur.com/AN9BfaX.png" />
+</p>
 
 ![Default Hekili Layout w/ Configuration Screen open](https://i.imgur.com/AN9BfaX.png)
 
