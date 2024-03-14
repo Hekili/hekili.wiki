@@ -1,7 +1,7 @@
 > [!NOTE]  
-> This is a community-created guide, not created by the developer himself.
+> This is a community-created guide, not created by the developer himself.<br>Actual content to be formatted/revised .. info dump below.
 
-Actual content to be formatted/revised .. info dump below.
+
 
 
 ***
