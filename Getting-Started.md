@@ -7,7 +7,7 @@
 > You absolutely _**should not**_ import a simc priority into the addon that you received from simming yourself. This is misinformed advice and will almost certainly cause issues with your experience using this addon. The option to do this exists for tinkerers/experimenters and should not be used by 99.9% of the users.
 
 > [!TIP]
-> The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide] (THIS WILL BE A LINK) by one of our community members.
+> The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) by one of our community members.
 
 
 # Brief overview of the settings
@@ -77,4 +77,4 @@ Here you can choose your spec and explore the built-in options. Feel free to exp
 </p>
 
 ### Targeting & Performance
-These sections allow you to choose your targeting and performance options. See the configuration guide for more information and recommended starting points.
+These sections allow you to choose your targeting and performance options. See the [configuration guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) for more information and recommended starting points.
