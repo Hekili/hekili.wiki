@@ -78,15 +78,16 @@ If you answered yes to all of these, ask in our discord!
 </details>
 
 ***
+
 <details> 
-  <summary>Q1: What is the best Language in the World? </summary>
-   <br> This addon is to help you do max damage as a healer during downtime or world content. Not to help you heal.
+  <summary>Demo Expansion copy/paste </summary>
+   <br> Beep Boop
 </details>
 
 ***
 
 <details> 
-  <summary>Remaining stuff to convert </summary>
+  <summary>Remaining stuff to convert, open at your own risk </summary>
 
 ## Why is the wrong keybinding shown for `ability`?
 
