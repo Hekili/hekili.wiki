@@ -20,8 +20,5 @@ The addon must be installed in your `World of Warcraft\_retail_\Interface\AddOns
 
 For more details on what you should know when first using the addon, see [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started).
 
-## Specializations
-The addon presents damage and tanking priorities for **all** specs in World of Warcraft's retail release, including healers.
-
 ## Discord Community
 [<img src="https://github.com/syrifgit/hekili/assets/139663837/becd1d71-2020-400c-94d2-835dd777e2ee" width="200">](https://discord.gg/3cCTFxM)
