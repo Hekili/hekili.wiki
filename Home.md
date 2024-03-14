@@ -4,7 +4,7 @@ Hekili is a priority helper addon for **World of Warcraft** that can make recomm
 
 ![Default Hekili Layout](https://i.imgur.com/dMYTTFv.png)
 
-All <img src="https://github.com/syrifgit/hekili/assets/139663837/fb61903c-829f-4abe-bd46-445ed749da61" alt="drawing" width="15"/>DPS and <img src="https://github.com/syrifgit/hekili/assets/139663837/091f5f66-612f-452a-bdf8-ceca59607155" alt="drawing" width="15"/>tank specializations are currently supported. 
+All <img src="https://github.com/syrifgit/hekili/assets/139663837/fb61903c-829f-4abe-bd46-445ed749da61" alt="drawing" width="15"/> DPS and <img src="https://github.com/syrifgit/hekili/assets/139663837/091f5f66-612f-452a-bdf8-ceca59607155" alt="drawing" width="15"/> Tank specializations are currently supported. 
 
 You can use this addon with healer specializations, but it will _only_ help with your damage rotation.
 
