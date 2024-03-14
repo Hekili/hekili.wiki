@@ -2,6 +2,9 @@
 
 Join our Discord community!
 
+> [!WARNING]  
+> Any discussion of automation or botting using this addon is strictly prohibited
+
 [<img src="https://github.com/Hekili/hekili/assets/139663837/e7c1b447-ca22-4ce2-964c-6df5eb112970" width="100">](https://www.patreon.com/hekili/posts)
 
 Patrons have access to additional channels. If you're a Patron and the bot has not assigned your roles, please check that your Discord account is linked to your Patreon account. If it's linked and still not updating, please DM me and I'll sort it out.
