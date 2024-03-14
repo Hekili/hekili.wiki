@@ -1,6 +1,6 @@
 # Table of Contents
 * [Introduction](https://github.com/Hekili/hekili/wiki)
-* [Getting Started] (https://github.com/Hekili/hekili/wiki/Getting-Started)
+* [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started)
 * [FAQ & Common Issues](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
 * Community Content
   * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
