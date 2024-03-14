@@ -12,17 +12,18 @@
 
 # Brief overview of the settings
 ## Toggles: Display Control
-The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  This is called "Automatic" mode and it generally works for most people.  However, sometimes you may want single-target recommendations despite there being multiple enemies, or you might want multi-target recommendations even before multiple enemies have been detected.  You can tell the addon what you want it to show you using the **Mode** toggle, which is `ALT-SHIFT-N` by default.  This setting is found in `/hekili` > Toggles. It has two components: You have the toggle keybind to cycle through the modes you like to use, and a series of checkboxes to identify your preferred modes.
+The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  This is called "Automatic" mode and it generally works for most people. 
 
-**Automatic:** The default, as described above.
+However, sometimes you may want single-target recommendations despite there being multiple enemies, or you might want multi-target recommendations even before multiple enemies have been detected.  You can tell the addon what you want it to show you using the **Mode** toggle, which is `ALT-SHIFT-N` by default.  This setting is found in `/hekili` > Toggles. It has two components: You have the toggle keybind to cycle through the modes you like to use, and a series of checkboxes to identify your preferred modes.
 
-**Single-Target:** The Primary display to act as though there is only 1 target, even if multiple are detected.  This mode is useful if a boss has a bunch of adds that you can ignore while you focus on burning down your target.
 
-**AOE (Multi-Target):** The Primary display to act as though there are multiple targets, even if only one was detected.  This can be useful when playing a ranged specialization and there are distant targets that you have not yet injured.
-
-**Dual:** The addon to show both the Primary display and the AOE display at all times.  The Primary display provides single-target recommendations, while the AOE display provides multi-target recommendations.
-
-**Reactive Dual Display:** The addon to show single-target recommendations in the Primary display.  When additional targets are detected, the AOE display will also appear to provide multi-target recommendations.
+| **Display Mode** | **Description** |
+| :-----------: | :--- |
+| Automatic | The default, as described above. |
+| Single-Target | The Primary display to act as though there is only 1 target, even if multiple are detected.  This mode is useful if a boss has a bunch of adds that you can ignore while you focus on burning down your target. |
+| AOE (Multi-Target) | The Primary display to act as though there are multiple targets, even if only one was detected.  This can be useful when playing a ranged specialization and there are distant targets that you have not yet injured. |
+| Dual | The addon to show both the Primary display and the AOE display at all times.  The Primary display provides single-target recommendations, while the AOE display provides multi-target recommendations. |
+| Reactive Dual Display | The addon to show single-target recommendations in the Primary display.  When additional targets are detected, the AOE display will also appear to provide multi-target recommendations. |
 
 <p align="center">
    <img src="https://github.com/Hekili/hekili/assets/139663837/da57d89a-d846-41d5-aaf3-2ce9ddda5c19" width="700"/>
