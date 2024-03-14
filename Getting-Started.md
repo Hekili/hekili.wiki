@@ -4,9 +4,10 @@
 * You can open the settings by typing `/hekili` or using the mini-map icon
 
 > [!CAUTION]
-> No matter what you see in any YouTube video or guide, you absolutely should not import a simc priority into the addon that you received from simming yourself. This is misinformed advice and will almost certainly cause issues with your experience using this addon. The option to do this exists for tinkerers and should not be used by 99.9% of the users.
+> You absolutely _**should not**_ import a simc priority into the addon that you received from simming yourself. This is misinformed advice and will almost certainly cause issues with your experience using this addon. The option to do this exists for tinkerers/experimenters and should not be used by 99.9% of the users.
 
-The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide] (THIS WILL BE A LINK) by one of our community members.
+> [!TIP]
+> The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide] (THIS WILL BE A LINK) by one of our community members.
 
 
 # Brief overview of the settings
@@ -47,11 +48,6 @@ For **Interrupts** and **Defensives**, you can check **Show Separately** on the 
 <img src="https://github.com/Hekili/hekili/assets/139663837/bda95365-b7ca-4ae8-ae00-c2ed33707bd2" width="600"/> <img src="https://github.com/Hekili/hekili/assets/139663837/b2014c6d-e26a-4d8c-bb3c-229ff25cd02a" width="600"/>
 
 
-<p align="center">
-  <img src="https://i.imgur.com/dMYTTFv.png" />
-</p>
-
-
 ## Visual Display
 With the addon settings opened, you can move the configuration interface out of the way and click and drag the displays where you want them on your screen.
 
@@ -69,4 +65,16 @@ Each display (Primary, AOE, Defensives, Interrupts) can be configured independen
 
 ## Spec Specific Settings
 
-Here you can choose your spec and explore the built-in options
+
+### Core
+Here you can choose your spec and explore the built-in options. Feel free to experiment with them and find what works best for you.
+
+> [!TIP]
+> Mousing over the options will give a more detailed explanation in the tooltip
+
+<p align="center">
+   <img src="https://github.com/Hekili/hekili/assets/139663837/1bc3acda-9041-4c9b-9f29-f76ff5587d74" width="800"/>
+</p>
+
+### Targeting & Performance
+These sections allow you to choose your targeting and performance options. See the configuration guide for more information and recommended starting points.
