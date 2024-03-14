@@ -8,7 +8,7 @@
   <img src="https://i.imgur.com/dMYTTFv.png" />
 </p>
 
-In the display above, the addon is recommending your next four abilities in combat.  In the case of this Enhancement Shaman, that is Lightning Shield, Rockbiter, Flametongue, and Sundering.
+In the display above, the addon is recommending your next four abilities in combat.  In the case of this Enhancement Shaman, that is Lightning Shield, Rockbiter, Flametongue, and Sundering. In the top-right, you can see text indicating the keybind of that ability for your character.
 
 ### Positioning
 To reposition your displays, open the `/hekili` interface.  You can move the configuration interface out of the way and click and drag the displays where you want them on your screen.
