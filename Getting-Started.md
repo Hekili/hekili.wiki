@@ -4,7 +4,7 @@
 * You can open the settings by typing `/hekili` or using the mini-map icon
 
 > [!CAUTION]
-> You absolutely _**should not**_ import a simc priority into the addon that you received from simming yourself unless you are an experienced/advanced user of the addon. This is misinformed advice and will almost certainly worsen your experience using this addon.
+> You absolutely _**should not**_ import a simc priority into the addon that you received from simming yourself unless you are an experienced/advanced user of the addon. This is misinformed advice and will almost certainly worsen your experience using this addon. This is designed for experimenting/tinkering, not general use.
 
 > [!TIP]
 > The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) by one of our community members.
