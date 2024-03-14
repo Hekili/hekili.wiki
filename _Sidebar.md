@@ -1,4 +1,5 @@
 # Table of Contents
+* [Introduction](https://github.com/Hekili/hekili/wiki)
 * [Report an issue](https://github.com/Hekili/hekili/wiki/Reporting-Issues)
 * [FAQ & Common Issues](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
 * Community Content
