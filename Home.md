@@ -14,6 +14,8 @@ Hekili is a priority helper addon for **World of Warcraft** that can make recomm
 ### Shadowpriest Demo: +25 Darkheart
 [![Hekili Shadowpriest Demo: +25 Darkheart](https://img.youtube.com/vi/4SnBAogypWk/0.jpg)](https://www.youtube.com/watch?v=4SnBAogypWk)
 
+### BM Hunter Demo: Mythic Smolderon Prog Kill
+[![BM Hunter Demo: Mythic Smolderon Prog Kill](https://img.youtube.com/vi/4AIcN8xH-ZE/0.jpg)](https://www.youtube.com/watch?v=4AIcN8xH-ZE)
 
 ## Installing
 The addon must be installed in your `World of Warcraft\_retail_\Interface\AddOns` folder.  You can download the addon from [Curse](https://curseforge.com/wow/addons/hekili), [WoW Interface](https://www.wowinterface.com/downloads/info24608-Hekili-PriorityHelperforBattleforAzeroth.html), or from the [Releases](https://github.com/Hekili/hekili/releases) section on GitHub.
