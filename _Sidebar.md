@@ -1,0 +1,8 @@
+# Table of Contents
+* [Report an issue](https://github.com/Hekili/hekili/wiki/Reporting-Issues)
+* [FAQ & Common Issues](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
+* Community Content
+  * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
+  * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
+* [Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
+
