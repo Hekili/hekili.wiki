@@ -1,4 +1,6 @@
-After following the [linked instructions](https://github.com/Hekili/hekili/wiki#installing) to install Hekili, open World of Warcraft (or if already opened, you may use the command `/reload ui`.  Upon entering the game, you will be able to see a panel of four icons -- this is the addon's default layout.
+* After [installing Hekili](https://github.com/Hekili/hekili/wiki#installing), open World of Warcraft. 
+* If already opened, you may use the command `/reload ui`.  
+* Upon entering the game, you will be able to see a panel of four icons -- this is the addon's default layout.
 
 ## Bare Essentials
 ![Default Hekili Layout](https://camo.githubusercontent.com/2e0aa4c2558ee1b59a20085a5a0f2ee790cdac98/68747470733a2f2f692e696d6775722e636f6d2f644d59545446762e706e67)
