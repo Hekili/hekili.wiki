@@ -6,6 +6,6 @@
   * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide)
   * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs)
   * [Spec-Specific Tips, Tricks & Settings](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
-* [Report an issue](https://github.com/Hekili/hekili/wiki/Reporting-Issues)
+* [Report an issue](https://github.com/Hekili/hekili/wiki/Report-An-Issue)
 * [Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
 * [Support this Addon](https://github.com/Hekili/hekili/wiki/Support-the-Developer-and-Addon!)
