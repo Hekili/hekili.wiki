@@ -79,6 +79,9 @@ Here you can choose your spec and explore the built-in options. Feel free to exp
    <img src="https://github.com/Hekili/hekili/assets/139663837/1bc3acda-9041-4c9b-9f29-f76ff5587d74" width="800"/>
 </p>
 
+> [!NOTE]  
+> The blue-text spec sections contain the APL. This is for advanced/experimental users, and you shouldn't touch it without the understanding that you may break things and be forced to reset your pack back to the default. It can, however, be useful to browse and try to get an understanding of what the APL is doing.
+
 ### Targeting & Performance
 These sections allow you to choose your targeting and performance options. See the [configuration guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) for more information and recommended starting points.
 
