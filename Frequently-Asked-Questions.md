@@ -1,18 +1,17 @@
-### FAQ Summary
+### FAQ Summary / Overview
 These are the most commonly asked questions and issues experienced by users
 | **Category** | **Question / Issue** |
 | :---: | --- |
-| Rotation / Performance | - I don't recognize this icon, what is it?<br>- I feel like X Spec damage is low, anyone else?<br>- My cooldowns or trinkets don't show up!<br>- The rotation is wrong!<br>- The addon doesn't tell me how to heal people!<br>- The addon isn't working very well while levelling<br>- How do I reset my spec / APL / Profile<br>- Does X dps spec work good?<br>- Fire mage bad?? |
+| [Rotation / Performance](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions/_edit#rotation--performance) | - I don't recognize this icon, what is it?<br>- I feel like X Spec damage is low, anyone else?<br>- My cooldowns or trinkets don't show up!<br>- The rotation is wrong!<br>- The addon doesn't tell me how to heal people!<br>- The addon isn't working very well while levelling<br>- How do I reset my spec / APL / Profile<br>- Does X dps spec work good?<br>- Fire mage bad?? |
 | UI / Display | - My keybinds are wrong!<br> - How do I change the icon for a spell<br>- What's up with SpellFlash? What about changing the flash texture? |
 | Configuration / Customization | - What are the recommended settings for X? How do I make it more efficient or faster? |
 | Custom Rotation/Priority | - How do I import a profile from SIMC / Raidbots / Some YouTuber<br>- How do I make it so X ability does Y?<br>- How do I make a specific opener? |
 | Development / Technical | - Vanilla classic / SoM / SoD?<br>- Wrath classic?<br>- PTR when?<br>- I downgraded to fix an issue, what now?<br>- Addon CPU Usage says Hekili is using 60% of my CPU!<br><br>-Automation / Clickable weakaura?|
 
+# FAQ & Common Issues
 > [!TIP]
-> Don't see your question here? Ask in our Discord!
-
+> Click a question / issue to reveal the answer!<br>Don't see your question here? Ask in our Discord!
 ## Rotation / Performance
-
 <details> 
   <summary> <b>I don't recognize this icon, what is it?</b> </summary>
 <ul>
