@@ -8,9 +8,10 @@
 
 ***
 
-# Attention
+***
 
-:warning: :warning: :warning: The screenshot links are broken and I don't have time yet to fix it. You can see them all here for now until I do: https://discord.com/channels/307520968895627264/1124456774737612981 :warning: :warning: :warning: 
+
+
 
 
 # Syrif's Hekili Configuration Guide
