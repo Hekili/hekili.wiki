@@ -46,7 +46,7 @@ When a toggle is turned off, any abilities in that category will be disabled.  F
 For **Interrupts** and **Defensives**, you can check **Show Separately** on the `/hekili` > **Toggles** section in order to have those recommendations appear in their own displays rather than mixed into the Primary or AOE displays.
 
 <p float="left">
-<img src="https://github.com/Hekili/hekili/assets/139663837/bda95365-b7ca-4ae8-ae00-c2ed33707bd2" width="300"/> <img src="https://github.com/Hekili/hekili/assets/139663837/b2014c6d-e26a-4d8c-bb3c-229ff25cd02a" width="300"/>
+<img src="https://github.com/Hekili/hekili/assets/139663837/bda95365-b7ca-4ae8-ae00-c2ed33707bd2" width="600"/> <img src="https://github.com/Hekili/hekili/assets/139663837/b2014c6d-e26a-4d8c-bb3c-229ff25cd02a" width="600"/>
 </p>
 
 ## Visual Display
