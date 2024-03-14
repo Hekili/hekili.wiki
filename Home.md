@@ -11,7 +11,7 @@ Hekili is a priority helper addon for **World of Warcraft** that can make recomm
 
 ## Demonstration
 
-Click to watch some video demonstration from one of our community members in some higher end 10.2 content!
+Click to watch some video demonstration / showcase from one of our community members in higher end 10.2 content!
 ### Shadowpriest Demo: +25 Darkheart
 [![Hekili Shadowpriest Demo: +25 Darkheart](https://img.youtube.com/vi/4SnBAogypWk/0.jpg)](https://www.youtube.com/watch?v=4SnBAogypWk)
 
