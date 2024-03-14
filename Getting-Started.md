@@ -3,7 +3,10 @@
 * Upon entering the game, you will be able to see a panel of four icons -- this is the addon's default layout.
 
 ## Bare Essentials
-![Default Hekili Layout](https://i.imgur.com/dMYTTFv.png)
+
+<p align="center">
+  <img src="https://i.imgur.com/dMYTTFv.png" />
+</p>
 
 In the display above, the addon is recommending your next four abilities in combat.  In the case of this Enhancement Shaman, that is Lightning Shield, Rockbiter, Flametongue, and Sundering.
 
@@ -13,8 +16,6 @@ To reposition your displays, open the `/hekili` interface.  You can move the con
 <p align="center">
   <img src="https://i.imgur.com/AN9BfaX.png" />
 </p>
-
-![Default Hekili Layout w/ Configuration Screen open](https://i.imgur.com/AN9BfaX.png)
 
 You can also adjust positioning, number of icons, size, spacing, keybindings, borders, visibility, and glow effects in the **Displays** section.  Each display (Primary, AOE, Defensives, Interrupts) can be configured independently.  The Notification panel has its own settings, and is where notification text appears when you toggle a feature on or off.
 
