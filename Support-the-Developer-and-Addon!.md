@@ -9,4 +9,5 @@ If you'd like to support the addon otherwise, I can take donations via PayPal at
 
 # Thank you!
 [<img src="https://github.com/syrifgit/hekili/assets/139663837/becd1d71-2020-400c-94d2-835dd777e2ee" width="200">](https://discord.gg/3cCTFxM)
-![tacodog](https://github.com/syrifgit/hekili/assets/139663837/29bda5f0-573c-4e71-b217-9dfb339992b1)
+
+![tacodog](https://github.com/Hekili/hekili/assets/139663837/4e92ff66-f938-4faf-b790-7d533f985795)
