@@ -47,7 +47,7 @@ For **Interrupts** and **Defensives**, you can check **Show Separately** on the 
 
 
 <p align="middle">
-<img src="https://github.com/Hekili/hekili/assets/139663837/bda95365-b7ca-4ae8-ae00-c2ed33707bd2" width="600"> <img src="https://github.com/Hekili/hekili/assets/139663837/b2014c6d-e26a-4d8c-bb3c-229ff25cd02a" width="600">
+<img src="https://github.com/Hekili/hekili/assets/139663837/bda95365-b7ca-4ae8-ae00-c2ed33707bd2" width="500">   <img src="https://github.com/Hekili/hekili/assets/139663837/b2014c6d-e26a-4d8c-bb3c-229ff25cd02a" width="500">
 </p>
 
 ## Visual Display
