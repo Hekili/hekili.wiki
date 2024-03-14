@@ -11,17 +11,82 @@ These are the most commonly asked questions and issues experienced by users
 > [!TIP]
 > Don't see your question here? Ask in our Discord!
 
-## What icon is this?
+## Rotation / Performance
 
-When an unfamiliar icon is displayed, it is *almost always* a trinket *or* the Frost Mage Water Elemental pet's Freeze spell.
+<details> 
+  <summary> <b>I don't recognize this icon, what is it?</b> </summary>
+<ul>
+<br><li>95% of the time it is a trinket or the mage water elemental pet spell <a href="https://www.wowhead.com/spell=33395/freeze">Freeze</a></li>
+<li>You can pause Hekili with <code>alt-shift-p</code> and mouseover the recommendation to see the name of it. Don&#39;t forget to unpause (using the same keybind).</li>
+</ul>
+</details>
+<details> 
+  <summary> <b>I feel like X Spec damage is low, anyone else?</b> </summary>
+<br><p><strong><em>Before</em></strong> posting in Discord or a Github issue, ask yourself these questions:</p>
+<ul>
+<li>Did you read this FAQ and the <a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide">Configuration Guide</a>?</li>
+<li>Are your cooldowns enabled? </li>
+<li>Are you running a custom priority?</li>
+<li>Do you actually have gear?</li>
+<li>Do you have logs, details meters, snapshots?</li>
+</ul>
 
-## I feel like `specialization` damage is low; is anybody else experiencing this?
+If you answered yes to all of these, ask in our discord!
+</details>
+<details> 
+  <summary>My cooldowns or trinkets don't show up! </summary>
+   <br><p>You probably have your cooldowns disabled, as this is the default setting. </p>
+<ul>
+<li>Try enabling them with one of the following methods<ul>
+<li>The toggle hotkey (<code>alt-shift-r</code> by default)</li>
+<li>Right click the minimap icon for Hekili and select the cooldowns from there</li>
+</ul>
+</li>
+</ul> 
+</details>
+<details> 
+  <summary>The rotation is wrong!</summary>
+   <br><p>If you think there is an issue with the rotation, you should do the following</p>
+<ul>
+<li>Visit <a href="https://github.com/Hekili/hekili/wiki/Reporting-Issues">Report an issue</a></li>
+<li>Submit a ticket with references to Sims, class guides, logs, snapshots, etc, and explain what exactly the issue is</li>
+<li>Instead of trying to fix it for yourself via custom priority, submitting a ticket will get it fixed for everyone as well as ensure peer review. There are a lot of skilled and knowledgeable players in the discord of many specs/classes.</li>
+</ul>
+</details>
+<details> 
+  <summary>The addon doesn't tell me how to heal people! </summary>
+   <br> This addon is to help you do max damage as a healer during downtime or world content. Not to help you heal.
+</details>
+<details> 
+  <summary>The addon isn't working very well while levelling </summary>
+   <br> The addon is not intended for lower levels. It may or may not work with a great deal of variance between specs/classes.
+</details>
+<details> 
+  <summary>How do I reset my spec / APL / Profile </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/fc7d1359-712d-47a7-a168-b04dab5d92b4" alt="image" width="700"></p>
+</details>
+<details> 
+  <summary>Does X dps spec work good? </summary>
+   <br> <p>Yes<sup>Except maybe Fire Mage</sup>. See the <a href="https://github.com/Hekili/hekili/wiki/Specialization-Tier-List">Spec tier list</a> for more thoughts, but don't put too much weight into it. Play what you want to play.</p>
+</details>
+<details> 
+  <summary>Fire mage bad?? </summary>
+   <br> <p>Fire Mage presents a unique problem for the addon to solve.  Fire Mages can cast Fire Blast while casting other spells, and need to react quickly to critical strike streaks (for <a href="https://www.wowhead.com/spell=48107/heating-up">Heating Up</a> and <a href="https://www.wowhead.com/spell=195283/hot-streak">Hot Streak</a>).  Regarding casting while casting, this means that some of the shortcuts the addon takes for other classes are not available, because we have to potentially time a Fire Blast based on when a critical strike is anticipated to happen during your current cast.</p>
+<p>This addon will predict guaranteed critical strikes, but most are not guaranteed, so all the addon (and you, yourself) can do is react once the critical strikes occur.  This can cause recommendations to change suddenly when your Fireball or Pyroblast or other projectile spells impact your target and crit.</p>
+<p>Because of this volatility, showing a large number (4+) of recommendations is counterproductive as your Hot Streak is likely to have changed within 2 or 3 GCDs under most circumstances.  You may find the addon more efficient by downgrading your Primary display to show 1 or 2 suggestions.</p>
+<p>Another trick that can help with managing Fire Blast is to put Fire Blast on one of the main toggles (/hek &gt; <code>Abilities</code> &gt; <code>Fire Blast</code> &gt; Require Toggle: <code>Cooldowns</code>, <code>Interrupts</code>, or <code>Defensives</code>).  Assuming you selected <code>Interrupts</code>, you can set the Interrupts to Show Separately (/hek &gt; <code>Toggles</code>), then Fire Blast will pop-up in that display instead of refreshing inside the Primary display.  This adds some stability to recommendations.</p>
+</details>
 
-By default, your big DPS cooldowns are toggled off.  If you've toggled on your cooldown abilities (see `/hek` > Toggles) but are finding that your DPS is significantly lower than your sim *in similar circumstances*, [get a snapshot and Raidbots sim link and submit a ticket for investigation](https://github.com/Hekili/hekili/issues).
+***
+<details> 
+  <summary>Q1: What is the best Language in the World? </summary>
+   <br> This addon is to help you do max damage as a healer during downtime or world content. Not to help you heal.
+</details>
 
-## Why don't my cooldowns show up?
+***
 
-Like above, your big DPS cooldowns may be toggled off.  You can turn them on using `ALT-SHIFT-R` by default or configure them in `/hek` > Toggles.
+<details> 
+  <summary>Remaining stuff to convert </summary>
 
 ## Why is the wrong keybinding shown for `ability`?
 
@@ -92,3 +157,5 @@ There are a few other fields here you can interact with.  **Caption**, if your D
 ![A screenshot of Hekili, with Regrowth recommended.  The player is at 66.7% health and Predatory Swiftness is up.](https://i.imgur.com/pk1ZtTm.png)
 
 In the screenshot above, I have paused the addon while Regrowth is recommended in the first recommendation slot.  (The default **Pause** keybind is **ALT-SHIFT-P**.)  While paused, I can mouseover and see why the recommendations I'm shown have been shown.
+
+</details>
