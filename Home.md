@@ -1,8 +1,13 @@
 ## What is it?
 
-Hekili is a priority helper addon for **World of Warcraft**.  
+Hekili is a priority helper addon for **World of Warcraft** that can make recommendations several steps into the future. It works by collecting information about the game's current state, using a [SimulationCraft](https://github.com/simulationcraft)-like action priority list (APL) to recommend the next ability to use, then modifying the game state and making the next prediction.
 
 ![Default Hekili Layout](https://i.imgur.com/dMYTTFv.png)
+
+All <img src="https://github.com/syrifgit/hekili/assets/139663837/fb61903c-829f-4abe-bd46-445ed749da61" alt="drawing" width="15"/>DPS and <img src="https://github.com/syrifgit/hekili/assets/139663837/091f5f66-612f-452a-bdf8-ceca59607155" alt="drawing" width="15"/>tank specializations are currently supported. 
+
+You can use this addon with healer specializations, but it will _only_ help with your damage rotation.
+
 
 ## Demonstration
 
