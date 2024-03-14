@@ -4,7 +4,7 @@
 * You can open the settings by typing `/hekili` or using the mini-map icon
 
 > [!CAUTION]
-> You absolutely _**should not**_ import a simc priority into the addon that you received from simming yourself. This is misinformed advice and will almost certainly cause issues with your experience using this addon. The option to do this exists for tinkerers/experimenters and should not be used by 99.9% of the users.
+> You absolutely _**should not**_ import a simc priority into the addon that you received from simming yourself unless you are an experienced/advanced user of the addon. This is misinformed advice and will almost certainly worsen your experience using this addon.
 
 > [!TIP]
 > The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) by one of our community members.
@@ -78,3 +78,20 @@ Here you can choose your spec and explore the built-in options. Feel free to exp
 
 ### Targeting & Performance
 These sections allow you to choose your targeting and performance options. See the [configuration guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) for more information and recommended starting points.
+
+## Abilities, Gear and Items
+Here you can 
+* Enable/disable specific abilities / items
+* Override the keybind text
+* Swap in your own icons
+* Set a minimum or maximum target count
+* Assign them to a toggle
+* Make the addon pretend an ability is off CD slightly early to increase its cast priority
+
+See the [configuration guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) for ability/item  recommendations.
+
+## Snapshots and Reporting
+This section contains what you need to report an issue or receive help from the developer or a community member, either via a Github issue or in the Discord. For more information, see [Issues].
+
+> [!TIP]
+> If you are having an issue with the rotation itself, the first question anyone will ask you is "do you have a snapshot". This means to take a snapshot _**when you see the issue**_ in the rotation. You can save some time by having this ready ahead of time. And always remember to read the [FAQ] First!
