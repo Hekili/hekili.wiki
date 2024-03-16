@@ -76,6 +76,24 @@ If you answered yes to all of these, ask in our discord!
 <p>Another trick that can help with managing Fire Blast is to put Fire Blast on one of the main toggles (/hek &gt; <code>Abilities</code> &gt; <code>Fire Blast</code> &gt; Require Toggle: <code>Cooldowns</code>, <code>Interrupts</code>, or <code>Defensives</code>).  Assuming you selected <code>Interrupts</code>, you can set the Interrupts to Show Separately (/hek &gt; <code>Toggles</code>), then Fire Blast will pop-up in that display instead of refreshing inside the Primary display.  This adds some stability to recommendations.</p>
 </details>
 
+## UI / Display
+
+
+***
+
+<details> 
+  <summary>My keybinds aren't showing up correctly </summary>
+   <br> Keybind detection relies on action bars being configured similar to Blizzard defaults.  That means if you have used action bar pages in a strange order, have abilities duplicated on hidden bars, or even use a bar addon that is not supported, the addon may not detect the correct keybinding. There is currently a Blizzard issue with macro detection that often impacts keybinding detection.
+
+### How to fix
+* Reset your actionbars
+* You can go to `/hek` > `Abilities` and set Override Keybind Text to the correct keybind to be displayed.
+
+![image](https://github.com/Hekili/hekili/assets/139663837/eb28dad1-84f3-4f3c-bd3a-d046f95f0edd)
+
+
+</details>
+
 ***
 
 <details> 
@@ -83,7 +101,9 @@ If you answered yes to all of these, ask in our discord!
    <br> Beep Boop
 </details>
 
-***
+
+
+
 
 <details> 
   <summary>Remaining stuff to convert, open at your own risk </summary>
