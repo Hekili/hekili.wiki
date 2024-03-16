@@ -104,6 +104,10 @@ If you answered yes to all of these, ask in our discord!
    <br> <p><a href="https://www.curseforge.com/wow/addons/spellflash">SpellFlash</a> is a separate addon that has another <a href="https://www.curseforge.com/members/bigredbrent/projects">owner and maintainer</a>.  It is included in this addon because of the popularity of its functionality, but I am at the mercy of that project&#39;s owners with regard to how well its functionality works.  When Blizzard makes a breaking update, such as breaking macro detection, then SpellFlash may stop flashing on macros.  When that happens, then we must wait for SpellFlash to update and resolve the problem.</p>
 </details>
 
+<details> 
+  <summary>Can I modify the Spellflash Texture? </summary>
+   <br> SpellFlash sets up a single texture per action button, so this addon can allow you to pick the flash texture for all displays, but all displays will share that same texture.  If you need to distinguish display flashes from one another, you can use texture size or color to make that distinction.
+</details>
 
 
 ***
@@ -118,4 +122,4 @@ If you answered yes to all of these, ask in our discord!
 
 
 
-<p><a href="https://www.curseforge.com/wow/addons/spellflash">SpellFlash</a> is a separate addon that has another <a href="https://www.curseforge.com/members/bigredbrent/projects">owner and maintainer</a>.  It is included in this addon because of the popularity of its functionality, but I am at the mercy of that project&#39;s owners with regard to how well its functionality works.  When Blizzard makes a breaking update, such as breaking macro detection, then SpellFlash may stop flashing on macros.  When that happens, then we must wait for SpellFlash to update and resolve the problem.</p>
+
