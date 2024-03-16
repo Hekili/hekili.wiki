@@ -149,24 +149,24 @@ If you answered yes to all of these, ask in our discord!
 
 <details> 
   <summary>PTR When? </summary>
-   <br> This addon lives downstream of both the World of Warcraft game client and SimulationCraft, which is used by class/specialization theorycrafters to verify the optimal action priorities used for each specialization.  Essentially, the addon must be configured to emulate the actual game and have action priority lists available for each specialization before it is truly useful on a PTR realm.  Since there are frequently multiple waves of changes on the PTR realms, both SimulationCraft and Hekili tend to wait a bit to make major changes.  This keeps both projects from completing a lot of throwaway development and testing work that is often replaced at the last minute.
+   <br> This addon lives downstream of both the World of Warcraft game client and SimulationCraft, which is used by class/specialization theorycrafters to verify the optimal action priorities used for each specialization.  Essentially, the addon must be configured to emulate the actual game and have action priority lists available for each specialization before it is truly useful on a PTR realm.  Since there are frequently multiple waves of changes on the PTR realms, both SimulationCraft and Hekili tend to wait a bit to make major changes.  This keeps both projects from completing a lot of throwaway development and testing work that is often replaced at the last minute.<br><br>
 
 Once the PTR and SimulationCraft have stabilized a bit, the addon tends to update within a day or two.  This is true for the live game as well as the PTR.  It's typical that the addon will need to update frequently after a major patch as hotfixes and simulation updates also occur at the same time.
 </details>
 
 <details> 
   <summary>I downgraded to fix an issue, what now? </summary>
-   <br> Beep Boop
+   <br> If people downgrade, they should no longer need to reset priority packs.  It will revert whenever the stored pack's version doesn't match the existing pack.
 </details>
 
 <details> 
   <summary>Addon CPU Usage says Hekili is using 60% of my CPU! </summary>
-   <br> Beep Boop
+   <br> Hekili may use 60% of the total CPU time your addons are using, but it isn't using 60% of your CPU.  The addon does require higher CPU usage compared to other, more passive addons.  You can reduce the number of icons displayed to reduce the addon's workload, or increase the in-combat update period, but beyond that if the addon impacts your performance adversely you should not use it.
 </details>
 
 <details> 
   <summary>Automation / Clickable weakaura? </summary>
-   <br> Beep Boop
+   <br> The developer of this addon has not, does not and will not support any form of automation/botting in World of Warcraft. Discussion of the sort is strictly prohibited in our community.
 </details>
 ***
 
