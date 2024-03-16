@@ -134,11 +134,48 @@ If you answered yes to all of these, ask in our discord!
 </details>
 
 ***
+## Development / Technical
+
+
+<details> 
+  <summary>Will you support Vanilla Classic, SoM, SoD?</summary>
+   <br> Just use a weakaura pack or TellMeWhen, support for these game versions is not planned with this addon.
+</details>
+
+<details> 
+  <summary>Wrath Classic? </summary>
+   <br> Yes, this addon works with WoTLK! Support isn't as thorough, but there are community members helping to keep things up to date. Check out the #wrath-classic channel in our Discord.
+</details>
+
+<details> 
+  <summary>PTR When? </summary>
+   <br> This addon lives downstream of both the World of Warcraft game client and SimulationCraft, which is used by class/specialization theorycrafters to verify the optimal action priorities used for each specialization.  Essentially, the addon must be configured to emulate the actual game and have action priority lists available for each specialization before it is truly useful on a PTR realm.  Since there are frequently multiple waves of changes on the PTR realms, both SimulationCraft and Hekili tend to wait a bit to make major changes.  This keeps both projects from completing a lot of throwaway development and testing work that is often replaced at the last minute.
+
+Once the PTR and SimulationCraft have stabilized a bit, the addon tends to update within a day or two.  This is true for the live game as well as the PTR.  It's typical that the addon will need to update frequently after a major patch as hotfixes and simulation updates also occur at the same time.
+</details>
+
+<details> 
+  <summary>I downgraded to fix an issue, what now? </summary>
+   <br> Beep Boop
+</details>
+
+<details> 
+  <summary>Addon CPU Usage says Hekili is using 60% of my CPU! </summary>
+   <br> Beep Boop
+</details>
+
+<details> 
+  <summary>Automation / Clickable weakaura? </summary>
+   <br> Beep Boop
+</details>
+***
+
 <details> 
   <summary>Demo Expansion copy/paste </summary>
    <br> Beep Boop
 </details>
-***
+
+
 ***
 
 
