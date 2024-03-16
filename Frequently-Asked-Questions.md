@@ -5,7 +5,7 @@ These are the most commonly asked questions and issues experienced by users
 | [Rotation / Performance](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions/_edit#rotation--performance) | - I don't recognize this icon, what is it?<br>- I feel like X Spec damage is low, anyone else?<br>- My cooldowns or trinkets don't show up!<br>- The rotation is wrong!<br>- The addon doesn't tell me how to heal people!<br>- The addon isn't working very well while levelling<br>- How do I reset my spec / APL / Profile<br>- Does X dps spec work good?<br>- Fire mage bad?? |
 | [UI / Display](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#ui--display) | - My keybinds are wrong!<br> - How do I change the icon for a spell<br>- What's up with SpellFlash?<br>- Can I modify the flash texture? |
 | [Configuration / Customization](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#configuration--customization) | - What are the recommended settings for X? How do I make it more efficient or faster? |
-| Custom Rotation/Priority | - How do I import a profile from SIMC / Raidbots / Some YouTuber<br>- How do I make it so X ability does Y?<br>- How do I make a specific opener? |
+| [Custom Rotation/Priority](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#custom-rotationpriority) | - How do I import a profile from SIMC / Raidbots / Some YouTuber<br>- How do I make it so X ability does Y?<br>- How do I make a specific opener? |
 | Development / Technical | - Vanilla classic / SoM / SoD?<br>- Wrath classic?<br>- PTR when?<br>- I downgraded to fix an issue, what now?<br>- Addon CPU Usage says Hekili is using 60% of my CPU!<br><br>-Automation / Clickable weakaura?|
 
 # FAQ & Common Issues
@@ -123,7 +123,15 @@ If you answered yes to all of these, ask in our discord!
 ***
 ## Custom Rotation/Priority
 
+<details> 
+  <summary>How do I make it so X ability does Y? </summary>
+   <br> Refer to the following page about customizing the APL: LINK
+</details>
 
+<details> 
+  <summary>How do I make a specific opener? </summary>
+   <br> You don't want to, as it could cause a lot of issues. What if a certain ability is missed? What if someone pulls the boss early? The addon is based on action priority lists, just like the sims. However, if you are determined to do so you can refer to the following page about customizing the APL: LINK
+</details>
 
 ***
 <details> 
