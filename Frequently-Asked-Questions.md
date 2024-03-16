@@ -111,6 +111,15 @@ If you answered yes to all of these, ask in our discord!
 
 
 ***
+
+## Configuration / Customization
+
+<details> 
+  <summary>What are the recommended settings for X? How do I make it more efficient or faster? </summary>
+   <br> LINK TO GUIDE
+</details>
+
+
 ***
 ***
 <details> 
