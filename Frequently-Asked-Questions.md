@@ -99,11 +99,9 @@ If you answered yes to all of these, ask in our discord!
 
 </details>
 
-***
-
 <details> 
-  <summary>Demo Expansion copy/paste </summary>
-   <br> Beep Boop
+  <summary>What's up with Spellflash? </summary>
+   <br> <p><a href="https://www.curseforge.com/wow/addons/spellflash">SpellFlash</a> is a separate addon that has another <a href="https://www.curseforge.com/members/bigredbrent/projects">owner and maintainer</a>.  It is included in this addon because of the popularity of its functionality, but I am at the mercy of that project&#39;s owners with regard to how well its functionality works.  When Blizzard makes a breaking update, such as breaking macro detection, then SpellFlash may stop flashing on macros.  When that happens, then we must wait for SpellFlash to update and resolve the problem.</p>
 </details>
 
 
@@ -111,6 +109,10 @@ If you answered yes to all of these, ask in our discord!
 ***
 ***
 ***
+<details> 
+  <summary>Demo Expansion copy/paste </summary>
+   <br> Beep Boop
+</details>
 ***
 ***
 
