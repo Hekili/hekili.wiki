@@ -76,10 +76,9 @@ If you answered yes to all of these, ask in our discord!
 <p>Another trick that can help with managing Fire Blast is to put Fire Blast on one of the main toggles (/hek &gt; <code>Abilities</code> &gt; <code>Fire Blast</code> &gt; Require Toggle: <code>Cooldowns</code>, <code>Interrupts</code>, or <code>Defensives</code>).  Assuming you selected <code>Interrupts</code>, you can set the Interrupts to Show Separately (/hek &gt; <code>Toggles</code>), then Fire Blast will pop-up in that display instead of refreshing inside the Primary display.  This adds some stability to recommendations.</p>
 </details>
 
-## UI / Display
-
-
 ***
+
+## UI / Display
 
 <details> 
   <summary>My keybinds aren't showing up correctly </summary>
@@ -94,6 +93,12 @@ If you answered yes to all of these, ask in our discord!
 
 </details>
 
+<details> 
+  <summary>How do I change the icon for a spell</summary>
+   <br> <p>In the addon, Navigate to the <code>Abilities</code> page, select the ability from the dropdown, and mouseover the <code>Icon Replacement</code> box for instructions.</p>
+
+</details>
+
 ***
 
 <details> 
@@ -103,11 +108,12 @@ If you answered yes to all of these, ask in our discord!
 
 
 
+***
+***
+***
+***
+***
 
 
-<details> 
-  <summary>Remaining stuff to convert, open at your own risk </summary>
 
-
-
-</details>
+<p><a href="https://www.curseforge.com/wow/addons/spellflash">SpellFlash</a> is a separate addon that has another <a href="https://www.curseforge.com/members/bigredbrent/projects">owner and maintainer</a>.  It is included in this addon because of the popularity of its functionality, but I am at the mercy of that project&#39;s owners with regard to how well its functionality works.  When Blizzard makes a breaking update, such as breaking macro detection, then SpellFlash may stop flashing on macros.  When that happens, then we must wait for SpellFlash to update and resolve the problem.</p>
