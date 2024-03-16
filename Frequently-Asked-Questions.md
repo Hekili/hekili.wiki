@@ -116,7 +116,7 @@ If you answered yes to all of these, ask in our discord!
 
 <details> 
   <summary>What are the recommended settings for X? How do I make it more efficient or faster? </summary>
-   <br> <p><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide">Check out this community-made guide for recommendations</a></p>
+   <br> <p><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide">Check out this community-made settings/config guide for recommendations</a></p>
 
 </details>
 
