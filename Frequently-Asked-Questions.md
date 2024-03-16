@@ -169,15 +169,3 @@ Once the PTR and SimulationCraft have stabilized a bit, the addon tends to updat
    <br> The developer of this addon has not, does not and will not support any form of automation/botting in World of Warcraft. Discussion of the sort is strictly prohibited in our community.
 </details>
 ***
-
-<details> 
-  <summary>Demo Expansion copy/paste </summary>
-   <br> Beep Boop
-</details>
-
-
-***
-
-
-
-
