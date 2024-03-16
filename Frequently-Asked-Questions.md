@@ -6,7 +6,7 @@ These are the most commonly asked questions and issues experienced by users
 | [UI / Display](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#ui--display) | - My keybinds are wrong!<br> - How do I change the icon for a spell<br>- What's up with SpellFlash?<br>- Can I modify the flash texture? |
 | [Configuration / Customization](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#configuration--customization) | - What are the recommended settings for X? How do I make it more efficient or faster? |
 | [Custom Rotation/Priority](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#custom-rotationpriority) | - How do I import a profile from SIMC / Raidbots / Some YouTuber<br>- How do I make it so X ability does Y?<br>- How do I make a specific opener? |
-| [Development / Technical](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#development--technical) | - Vanilla classic / SoM / SoD?<br>- Wrath classic?<br>- PTR when?<br>- I downgraded to fix an issue, what now?<br>- Addon CPU Usage says Hekili is using 60% of my CPU!<br><br>-Automation / Clickable weakaura?|
+| [Development / Technical](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#development--technical) | - Vanilla classic / SoM / SoD?<br>- Wrath classic?<br>- PTR when?<br>- I downgraded to fix an issue, what now?<br>- Addon CPU Usage says Hekili is using 60% of my CPU!<br>-Automation / Clickable weakaura?|
 
 # FAQ & Common Issues
 > [!TIP]
