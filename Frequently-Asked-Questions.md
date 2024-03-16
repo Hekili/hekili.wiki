@@ -125,12 +125,12 @@ If you answered yes to all of these, ask in our discord!
 
 <details> 
   <summary>How do I make it so X ability does Y? </summary>
-   <br> Refer to [this page about customizing the APL](https://github.com/Hekili/hekili/wiki/Custom-Priorities)
+   <br> Refer to <p><a href="https://github.com/Hekili/hekili/wiki/Custom-Priorities">this page about customizing the APL</a></p>
 </details>
 
 <details> 
   <summary>How do I make a specific opener? </summary>
-   <br> You don't want to, as it could cause a lot of issues. What if a certain ability is missed? What if someone pulls the boss early? The addon is based on action priority lists, just like the sims. However, if you are determined to do so you can refer to [this page about customizing the APL](https://github.com/Hekili/hekili/wiki/Custom-Priorities)
+   <br> You don't want to, as it could cause a lot of issues. What if a certain ability is missed? What if someone pulls the boss early? The addon is based on action priority lists, just like the sims. However, if you are determined to do so you can refer to <p><a href="https://github.com/Hekili/hekili/wiki/Custom-Priorities">this page about customizing the APL</a></p>
 </details>
 
 ***
