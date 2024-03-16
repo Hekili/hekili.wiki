@@ -1,5 +1,10 @@
+> [!WARNING]  
+> This page is under Construction! Check back soon.
+
+***
+
 > [!NOTE]  
-> This is a community-created guide, not created by the developer himself.<br>Actual content to be formatted/revised .. info dump below.
+> This is a community-created guide, not created by the developer himself.
 
 
 
