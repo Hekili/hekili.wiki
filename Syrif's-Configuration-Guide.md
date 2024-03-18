@@ -3,29 +3,36 @@
 
 ***
 
-> [!NOTE]  
-> This is a community-created guide, not created by the developer himself.
-
-
 # Syrif's Hekili Configuration Guide
 ## What is this guide?
 This guide is meant to help you make some basic configuration changes to Hekili to have it working better out-of-the-box for ***all*** specs.
-### Does Syrif's opinion matter? 
-***My wife says no :upside_down:*** .. but I have done a lot of coaching and customization with this addon and really pushed it to its limit in high end content.
-- Hekili user since 9.0
-- Straight 99s heroic raid Multiple classes/specs
-- CE (Sarkareth)
-- 3.5k io (DF Season 2)
-- multiple 99s and a 90-95 average mythic raid
-- Custom APL written for Fistweave (no it's not available anymore pls don't ask)
-### Is the addon even any good?? My class discord flames anyone who mentions it.
-- [Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
-- Hekili logs
- - [BM Hunter CE Abberus](https://www.warcraftlogs.com/character/id/72999928#difficulty=5&zone=33)
- - [BM Hunter Heroic Abberus](https://www.warcraftlogs.com/character/id/72999928#difficulty=4&zone=33)
- - [Shadowpriest Season 2 high keys](https://raider.io/characters/us/zuljin/Syrifpriest?season=season-df-2)
- - [Current tier prog](https://www.warcraftlogs.com/character/id/77642992)
- - [Me learning a brand new class this tier with Hekili](https://raider.io/characters/us/stormrage/Syrifmage)
+> [!NOTE]  
+> This is a community-created guide, not created by the developer himself.
+
+### Does Syrif's opinion matter? Is this addon even good? My class discord flames anyone who mentions it.
+My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I have done a lot of coaching and customization with this addon and really pushed it to its limit in high end content.
+
+<details> 
+  <summary>Credentials / results </summary>
+<ul>
+<li>Hekili user since 9.0</li>
+<li>Raid<ul>
+<li><a href="https://www.warcraftlogs.com/character/id/77642992#zone=33">CE Abberus</a></li>
+<li><a href="https://www.warcraftlogs.com/character/id/77642992#zone=33&amp;difficulty=4">BM Hunter Heroic Abberus 99 avg</a></li>
+<li><a href="https://www.warcraftlogs.com/character/id/77642992">Current tier prog</a></li>
+</ul>
+</li>
+<li>Mythic+<ul>
+<li><a href="https://raider.io/characters/us/zuljin/Syrifpriest?season=season-df-2">Shadowpriest Season 2 3.5k io</a></li>
+<li><a href="https://raider.io/characters/us/stormrage/Syrifmage">Playing mage for the first time ever</a></li>
+</ul>
+</li>
+<li>Custom APL written for Fistweave, Fire Mage (no it&#39;s not available anymore pls don&#39;t ask)</li>
+<li><a href="https://github.com/Hekili/hekili/assets/139663837/12e1c291-a7b8-4660-87cb-5d98ea524139">Heroic Coaching</a></li>
+<li><a href="https://github.com/Hekili/hekili/assets/139663837/88ac0b36-00f2-46ad-ae86-8baf61c803c4">Getting flamed by class discords for saying Hekili is fine</a></li>
+</ul>
+</details>
+
 ### Can I actually get good at a spec using this addon? Or will it be like having training wheels forever
  I like to think I did (see above). A lot of people have a lot of opinions on this, personally I believe it's simply a tool and what it does for you depends on how you use it. To me, it's no different than a class weakaura pack which feeds you information about procs, buffs, uptime, etc. You can choose to learn from it or you can choose not to. You can choose to apply context by doing things like Cooldown Toggling (add link) and following the mentality in the Advanced Guide (still under construction).
 
@@ -140,3 +147,7 @@ Another trick that can help with managing Fire Blast is to put Fire Blast on one
 ```
 Hekili:TA1wZnQnu4FrXdGnG5Xex7gpnb7gyNE5bTvgKnAIarfc749H(BVNJe2yyDNDNP7Kmd665Y3335itCjPKKCQMrI9C8M546fmXXD28PbKe95AgjPrFwaFQPNfsAoE8TkEjvDghYkRLNyQswL2mTIUtWYjprsoiKNWVub)qfj5LLRG93lR0jw7L(86f)YMpL(Y64LKKZKyhsYhK4hC9ijzsHub2l218VhS5K5UrboHrK4P4rJNH7ObZxLvaNn5PnPPBETZd8VaPJBij5VBzT2WbxNK8OItf)ZFftvki60Dr5Wa34CE1bawy7PTc9W4XzsKFxiHdWOzYuV(aQuMJOf)dM4w)xWpuairHgMaNIxLZZOAPQzK3)WaexYQ3w)ZpNERzm4eC)DTCHEDfUKuLZuOZt0u1bMEGf3DXI94IxWf4Ei215RBOORSZxZhUMm3TpT)pWxfT6aBukALv0DCbxF2CxbTPyuuNjl3r12rxD(Q5H(rrZMo1pWZnAAKhz)d(t7dOvbZIIM66577f54f4hG7h0hKnT11kwtdA2DcE174G9avLBGgystnd8pqPGkCNc5Rk88XUooDN8P(vXZBLAbEMKfP8flJtx(gkEe0ZgUyi0)DILJPG9uqwDraCx0UJOzIJT8fsPixEQYeJw8(ZFo(XEkpDZwBfj7dnRk3kkhCv0z7SARHmZEEpTyktYa6RzurITczCXQUGN9Ufq9X5VZy1pcqEM(nQMlrxw1wUotcboCviJwb83mGUJMpl0jC2CxKsNnhXHvpe4f5hgg6fonk0jyEiUL)aP2xKYslGPOLSxyhbgc4sGD4n1a)SvYrGeqdi(P1qmunUGCi711n7cjFpMcyiFNXfYxAp9DW(FZEwGmdqRJSujjjzXBlxg3LFjAfvtjjVU8Nw)Px7SKP)oxbymKCx7OCINRlaFcYC5(9nm9VtIdVJcWKVMU7xZ5MAAgY7afMuWmT0UXo)X96F19eIDMH3pVd7awD4)DbYWNrU43RXkRMcyc7xrKWEdq6kWNSYOnMjw4(LVEPfF744m(E1LZV6E1KzBLk9MJmLIBRF)aVQD5)0koNeCRf6E7YBGg8MThj2glwwwc3P0IraNtB0BzkUeAP5c0vfis6F(oP2o45osevTfqyUPSIVybAZUd8BwXcU)rEdVRXnqC08JaIB9F9rJuRRVnMKOTEv2wPT9nOItydrt6BouQ55kZcurDb1msFDXlVLI6hqPimWxElvGFvmAgwdy0Os7NwTSekmYSnZQpw)JoEU(Zn6AB0vuRn)r(3)
 ```
+
+
+
+![image](https://github.com/Hekili/hekili/assets/139663837/12e1c291-a7b8-4660-87cb-5d98ea524139)
