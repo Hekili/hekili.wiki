@@ -72,25 +72,35 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 ***
 
 ## Setting up the visual display
-## Weakauras and Weakaura UIs
+### Weakauras and Weakaura UIs
 [Go here](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs) to see the current list of weakauras!
 
 
-## Displays
+### Displays
+
+<details> 
+  <summary>Import Syrif's Visual display to skip some steps </summary>
+   <br> <p><code>Hekili:TA1wZnQnu4FrXdGnG5Xex7gpnb7gyNE5bTvgKnAIarfc749H(BVNJe2yyDNDNP7Kmd665Y3335itCjPKKCQMrI9C8M546fmXXD28PbKe95AgjPrFwaFQPNfsAoE8TkEjvDghYkRLNyQswL2mTIUtWYjprsoiKNWVub)qfj5LLRG93lR0jw7L(86f)YMpL(Y64LKKZKyhsYhK4hC9ijzsHub2l218VhS5K5UrboHrK4P4rJNH7ObZxLvaNn5PnPPBETZd8VaPJBij5VBzT2WbxNK8OItf)ZFftvki60Dr5Wa34CE1bawy7PTc9W4XzsKFxiHdWOzYuV(aQuMJOf)dM4w)xWpuairHgMaNIxLZZOAPQzK3)WaexYQ3w)ZpNERzm4eC)DTCHEDfUKuLZuOZt0u1bMEGf3DXI94IxWf4Ei215RBOORSZxZhUMm3TpT)pWxfT6aBukALv0DCbxF2CxbTPyuuNjl3r12rxD(Q5H(rrZMo1pWZnAAKhz)d(t7dOvbZIIM66577f54f4hG7h0hKnT11kwtdA2DcE174G9avLBGgystnd8pqPGkCNc5Rk88XUooDN8P(vXZBLAbEMKfP8flJtx(gkEe0ZgUyi0)DILJPG9uqwDraCx0UJOzIJT8fsPixEQYeJw8(ZFo(XEkpDZwBfj7dnRk3kkhCv0z7SARHmZEEpTyktYa6RzurITczCXQUGN9Ufq9X5VZy1pcqEM(nQMlrxw1wUotcboCviJwb83mGUJMpl0jC2CxKsNnhXHvpe4f5hgg6fonk0jyEiUL)aP2xKYslGPOLSxyhbgc4sGD4n1a)SvYrGeqdi(P1qmunUGCi711n7cjFpMcyiFNXfYxAp9DW(FZEwGmdqRJSujjjzXBlxg3LFjAfvtjjVU8Nw)Px7SKP)oxbymKCx7OCINRlaFcYC5(9nm9VtIdVJcWKVMU7xZ5MAAgY7afMuWmT0UXo)X96F19eIDMH3pVd7awD4)DbYWNrU43RXkRMcyc7xrKWEdq6kWNSYOnMjw4(LVEPfF744m(E1LZV6E1KzBLk9MJmLIBRF)aVQD5)0koNeCRf6E7YBGg8MThj2glwwwc3P0IraNtB0BzkUeAP5c0vfis6F(oP2o45osevTfqyUPSIVybAZUd8BwXcU)rEdVRXnqC08JaIB9F9rJuRRVnMKOTEv2wPT9nOItydrt6BouQ55kZcurDb1msFDXlVLI6hqPimWxElvGFvmAgwdy0Os7NwTSekmYSnZQpw)JoEU(Zn6AB0vuRn)r(3)</code></p>
+
+![image](https://github.com/Hekili/hekili/assets/139663837/30fdc7a9-4844-4bfe-a58f-b241837caf2e)
+
+
+</details>
+
 **__*NOTE:*__** my profile export can be found [here](<https://discord.com/channels/307520968895627264/1190019880909537290/1200316402599460934>) and it should be imported [here](<https://cdn.discordapp.com/attachments/1124456774737612981/1200316771979231282/image.png>). Doing this allows you to skip most of these steps.
-### From the `Displays` -> `Primary` -> `Icons` tab, [do the following](<https://cdn.discordapp.com/attachments/1124456774737612981/1200313486253760592/image.png?ex=65c5ba0b&is=65b3450b&hm=f59cb9e38f4af85945d34da04b5f5f890e0ec0e8808983ea518b5fece1651f31&>)
+#### From the `Displays` -> `Primary` -> `Icons` tab, [do the following](<https://cdn.discordapp.com/attachments/1124456774737612981/1200313486253760592/image.png?ex=65c5ba0b&is=65b3450b&hm=f59cb9e38f4af85945d34da04b5f5f890e0ec0e8808983ea518b5fece1651f31&>)
 - Make your display either 3 or 4 `Icons Shown`. Personally I do 3, adding more buttons takes more resources and they often end up changing due to procs anwyays
 - Make button #1 larger than the next 2-3 by making the size of `Primary Icon` larger than `Queued Icon` right below it on the same tab
-### Move to the `Keybinds` tab and [do the following](<https://cdn.discordapp.com/attachments/1124456774737612981/1200314406203039774/image.png?ex=65c5bae7&is=65b345e7&hm=95b775b3a22e9927280dd1be99e43df8877379f057e5186b0175910ca09bd3a0&>)
+#### Move to the `Keybinds` tab and [do the following](<https://cdn.discordapp.com/attachments/1124456774737612981/1200314406203039774/image.png?ex=65c5bae7&is=65b345e7&hm=95b775b3a22e9927280dd1be99e43df8877379f057e5186b0175910ca09bd3a0&>)
 - Make sure the keybinds are larger and outlined, especially if your keybinds are not 100% memorized.
 - I also recommend centering it
-### Place the rotation [beneath your characters feet with enough room to see swirlies below you](<https://cdn.discordapp.com/attachments/1124456774737612981/1200334418179539016/image.png>). If you want to do it vertically, do it beside your character but I've personally always done horizontal.
+#### Place the rotation [beneath your characters feet with enough room to see swirlies below you](<https://cdn.discordapp.com/attachments/1124456774737612981/1200334418179539016/image.png>). If you want to do it vertically, do it beside your character but I've personally always done horizontal.
 - You can do this by dragging the icon display while Hekili's options are open. You can drag the UI window out of the way if needed.
-### Actionbar flash mode (Spellflash) 
+#### Actionbar flash mode (Spellflash) 
 - If you are interested in using spellflash instead of the Hekili queue, [go here and configure it](<https://cdn.discordapp.com/attachments/1124456774737612981/1200316141814423612/image.png>)
  - Try it if you wish. I've heard it works great for heavy-proc specs.
  - Has an issue with macros, see #faq for more details
-### From the `Toggles` in the upper-left, tab go to  `Interrupts and Defensives` and choose [one of the following for your interrupts](<https://cdn.discordapp.com/attachments/1124456774737612981/1200318414615486484/image.png>):
+#### From the `Toggles` in the upper-left, tab go to  `Interrupts and Defensives` and choose [one of the following for your interrupts](<https://cdn.discordapp.com/attachments/1124456774737612981/1200318414615486484/image.png>):
 - Disable it or enable it, or
 - Enable the `Filter M+ Interrupts (DF Season 3)`
 - Showing separately is up to you
