@@ -1,11 +1,26 @@
 > [!WARNING]  
 > This page is under Construction! Check back soon.
 
-# Syrif's Hekili Configuration Guide
-## What is this guide?
-This guide is meant to help you make some basic configuration changes to Hekili to have it working better out-of-the-box for ***all*** specs.
 > [!NOTE]  
 > This is a community-created guide, not created by the developer himself.
+
+# Syrif's Hekili Configuration Guide
+## Guide Contents
+| **Category** | **Topics** |
+| :---: | --- |
+| [What is this guide?](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide#what-is-this-guide) | - What is this guide?<br>- Why should I trust you?<br>- Can I actually get good at a spec using this addon? |
+| [Setting up the Visual display](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide#setting-up-the-visual-display-1) | - Weakauras & Weakaura UIs<br>- Displays |
+| [Configuration and Settings](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide#configuration--settings) | - Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Keybinds<br>- Macros |
+
+
+## What is this guide?
+This guide is meant to help you make some basic configuration changes to Hekili to have it working better out-of-the-box for ***all*** specs.
+
+
+> [!TIP]
+> This is a general guide, if you're looking for class-specific tips, check out [Class / Spec specific tips/tricks](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
+
+
 
 ***
 
@@ -38,25 +53,14 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 
 *** 
 
-# Guide Table of Contents
-### [Setting up the Visual display](https://discord.com/channels/307520968895627264/1190019880909537290/1190020132899143690)
-- Weakauras
-- Weakaura UIs
-- Displays
-### [Configuration and Settings](https://discord.com/channels/307520968895627264/1190019880909537290/1190020248150220851)
-- Trinkets
-- Addon Performance
-- Subjective Settings
-- Keybinds
-- Macros
-### [Class / Spec specific tips/tricks](<https://discord.com/channels/307520968895627264/1190019880909537290/1190020626740695080>)
-- Fire Mage: Fire blast modification for smoother gameplay
-### [Syrif's Guide To-do List](<https://discord.com/channels/307520968895627264/1190019880909537290/1190314181212254248>)
-───────────────────────────────
 
-# Setting up the visual display
-[**click here return to the top**](<https://discord.com/channels/307520968895627264/1190019880909537290/1190020012841390111>)
-───────────────────────────────
+***
+
+## Setting up the visual display
+## Weakauras and Weakaura UIs
+[Go here](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs) to see the current list of weakauras!
+
+
 ## Displays
 **__*NOTE:*__** my profile export can be found [here](<https://discord.com/channels/307520968895627264/1190019880909537290/1200316402599460934>) and it should be imported [here](<https://cdn.discordapp.com/attachments/1124456774737612981/1200316771979231282/image.png>). Doing this allows you to skip most of these steps.
 ### From the `Displays` -> `Primary` -> `Icons` tab, [do the following](<https://cdn.discordapp.com/attachments/1124456774737612981/1200313486253760592/image.png?ex=65c5ba0b&is=65b3450b&hm=f59cb9e38f4af85945d34da04b5f5f890e0ec0e8808983ea518b5fece1651f31&>)
