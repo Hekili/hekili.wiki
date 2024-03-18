@@ -1,17 +1,30 @@
-> [!WARNING]  
-> This page is under Construction! Check back soon.
+<h1 align="center">Syrif's Hekili Configuration Guide</h1>
 
-> [!NOTE]  
-> This is a community-created guide, not created by the developer himself.
+<h2 align="center" id="guide-contents">Guide Contents</h2>
+<table align="center">
+<thead>
+<tr>
+<th style="text-align:center"><strong>Category</strong></th>
+<th><strong>Topics</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide#what-is-this-guide">What is this guide?</a></td>
+<td>- What is this guide?<br>- Why should I trust you?<br>- Can I actually get good at a spec using this addon?</td>
+</tr>
+<tr>
+<td style="text-align:center"><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide#setting-up-the-visual-display-1">Setting up the Visual display</a></td>
+<td>- Weakauras &amp; Weakaura UIs<br>- Displays</td>
+</tr>
+<tr>
+<td style="text-align:center"><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide#configuration--settings">Configuration and Settings</a></td>
+<td>- Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Keybinds<br>- Macros</td>
+</tr>
+</tbody>
+</table>
 
-# Syrif's Hekili Configuration Guide
-## Guide Contents
-| **Category** | **Topics** |
-| :---: | --- |
-| [What is this guide?](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide#what-is-this-guide) | - What is this guide?<br>- Why should I trust you?<br>- Can I actually get good at a spec using this addon? |
-| [Setting up the Visual display](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide#setting-up-the-visual-display-1) | - Weakauras & Weakaura UIs<br>- Displays |
-| [Configuration and Settings](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide#configuration--settings) | - Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Keybinds<br>- Macros |
-
+***
 
 ## What is this guide?
 This guide is meant to help you make some basic configuration changes to Hekili to have it working better out-of-the-box for ***all*** specs.
@@ -20,6 +33,8 @@ This guide is meant to help you make some basic configuration changes to Hekili 
 > [!TIP]
 > This is a general guide, if you're looking for class-specific tips, check out [Class / Spec specific tips/tricks](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
 
+> [!NOTE]  
+> This is a community-created guide, not created by the developer himself.
 
 
 ***
