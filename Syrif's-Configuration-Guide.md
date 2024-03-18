@@ -7,18 +7,6 @@
 > This is a community-created guide, not created by the developer himself.
 
 
-
-
-***
-
-***
-
-***
-
-
-
-
-
 # Syrif's Hekili Configuration Guide
 ## What is this guide?
 This guide is meant to help you make some basic configuration changes to Hekili to have it working better out-of-the-box for ***all*** specs.
@@ -31,23 +19,23 @@ This guide is meant to help you make some basic configuration changes to Hekili 
 - multiple 99s and a 90-95 average mythic raid
 - Custom APL written for Fistweave (no it's not available anymore pls don't ask)
 ### Is the addon even any good?? My class discord flames anyone who mentions it.
-- [Spec tier list](<https://github.com/Hekili/hekili/wiki/Specialization-Tier-List>)
+- [Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
 - Hekili logs
- - [BM Hunter CE Abberus](<https://www.warcraftlogs.com/character/id/72999928#difficulty=5&zone=33>)
- - [BM Hunter Heroic Abberus](<https://www.warcraftlogs.com/character/id/72999928#difficulty=4&zone=33>)
- - [Shadowpriest Season 2 high keys](<https://raider.io/characters/us/zuljin/Syrifpriest?season=season-df-2>)
- - [Current tier prog](<https://www.warcraftlogs.com/character/id/77642992>)
- - [Me learning a brand new class this tier with Hekili](<https://raider.io/characters/us/stormrage/Syrifmage>)
+ - [BM Hunter CE Abberus](https://www.warcraftlogs.com/character/id/72999928#difficulty=5&zone=33)
+ - [BM Hunter Heroic Abberus](https://www.warcraftlogs.com/character/id/72999928#difficulty=4&zone=33)
+ - [Shadowpriest Season 2 high keys](https://raider.io/characters/us/zuljin/Syrifpriest?season=season-df-2)
+ - [Current tier prog](https://www.warcraftlogs.com/character/id/77642992)
+ - [Me learning a brand new class this tier with Hekili](https://raider.io/characters/us/stormrage/Syrifmage)
 ### Can I actually get good at a spec using this addon? Or will it be like having training wheels forever
  I like to think I did (see above). A lot of people have a lot of opinions on this, personally I believe it's simply a tool and what it does for you depends on how you use it. To me, it's no different than a class weakaura pack which feeds you information about procs, buffs, uptime, etc. You can choose to learn from it or you can choose not to. You can choose to apply context by doing things like Cooldown Toggling (add link) and following the mentality in the Advanced Guide (still under construction).
 
 ───────────────────────────────
 # Guide Table of Contents
-### [Setting up the Visual display](<https://discord.com/channels/307520968895627264/1190019880909537290/1190020132899143690>)
+### [Setting up the Visual display](https://discord.com/channels/307520968895627264/1190019880909537290/1190020132899143690)
 - Weakauras
 - Weakaura UIs
 - Displays
-### [Configuration and Settings](<https://discord.com/channels/307520968895627264/1190019880909537290/1190020248150220851>)
+### [Configuration and Settings](https://discord.com/channels/307520968895627264/1190019880909537290/1190020248150220851)
 - Trinkets
 - Addon Performance
 - Subjective Settings
