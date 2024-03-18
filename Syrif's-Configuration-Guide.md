@@ -1,19 +1,19 @@
 > [!WARNING]  
 > This page is under Construction! Check back soon.
 
-***
-
 # Syrif's Hekili Configuration Guide
 ## What is this guide?
 This guide is meant to help you make some basic configuration changes to Hekili to have it working better out-of-the-box for ***all*** specs.
 > [!NOTE]  
 > This is a community-created guide, not created by the developer himself.
 
+***
+
 ### Does Syrif's opinion matter? Is this addon even good? My class discord flames anyone who mentions it.
 My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I have done a lot of coaching and customization with this addon and really pushed it to its limit in high end content.
 
 <details> 
-  <summary>Credentials / results </summary>
+  <summary>Syrif's Credentials / results </summary>
 <ul>
 <li>Hekili user since 9.0</li>
 <li>Raid<ul>
@@ -36,7 +36,8 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 ### Can I actually get good at a spec using this addon? Or will it be like having training wheels forever
  I like to think I did (see above). A lot of people have a lot of opinions on this, personally I believe it's simply a tool and what it does for you depends on how you use it. To me, it's no different than a class weakaura pack which feeds you information about procs, buffs, uptime, etc. You can choose to learn from it or you can choose not to. You can choose to apply context by doing things like Cooldown Toggling (add link) and following the mentality in the Advanced Guide (still under construction).
 
-───────────────────────────────
+*** 
+
 # Guide Table of Contents
 ### [Setting up the Visual display](https://discord.com/channels/307520968895627264/1190019880909537290/1190020132899143690)
 - Weakauras
