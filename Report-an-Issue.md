@@ -29,7 +29,7 @@ Tickets can be:
 > - A snapshot uploaded to Pastebin (or similar)
 > - A [Raidbots Quicksim](https://www.raidbots.com/simbot/quick) of your character with the same talents and gear as the snapshot
 > - Logs, if applicable
-
+> - Error messages
 
 ## How to get a snapshot
 
