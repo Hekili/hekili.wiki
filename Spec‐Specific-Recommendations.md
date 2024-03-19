@@ -1,6 +1,10 @@
 > [!WARNING]  
 > This page is under Construction! Check back soon.
 
+#Priest
+## Shadow
+### Targeting
+Turn target swaps off
 
 # Mage
 ## Fire Mage
