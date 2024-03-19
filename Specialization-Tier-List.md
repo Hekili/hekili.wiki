@@ -10,7 +10,7 @@ Tier | Specializations
 --- | ---
 S | Feral, Retribution, Enhancement, Outlaw, Fury
 A | Frost DK, Havoc, Beast Mastery\*, Windwalker, Assassination, Subtlety, Affliction\*, Arms
-B | Arcane\*, Frost Mage\*, Unholy, Balance, Marksmanship\*, Survival, Shadow\*, Elemental, Demonology\*, Destruction
+B | Arcane\*, Frost Mage\*, Unholy, Balance, Augmentation, Marksmanship\*, Survival, Shadow\*, Elemental, Demonology\*, Destruction
 C | 
 D | Fire\*,\*\*
 
