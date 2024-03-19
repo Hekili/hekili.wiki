@@ -1,13 +1,28 @@
-> [!WARNING]  
-> This page is under Construction! Check back soon.
+Hekili uses Github to manage issues/ticket.
+
+Tickets can be:
+- **In-Game Errors**:  Includes error messages from BugSack/BugGrabber or `/hekili` > `Warnings`
+- **Priority/Recommendation Issues**:  You disagree with the addon's recommendations or recommendations are not shown these require a snapshot that shows the recommendation you disagreed with
+- **Feature Request**:  You want to propose a new feature that doesn't exist in the addon, and it is not either of the other ticket types
 
 ***
 
+> [!WARNING]  
+> **Ticket Pre-requisites**
+> Before submitting a ticket, confirm the following things
+> - You have a Github account
+> - You have downloaded the _**latest version**_ of the addon
+> - You're not playing on a private server
+> - You checked for existing tickets so that you don't open a duplicate
+>   - [In-Game Errors](https://github.com/Hekili/hekili/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc)
+>   - [Request a new feature](https://github.com/Hekili/hekili/labels/enhancement)
+>   - [Rotation / Recommendation Issues](https://github.com/Hekili/hekili/labels/recommendation)
 
-The decision-making process for this addon can be complicated, sometimes leading to recommendations that appear questionable.  Upon review, these situations usually end up falling into one of the following categories:
+To report an issue (or suspected issue), please [Submit a ticket on Github](https://github.com/Hekili/hekili/issues)
 
-1. The recommendation is correct based on the simulation profile, but differs (slightly) from popular guides.
-2. There is a typo or minor modeling error in the addon for a particular specialization or ability.
-3. The mechanics of an ability (talent, trait, buff) have not yet been modeled in the addon.
+Before submitting a ticket, make sure you have collected the following information
 
-In order to review the addon's recommendations for accuracy, there are two approaches available:  **Live Review** and **Snapshots**.
+| **Ticket Type** | **Info** |
+| :---: | --- |
+| ALL ticket types | <br>- A description of the issue/request<br>|
+
