@@ -1,9 +1,9 @@
 # Performance based questions, in-depth explanations of some settings
 
 ### Icons Displayed
-> > The more icons that are displayed, the more time the addon spends generating recommendations to fill those icon slots.  Conversely, if you want to save some CPU time, you can set your Primary and AOE displays to show fewer icons.  If you are playing a specialization that involves a lot of RNG, you may find that only 1 or 2 icons are truly useful as your recommendations otherwise shift due to procs that cannot be anticipated in advance.
+> The more icons that are displayed, the more time the addon spends generating recommendations to fill those icon slots.  Conversely, if you want to save some CPU time, you can set your Primary and AOE displays to show fewer icons.  If you are playing a specialization that involves a lot of RNG, you may find that only 1 or 2 icons are truly useful as your recommendations otherwise shift due to procs that cannot be anticipated in advance.
 ### Displays Shown
-> > For each display that is shown, the addon conducts a "reset" before generating recommendations.  This means that having displays shown separately is slightly more expensive than displaying all recommendations in your Primary and AOE displays.  However, it is usually worth the tradeoff to go ahead and have Interrupts shown separately if that is how you prefer the addon to function.
+> For each display that is shown, the addon conducts a "reset" before generating recommendations.  This means that having displays shown separately is slightly more expensive than displaying all recommendations in your Primary and AOE displays.  However, it is usually worth the tradeoff to go ahead and have Interrupts shown separately if that is how you prefer the addon to function.
 ### Performance Options
 > In your specialization's settings, there is a Performance tab that includes some settings that can help you to reduce the addon's impact on your CPU.
 ### Set Update Period
