@@ -148,11 +148,13 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 ***
 
 ***
+> [!WARNING]  
+> This page is under Construction! Anything below this message may have broken links.
+***
 
 ***
 
 # Configuration & Settings
-[**click here to return to the top**](<https://discord.com/channels/307520968895627264/1190019880909537290/1190020012841390111>)
 ### Trinkets
 - [Turn off most trinkets](<https://cdn.discordapp.com/attachments/1124456774737612981/1200319240520089640/image.png?ex=65c5bf67&is=65b34a67&hm=1f28070709a424fff486b6c6de48afb9d44ff86b3247a03a988f754894e0124c&>) (under the `Gear and Items` tab), unless you need to do something really specific with a trinket such as puzzlebox
  - Most trinkets will be macro'd to your CDs anwyays, so this just makes noise in the rotation bar by leaving it on. 
