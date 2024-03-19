@@ -1,5 +1,3 @@
-<h1 align="center">Syrif's Hekili Configuration Guide</h1>
-
 <h2 align="center" id="guide-contents">Guide Contents</h2>
 <table align="center">
 <thead>
