@@ -1,10 +1,6 @@
 > [!WARNING]  
 > This page is under Construction! Check back soon.
 
-![image](https://github.com/Hekili/hekili/assets/139663837/da36d4a4-70de-4907-99dc-2d84176b3c8c)
-
-
-
 # Priest
 ## Shadow
 ### Targeting
