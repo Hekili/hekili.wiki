@@ -1,6 +1,6 @@
 # Performance based questions, in-depth explanations of some settings
-**Click to reveal, as it's a bit wordy.**
-|| ### Icons Displayed
+
+### Icons Displayed
 > > The more icons that are displayed, the more time the addon spends generating recommendations to fill those icon slots.  Conversely, if you want to save some CPU time, you can set your Primary and AOE displays to show fewer icons.  If you are playing a specialization that involves a lot of RNG, you may find that only 1 or 2 icons are truly useful as your recommendations otherwise shift due to procs that cannot be anticipated in advance.
 ### Displays Shown
 > > For each display that is shown, the addon conducts a "reset" before generating recommendations.  This means that having displays shown separately is slightly more expensive than displaying all recommendations in your Primary and AOE displays.  However, it is usually worth the tradeoff to go ahead and have Interrupts shown separately if that is how you prefer the addon to function.
@@ -16,4 +16,3 @@
 > Example: If it takes 12ms on average to generate a set of recommendations for your character, and you normally get 100 FPS, then the addon is likely to cause a small impact to your framerate when its updates delay the next frame by 2ms.  If you set the Maximum Update Time to 6ms, the addon will do 6ms of work in one frame and 6ms of work in the next frame.  This means that there should be no delayed frames, but that the addon's recommendations will be completed 4ms later.
 
 > If you reduce this value too low, you can cause the addon to take a very long time to finish calculating its recommendations.  For example, if set to 1ms, then it would take the addon 12 frames at (with each frame taking 10ms of actual time) before its recommendations are complete.  That means a 12ms set of recommendations will end up taking 120ms to calculate and display.
-> ||
