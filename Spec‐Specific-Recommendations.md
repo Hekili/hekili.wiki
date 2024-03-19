@@ -1,8 +1,12 @@
 > [!WARNING]  
 > This page is under Construction! Check back soon.
 
+![image](https://github.com/Hekili/hekili/assets/139663837/da36d4a4-70de-4907-99dc-2d84176b3c8c)
+
+
+
 # Priest
-## Shadow
+## ![image](https://github.com/Hekili/hekili/assets/139663837/b464e8bb-a0be-4f10-ab23-c7f63a2e2e89) Shadow
 ### Targeting
 Turn target swaps off
 
