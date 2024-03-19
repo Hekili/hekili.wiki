@@ -10,7 +10,7 @@
 > The following section will give an overview of the settings. If you would like to see recommendations on what settings to use, you can check out the [Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide) by one of our community members.
 
 
-# Brief overview of the settings
+# Overview of the addon settings
 ## Toggles: Display Control
 The addon's default mode is to show you the Primary display, which will automatically adjust itself based on the number of enemies detected and other factors.  This is called "Automatic" mode and it generally works for most people. 
 
