@@ -8,8 +8,6 @@
   * [Spec-Specific Tips, Tricks & Settings](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
 * [Customizing the APL](https://github.com/Hekili/hekili/wiki/Custom-Priorities)
 * [Report an issue](https://github.com/Hekili/hekili/wiki/Report-An-Issue)
+* [Advanced Technical Info](https://github.com/Hekili/hekili/wiki/Advanced-Technical-Info)
 * [Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
 * [Support this Addon](https://github.com/Hekili/hekili/wiki/Support-the-Developer-and-Addon!)
-
-
-
