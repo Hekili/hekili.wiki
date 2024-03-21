@@ -12,8 +12,8 @@ Hekili is a priority helper addon for **World of Warcraft** that can make recomm
 ## Demonstration
 
 Click to watch some video demonstration / showcase from one of our community members in higher end 10.2 content!
-### Shadowpriest Demo: +25 Darkheart
-[![Hekili Shadowpriest Demo: +25 Darkheart](https://img.youtube.com/vi/4SnBAogypWk/0.jpg)](https://www.youtube.com/watch?v=4SnBAogypWk)
+### Shadowpriest Demo: +28 Ataldazar
+https://youtu.be/V9Z5AFM_tT4
 
 ### BM Hunter Demo: Mythic Smolderon Prog Kill
 [![BM Hunter Demo: Mythic Smolderon Prog Kill](https://img.youtube.com/vi/4AIcN8xH-ZE/0.jpg)](https://www.youtube.com/watch?v=4AIcN8xH-ZE)
