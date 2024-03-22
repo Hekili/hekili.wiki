@@ -180,15 +180,20 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
 
 </details>
 
+<details> 
+  <summary>Some general tips on WoW CPU/fps performance? </summary>
+   <br> Watch this video by Quazii on WoW settings: https://www.youtube.com/watch?v=-vR6nJLLoe4
+
+</details>
+
+
 #### Spellqueuewindow
 - Set your spell queue window to ping + 150 as a baseline, adjust as necessary until it feels natural and you're able to change your globals "at the last second"
  - You can use [this weakaura](<https://wago.io/8g88Gj3sn>) or alternatively [this guide](<http://thedefiantguild.com/forums/discussion/15431.html>) to set the window
  - with a fast reaction time, this can allow you to apply last-second Hekili recommendations, and will make proc-heavy specs feel better.
  - with too small of a window, you may miss out on GCDs over the course of a fight
  - with too big of a window, you may cast the wrong GCD
-- Increasing your FPS and reducing your CPU use
- - [Watch this video by Quazii on WoW settings](<https://www.youtube.com/watch?v=-vR6nJLLoe4>)
- - Try Directx11 instead of Directx12. Results vary by card.
+
 ### Subjective settings
 - `SPEC`  -> `Core` tab
  - Read your spec options and see what makes sense for you. Try out different ones.
