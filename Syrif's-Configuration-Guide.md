@@ -154,14 +154,33 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 
 # Configuration & Settings
 ### Trinkets
-- [Turn off most trinkets](<https://cdn.discordapp.com/attachments/1124456774737612981/1200319240520089640/image.png?ex=65c5bf67&is=65b34a67&hm=1f28070709a424fff486b6c6de48afb9d44ff86b3247a03a988f754894e0124c&>) (under the `Gear and Items` tab), unless you need to do something really specific with a trinket such as puzzlebox
+- Turn off most trinkets (under the `Gear and Items` tab), unless you need to do something really specific with a trinket such as puzzlebox
  - Most trinkets will be macro'd to your CDs anwyays, so this just makes noise in the rotation bar by leaving it on. 
  - Unfortunately you need to do it per-trinket-per-spec, or turn off items completely in the action list.
+<details> 
+  <summary>How to turn off items/trinkets </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/0620de38-de8b-4b10-a3b5-7a456aa8bae7" alt="image"></p>
+
+</details>
+
+
+
 ### Addon Performance
-- ***IMPORTANT***: Under `[SPEC]` -> `Performance`, you should [***lower the setting***](<https://cdn.discordapp.com/attachments/1124456774737612981/1200324620709023795/image.png?ex=65c5c46a&is=65b34f6a&hm=e23717b1fdd589686a82619d42bbe706ef9d85e55cfe6a2e4e28d4f170ceada5&>) for `In-Combat Period` in order to get the fastest recommendations
- - This will make Hekili seem much faster/smoother
- - Slow pcs may struggle with this setting. If you do, reduce the 3 icons displayed, or make this time period a bit longer. Start with 0.05 or 0.1 and keep an eye on your FPS and input lag, the addon lag, etc. Adjust as needed until it feels good.
- - You will need to do this for each spec for now
+
+I have gone back and forth on the performance settings a lot in the last few months, but these are my current recommendations.
+
+#### In-Combat Timer
+This setting controls how often the addon will _**force**_ an update. It already updates on important events like procs, but you can make it update on an interval outside of that. The default setting forces it up update every 0.25 seconds, aka 4 times per second. You can lower this to a maximum of 0.05 seconds, which is 20 times per second.
+
+In my opinion, the best thing to do is make it as low as you can _**without impacting performance on the rest of your game**_. If you lower this setting but your CPU can't keep up, it's kind of pointless and the addon won't seem any better. But if your rig doesn't suffer from lowering this, you may experience faster/smoother recommendations (in my experience). You will need to do this for each spec.
+
+<details> 
+  <summary>Where do I change it? </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/281a9d1f-0905-4b01-897a-58ed390e0615" alt="image"></p>
+
+</details>
+
+#### Spellqueuewindow
 - Set your spell queue window to ping + 150 as a baseline, adjust as necessary until it feels natural and you're able to change your globals "at the last second"
  - You can use [this weakaura](<https://wago.io/8g88Gj3sn>) or alternatively [this guide](<http://thedefiantguild.com/forums/discussion/15431.html>) to set the window
  - with a fast reaction time, this can allow you to apply last-second Hekili recommendations, and will make proc-heavy specs feel better.
