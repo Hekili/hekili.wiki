@@ -141,15 +141,6 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 </details>
 </details>
 
-
-
-***
-
-***
-> [!WARNING]  
-> This page is under Construction! Anything below this message may have broken links.
-***
-
 ***
 
 # Configuration & Settings
@@ -184,8 +175,6 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
    <br> <p><a href="https://www.youtube.com/watch?v=-vR6nJLLoe4">Watch this video by Quazii on WoW settings</a></p>
 </details>
 
-***
-
 #### Spellqueuewindow
 - Set your spell queue window to ping + 150 as a baseline, adjust as necessary until it feels natural and you're able to change your globals "at the last second"
  - You can use [this weakaura](<https://wago.io/8g88Gj3sn>) or alternatively [this guide](<http://thedefiantguild.com/forums/discussion/15431.html>) to set the window
@@ -199,8 +188,33 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
 - `SPEC`  -> `Core` tab
  - Read your spec options and see what makes sense for you. Try out different ones.
  - For dot/ranged classes, you may need to play with **SPEC -> Targeting** to get it feeling right. Personally I turned target swaps off on my shadowpriest, but left them on with my feral. You'll figure out what feels right for you.
-- [Recommended Ranged Spec Settings](<https://cdn.discordapp.com/attachments/1124456774737612981/1200326302650073188/image.png?ex=65c5c5fb&is=65b350fb&hm=1c5a81dd6704eddb849899c7d51f90c3643562f116cf3d835501e1de6f4d9391&>)
-- [Recommended Melee Spec Settings](<https://cdn.discordapp.com/attachments/1124456774737612981/1200327796518563930/image.png?ex=65c5c75f&is=65b3525f&hm=8da986e1e67ec0e6aa9d612e4bb2527bf450d06c7dbe076358ee9b4e33f63aff&>)
+
+#### Recommended starting points for targeting settings
+Start with these, and adjust until it feels right for you.
+
+<details> 
+  <summary>Pet Classes </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/107fad5a-2528-4da1-bf6c-b2ec2450a7fd" alt="image"></p>
+</details>
+
+<details> 
+  <summary>Ranged Classes </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/de04de3f-6621-44c5-88c1-2606616b94b3" alt="image"></p>
+
+</details>
+
+<details> 
+  <summary>Melee Classes </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/3e16ed80-527d-49de-9c14-3a338025c136" alt="image"></p>
+
+</details>
+
+***
+
+***
+> [!WARNING]  
+> This page is under Construction! Anything below this message may have broken links.
+***
 
 ***
 
