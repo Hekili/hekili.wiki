@@ -33,6 +33,7 @@ This guide is meant to help you make some basic configuration changes to Hekili 
 
 > [!NOTE]  
 > This is a community-created guide, not created by the developer himself.
+> If you have more questions, feel free to ping `@syrif` in the Hekili Discord `#general` channel! :)
 
 <details> 
   <summary>Click me to see more! </summary>
