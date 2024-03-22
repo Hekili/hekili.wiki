@@ -3,7 +3,7 @@
 * [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started)
 * [FAQ & Common Issues](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
 * Community-Created Content
-  * [Syrif's Configuration Guide - WIP](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide)
+  * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide)
   * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs)
   * [Spec-Specific Tips, Tricks & Settings - WIP](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
 * [Customizing the APL - WIP](https://github.com/Hekili/hekili/wiki/Custom-Priorities)
