@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td style="text-align:center"><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide#configuration--settings">Configuration and Settings</a></td>
-<td>- Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Keybinds<br>- Macros</td>
+<td>- Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Macros</td>
 </tr>
 </tbody>
 </table>
@@ -160,10 +160,9 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 <details> 
   <summary>How to turn off items/trinkets </summary>
    <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/0620de38-de8b-4b10-a3b5-7a456aa8bae7" alt="image"></p>
-
 </details>
 
-
+***
 
 ### Addon Performance
 
@@ -182,17 +181,19 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
 
 <details> 
   <summary>Some general tips on WoW CPU/fps performance? </summary>
-   <br> Watch this video by Quazii on WoW settings: https://www.youtube.com/watch?v=-vR6nJLLoe4
-
+   <br> <p><a href="https://www.youtube.com/watch?v=-vR6nJLLoe4">Watch this video by Quazii on WoW settings</a></p>
 </details>
 
+***
 
 #### Spellqueuewindow
 - Set your spell queue window to ping + 150 as a baseline, adjust as necessary until it feels natural and you're able to change your globals "at the last second"
  - You can use [this weakaura](<https://wago.io/8g88Gj3sn>) or alternatively [this guide](<http://thedefiantguild.com/forums/discussion/15431.html>) to set the window
  - with a fast reaction time, this can allow you to apply last-second Hekili recommendations, and will make proc-heavy specs feel better.
  - with too small of a window, you may miss out on GCDs over the course of a fight
- - with too big of a window, you may cast the wrong GCD
+ - with too big of a window, you may cast the wrong spell when trying to react to a proc at the last moment
+
+***
 
 ### Subjective settings
 - `SPEC`  -> `Core` tab
@@ -200,6 +201,8 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
  - For dot/ranged classes, you may need to play with **SPEC -> Targeting** to get it feeling right. Personally I turned target swaps off on my shadowpriest, but left them on with my feral. You'll figure out what feels right for you.
 - [Recommended Ranged Spec Settings](<https://cdn.discordapp.com/attachments/1124456774737612981/1200326302650073188/image.png?ex=65c5c5fb&is=65b350fb&hm=1c5a81dd6704eddb849899c7d51f90c3643562f116cf3d835501e1de6f4d9391&>)
 - [Recommended Melee Spec Settings](<https://cdn.discordapp.com/attachments/1124456774737612981/1200327796518563930/image.png?ex=65c5c75f&is=65b3525f&hm=8da986e1e67ec0e6aa9d612e4bb2527bf450d06c7dbe076358ee9b4e33f63aff&>)
+
+***
 
 ### Abilities tab
 - If you are a multi-bar user (such as a shapeshifting druid or a rogue in stealth), you may need to [hard-code the keybind](<https://cdn.discordapp.com/attachments/1124456774737612981/1200328913226842154/image.png?ex=65c5c869&is=65b35369&hm=acff87c1b21b3cb1e15c293f5d2b80a7d7bdb3f11603fd4028bf9d06d0909dd4&>) for some abilities so Hekili doesn't get confused when you swap forms. Check the #faq for more info on keybinding issues
@@ -212,17 +215,18 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
  - This is the first step towards applying context and beginning to use Hekili as a tool rather than a Dance Dance Revolution Simulator 
  - You also want to NOT use cooldowns separately (aka, show them IN the rotation), this matters a lot for specs who have specific openers, rotations or resource pooling before popping CDs.
  - Learning this technique is what makes Hekili more powerful than what people on Reddit and Class Discords claim the addon is
+
+***
+
 ### Display mode
 - Use `automatic` mode under `Toggles` --> `Display Control` (it dynamically changes your rotation to AoE as it detects multiple targets in accordance with your targeting settings), especially as melee. 
 - For ranged casters, you may prefer dual bars, try out both
 
 - **__*Practice.*__** Don't be scared to diverge from Hekili and overwrite its decisions based on context clues around you such as being forced to move, boss phases, mechanics, priority damage, etc.
-───────────────────────────────
-## Keybinding
 
-### Under Construction
+***
 
-## Macros
+### Macros
 
 -  Toggle "funnel" mode on/off for specs such as Sub Rogue
  -  `/hek set priority_rotation`
