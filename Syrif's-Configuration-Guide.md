@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td style="text-align:center"><a href="https://github.com/Hekili/hekili/wiki/Syrif&#39;s-Configuration-Guide#configuration--settings">Configuration and Settings</a></td>
-<td>- Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Macros</td>
+<td>- Trinkets<br>- Addon Performance<br>- Subjective Settings<br>- Macros/Keybinds</td>
 </tr>
 </tbody>
 </table>
@@ -34,6 +34,10 @@ This guide is meant to help you make some basic configuration changes to Hekili 
 > [!NOTE]  
 > This is a community-created guide, not created by the developer himself.
 
+<details> 
+  <summary>Click me to see more! </summary>
+   <br> The guide is full of these expandable arrows to make navigation and scrolling easier. Be sure to open them if you want to see more details in a section!
+</details>
 
 ***
 
@@ -72,9 +76,6 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 
 
 ### Displays
-> [!TIP]
-> Open and close these sections as needed by clicking the arrow/title
-
 <details> 
   <summary>Option 1: Import Syrif's Visual display to skip some steps </summary>
    <br> <p><code>Hekili:TA1wZnQnu4FrXdGnG5Xex7gpnb7gyNE5bTvgKnAIarfc749H(BVNJe2yyDNDNP7Kmd665Y3335itCjPKKCQMrI9C8M546fmXXD28PbKe95AgjPrFwaFQPNfsAoE8TkEjvDghYkRLNyQswL2mTIUtWYjprsoiKNWVub)qfj5LLRG93lR0jw7L(86f)YMpL(Y64LKKZKyhsYhK4hC9ijzsHub2l218VhS5K5UrboHrK4P4rJNH7ObZxLvaNn5PnPPBETZd8VaPJBij5VBzT2WbxNK8OItf)ZFftvki60Dr5Wa34CE1bawy7PTc9W4XzsKFxiHdWOzYuV(aQuMJOf)dM4w)xWpuairHgMaNIxLZZOAPQzK3)WaexYQ3w)ZpNERzm4eC)DTCHEDfUKuLZuOZt0u1bMEGf3DXI94IxWf4Ei215RBOORSZxZhUMm3TpT)pWxfT6aBukALv0DCbxF2CxbTPyuuNjl3r12rxD(Q5H(rrZMo1pWZnAAKhz)d(t7dOvbZIIM66577f54f4hG7h0hKnT11kwtdA2DcE174G9avLBGgystnd8pqPGkCNc5Rk88XUooDN8P(vXZBLAbEMKfP8flJtx(gkEe0ZgUyi0)DILJPG9uqwDraCx0UJOzIJT8fsPixEQYeJw8(ZFo(XEkpDZwBfj7dnRk3kkhCv0z7SARHmZEEpTyktYa6RzurITczCXQUGN9Ufq9X5VZy1pcqEM(nQMlrxw1wUotcboCviJwb83mGUJMpl0jC2CxKsNnhXHvpe4f5hgg6fonk0jyEiUL)aP2xKYslGPOLSxyhbgc4sGD4n1a)SvYrGeqdi(P1qmunUGCi711n7cjFpMcyiFNXfYxAp9DW(FZEwGmdqRJSujjjzXBlxg3LFjAfvtjjVU8Nw)Px7SKP)oxbymKCx7OCINRlaFcYC5(9nm9VtIdVJcWKVMU7xZ5MAAgY7afMuWmT0UXo)X96F19eIDMH3pVd7awD4)DbYWNrU43RXkRMcyc7xrKWEdq6kWNSYOnMjw4(LVEPfF744m(E1LZV6E1KzBLk9MJmLIBRF)aVQD5)0koNeCRf6E7YBGg8MThj2glwwwc3P0IraNtB0BzkUeAP5c0vfis6F(oP2o45osevTfqyUPSIVybAZUd8BwXcU)rEdVRXnqC08JaIB9F9rJuRRVnMKOTEv2wPT9nOItydrt6BouQ55kZcurDb1msFDXlVLI6hqPimWxElvGFvmAgwdy0Os7NwTSekmYSnZQpw)JoEU(Zn6AB0vuRn)r(3)</code></p>
@@ -141,6 +142,11 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 </details>
 </details>
 
+Display mode
+- Use `automatic` mode under `Toggles` --> `Display Control` (it dynamically changes your rotation to AoE as it detects multiple targets in accordance with your targeting settings), especially as melee. 
+- For ranged casters, you may prefer dual bars, try out both
+
+
 ***
 
 # Configuration & Settings
@@ -185,12 +191,15 @@ In my opinion, the best thing to do is make it as low as you can _**without impa
 ***
 
 ### Subjective settings
+#### Core Spec Options
 - `SPEC`  -> `Core` tab
  - Read your spec options and see what makes sense for you. Try out different ones.
- - For dot/ranged classes, you may need to play with **SPEC -> Targeting** to get it feeling right. Personally I turned target swaps off on my shadowpriest, but left them on with my feral. You'll figure out what feels right for you.
+ - You may find suggestions for your spec [here](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
 
-#### Recommended starting points for targeting settings
-Start with these, and adjust until it feels right for you.
+#### Targeting
+For dot/ranged classes, you may need to play with **SPEC -> Targeting** to get it feeling right. Personally I turned target swaps off on my shadowpriest, but left them on with my feral. You'll figure out what feels right for you.
+
+I recommend starting with these settings, and adjust until it feels right for you.
 
 <details> 
   <summary>Pet Classes </summary>
@@ -219,9 +228,26 @@ Start with these, and adjust until it feels right for you.
 ***
 
 ### Abilities tab
-- If you are a multi-bar user (such as a shapeshifting druid or a rogue in stealth), you may need to [hard-code the keybind](<https://cdn.discordapp.com/attachments/1124456774737612981/1200328913226842154/image.png?ex=65c5c869&is=65b35369&hm=acff87c1b21b3cb1e15c293f5d2b80a7d7bdb3f11603fd4028bf9d06d0909dd4&>) for some abilities so Hekili doesn't get confused when you swap forms. Check the #faq for more info on keybinding issues
+- If you are a multi-bar user (such as a shapeshifting druid or a rogue in stealth), you may need to hard-code the keybind for some abilities so Hekili doesn't get confused when you swap forms. Check the [FAQ](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#ui--display) for more info on keybinding issues
 - If you have any macros that don't show the correct tooltip, you will need to do this as well.
-### Cooldown Toggling - AKA, the Hekili Cheatcode
+
+<details> 
+  <summary>How to manually change a keybind in Hekili </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/bb22c54c-99ca-46c2-81f6-f2b357184614" alt="image"></p>
+
+</details>
+
+
+***
+
+### Macros/Keybinds
+
+-  Toggle "funnel" mode on/off for specs such as Sub Rogue
+ -  `/hek set priority_rotation`
+
+
+
+#### Cooldown Toggling - AKA, the Hekili Cheatcode
 - **VERY IMPORTANT**: Under the `toggles`, you should keybind `Cooldowns` to something you can use easily.
  - I left mine as the default alt-shift-r, personally. There is also a [clickable weakaura](<https://wago.io/HekiliToggles>) for it
  - If you're at the end of a pack, a boss is about to phase, or you need to hold cooldowns, TOGGLE THEM so you don't send them like an idiot. Then turn it back on when it's time. 
@@ -230,17 +256,7 @@ Start with these, and adjust until it feels right for you.
  - You also want to NOT use cooldowns separately (aka, show them IN the rotation), this matters a lot for specs who have specific openers, rotations or resource pooling before popping CDs.
  - Learning this technique is what makes Hekili more powerful than what people on Reddit and Class Discords claim the addon is
 
-***
 
-### Display mode
-- Use `automatic` mode under `Toggles` --> `Display Control` (it dynamically changes your rotation to AoE as it detects multiple targets in accordance with your targeting settings), especially as melee. 
-- For ranged casters, you may prefer dual bars, try out both
+Go forth and smash the meters! May your logs look like this.
 
-- **__*Practice.*__** Don't be scared to diverge from Hekili and overwrite its decisions based on context clues around you such as being forced to move, boss phases, mechanics, priority damage, etc.
-
-***
-
-### Macros
-
--  Toggle "funnel" mode on/off for specs such as Sub Rogue
- -  `/hek set priority_rotation`
+![image](https://github.com/Hekili/hekili/assets/139663837/a7f616c1-75bc-4475-a430-e80feb06fa54)
