@@ -222,13 +222,6 @@ I recommend starting with these settings, and adjust until it feels right for yo
 
 ***
 
-***
-> [!WARNING]  
-> This page is under Construction! Anything below this message may have broken links.
-***
-
-***
-
 ### Abilities tab
 - If you are a multi-bar user (such as a shapeshifting druid or a rogue in stealth), you may need to hard-code the keybind for some abilities so Hekili doesn't get confused when you swap forms. Check the [FAQ](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions#ui--display) for more info on keybinding issues
 - If you have any macros that don't show the correct tooltip, you will need to do this as well.
@@ -239,15 +232,12 @@ I recommend starting with these settings, and adjust until it feels right for yo
 
 </details>
 
-
 ***
 
 ### Macros/Keybinds
 
 -  Toggle "funnel" mode on/off for specs such as Sub Rogue
  -  `/hek set priority_rotation`
-
-
 
 #### Cooldown Toggling - AKA, the Hekili Cheatcode
 - **VERY IMPORTANT**: Under the `toggles`, you should keybind `Cooldowns` to something you can use easily.
