@@ -56,16 +56,22 @@ Tickets can be:
 ***
 
 ## What actually _is_ a snapshot?
+### How the addon works, briefly
+Behind the scenes, the addon is reviewing the current state of combat:  your enemies, your resources, buffs and debuffs, cooldowns, toggles, and so forth.  When the addon recommends an ability, it means that the recommended ability 
 
-Behind the scenes, the addon is reviewing the current state of combat:  your enemies, your resources, buffs and debuffs, cooldowns, toggles, and so forth.  When the addon recommends an ability, it means that the recommended ability (1) can be used, (2) has the required resources, and (3) has its conditions for usage met.  It also means that 1, 2, and 3 are *not* true for any higher priority abilities.
+1. Can be used
+2. Has the required resources
+3. Has its conditions for usage met
 
-If you'd like to see why you are receiving the recommendations you are seeing, you can make use of the **Pause** feature built into the addon.
+It also means that 1, 2, and 3 are *not* true for any higher priority abilities.
 
-## Pause and Review
+***
 
-The controls for the **Pause** feature are accessed via the addon's **Toggles** screen, in the **Troubleshooting** subsection.
-
-![image](https://user-images.githubusercontent.com/9438134/190201324-41ebc55d-2e40-4455-8cef-d26fc9dfbaef.png)
+### Pause and Review: A partial snapshot
+<details> 
+  <summary>The controls for the <code>Pause</code> feature are accessed via the addon&#39;s <code>Toggles</code> screen, in the <code>Troubleshooting</code> subsection. </summary>
+   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/96f9f503-142d-4ace-8e69-f182e7b7d076" alt="image"></p>
+</details>
 
 In the above screenshot, you can see that the default key combination for **Pause** is `ALT-SHIFT-P`.  You can change the key combination by clicking and pressing a new combination of keys.  When pressed, the addon will stop generating new recommendations.  The addon's options screen does not need to be open to pause the display.  You can use the key combination at any time.  The icons that are shown become interactive and will show you more information when you mouse over them.
 
@@ -85,7 +91,7 @@ The above image shows the tooltip related to the addon's first recommendation fo
 
 Pressing the key combination for **Pause** again allows the addon to start generating recommendations once again.
 
-### When to Use
+### When to use the _**Pause**_ feature
 
 The best time to use the Pause feature is when you want to know why you are seeing what you are seeing.  For example:
 * You do not recognize the icon you are seeking (frequently a trinket).  Pause and mouse over the icon and you can see the ability's name at the top of the tooltip.
@@ -102,7 +108,9 @@ This operator inverts the condition that follows it.  `time > 10 & ! boss` means
 * `(` and `)` are parentheses and are used to group options.  
 See the action criteria for the first screenshot to see how parentheses allow groups of options.
 
-## Snapshots
+***
+
+### Snapshots: The full, detailed, complex deal
 
 Snapshots are a more intensive feature that includes all the detail of the Pause feature, but a snapshot can also tell you why other actions were *not* recommended.  The snapshot is a detailed log of how the addon arrived at the recommendations that were presented.  In the **Pause and Review** screenshot, you can see that the default key combination to create a snapshot is `ALT-SHIFT-[`.  By default, using **Pause** will create a snapshot as well, so you can use either.  Pressing the **Snapshot** key combination will create a snapshot without pausing the addon.
 
@@ -118,8 +126,10 @@ You can access your snapshots via `/hekili` > **Snapshots**.  In the above scree
 
 For your own review, paste (`CTRL-V`) into your preferred text or document editor.  The snapshot will have details about your character, your gear, your talents, buffs and debuffs, etc., but will also show all the action priority entries that were ruled out before arrive at what it showed.  The content of the snapshot is fairly advanced.  Don't get overwhelmed.  It is critical information for troubleshooting, even if you're not able to interpret on your own.
 
+[To see an example of a full snapshot, check here](https://github.com/Hekili/hekili/wiki/Example-Snapshot)
+
 <details>
-<summary><h3>Example Snapshot (abbreviated)</h3></summary>
+<summary>Example Snapshot (abbreviated)</summary>
 
 ```
 Demonology; Primary - Shadow Bolt(0.00), Grimoire: Felguard(1.48), Shadow Bolt(2.58)
@@ -175,5 +185,7 @@ RECOMMENDATION #1 ( Offset: 0.00, GCD: 0.00, Casting: 0.00 ).
 ...remainder clipped for space...
 ```
 </details>
+
+If you'd like to see why you are receiving the recommendations you are seeing, you can make use of the **Pause** feature built into the addon.
 
 For reporting issues or sharing with the developer, paste your snapshot(s) into [Pastebin](https://pastebin.org) or a similar service.  When [submitting a ticket](https://github.com/Hekili/hekili/issues), provide the URL of your snapshot in your issue ticket.
