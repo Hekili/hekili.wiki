@@ -34,7 +34,7 @@ Tickets can be:
 ***
 
 ## How do I get a snapshot?
-
+Here are the simplified instructions for obtaining a snapshot.
 
 <details> 
   <summary>Generate the snapshot </summary>
