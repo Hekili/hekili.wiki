@@ -2,7 +2,8 @@ Hekili uses Github to manage issues/tickets.
 
 Tickets can be:
 - **In-Game Errors**:  Includes error messages from BugSack/BugGrabber or `/hekili` > `Warnings`
-- **Priority/Recommendation Issues**:  You disagree with the addon's recommendations or recommendations are not shown these require a snapshot that shows the recommendation you disagreed with
+- **Priority/Recommendation Issues**:  You disagree with the addon's recommendations or recommendations are not shown 
+  - These require a snapshot that shows the recommendation you disagreed with
 - **Feature Request**:  You want to propose a new feature that doesn't exist in the addon, and it is not either of the other ticket types
 
 ***
