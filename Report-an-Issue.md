@@ -31,6 +31,8 @@ Tickets can be:
 > - Logs, if applicable
 > - Error messages
 
+***
+
 ## How do I get a snapshot?
 
 
@@ -51,13 +53,9 @@ Tickets can be:
 
 </details>
 
+***
 
-
-
-
-
-
-
+## What actually _is_ a snapshot?
 
 Behind the scenes, the addon is reviewing the current state of combat:  your enemies, your resources, buffs and debuffs, cooldowns, toggles, and so forth.  When the addon recommends an ability, it means that the recommended ability (1) can be used, (2) has the required resources, and (3) has its conditions for usage met.  It also means that 1, 2, and 3 are *not* true for any higher priority abilities.
 
