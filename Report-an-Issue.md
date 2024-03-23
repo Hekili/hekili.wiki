@@ -26,7 +26,7 @@ Tickets can be:
 
 > [!NOTE]  
 > ### Additional information that will be required for rotation or in-game error tickets
-> - A snapshot uploaded to Pastebin (or similar)
+> - A snapshot uploaded to Pastebin (or similar), see below for instructions
 > - A [Raidbots Quicksim](https://www.raidbots.com/simbot/quick) of your character with the same talents and gear as the snapshot
 > - Logs, if applicable
 > - Error messages
@@ -56,6 +56,9 @@ Here are the simplified instructions for obtaining a snapshot.
 ***
 
 ## What actually _is_ a snapshot?
+
+A snapshot is not a screenshot, contrary to popular belief. But to explain a snapshot in depth, some other concepts need to be explained first.
+
 ### How the addon works, briefly
 Behind the scenes, the addon is reviewing the current state of combat:  your enemies, your resources, buffs and debuffs, cooldowns, toggles, and so forth.  When the addon recommends an ability, it means that the recommended ability 
 
