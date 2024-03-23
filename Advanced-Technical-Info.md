@@ -1,8 +1,7 @@
-> [!WARNING]  
-> This page is under Construction! Check back soon.
+> [!NOTE]  
+> This page hosts various explanations from the developer, Hekili, of some of the more advanced workings of the addon.
 
 ***
-
 
 # Performance based questions, in-depth explanations of some settings
 
