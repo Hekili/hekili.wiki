@@ -1,13 +1,12 @@
-> [!WARNING]  
-> This page is under Construction! Check back soon.
+> [!NOTE]  
+> This page is under Construction!
 
 ***
 
 ## How do I modify the priority to recommend `ability`?
 
-**Warning**
-
-The default priorities are imported from SimulationCraft profiles, meaning that they are tested in SimulationCraft to prove that they have optimal DPS benefit.  Sometimes, this leads to behavior that appears different from what you may see in a class guide.  These differences can occur for many reasons, some good and some bad.  Before making changes to the addon priority, I strongly encourage you to make changes in your sim profile and test in multiple fight styles (Patchwerk, Hectic Add Cleave, DungeonSlice *for some specs*) so you're aware of the benefits and risks before proceeding.
+> [!CAUTION]  
+> The default priorities are imported from SimulationCraft profiles, meaning that they are tested in SimulationCraft to prove that they have optimal DPS benefit.  Sometimes, this leads to behavior that appears different from what you may see in a class guide.  These differences can occur for many reasons, some good and some bad.  Before making changes to the addon priority, I strongly encourage you to make changes in your sim profile and test in multiple fight styles (Patchwerk, Hectic Add Cleave, DungeonSlice *for some specs*) so you're aware of the benefits and risks before proceeding.
 
 With that said:
 
