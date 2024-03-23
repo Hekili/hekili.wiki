@@ -31,12 +31,22 @@ Tickets can be:
 > - Logs, if applicable
 > - Error messages
 
-## How to get a snapshot
+## How do I get a snapshot?
 
-fill this section out
 
-fill this section out
+<details> 
+  <summary>Generate the snapshot </summary>
+   <br> Use the Keybind Alt+Shift+P, or alternatively, Alt+Shift+[ to do it without pausing the addon<br><br><p><img src="https://github.com/Hekili/hekili/assets/139663837/e33254dc-6ed7-41a7-a431-acbf06eaddb1" alt="image"></p>
+</details>
 
-fill this section out
+<details> 
+  <summary>Find the snapshot </summary>
+   <br> <p>Go to <code>Issue Reporting (Snapshots)</code>. Here you can pick your snapshot from the dropdown. You typically want the one that says <code>Primary</code>. Once selected, click the text box and press <code>Ctrl+A</code>, then <code>Ctrl+C</code> to copy everything. The snapshot should be a massive wall of text, if you don&#39;t use Ctrl+A, it won&#39;t copy the hidden text. 
+<img src="https://github.com/Hekili/hekili/assets/139663837/d566d052-f4c9-4189-8198-6156c12f46ba" alt="image"></p>
+</details>
 
-fill this section out
+<details> 
+  <summary>Throw it in Pastebin </summary>
+   <br> <p>Head to <a href="https://pastebin.com/">https://pastebin.com/</a> and create a paste. Then you can share the link to it in Discord or a Github issue.</p>
+
+</details>
