@@ -53,12 +53,13 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 <li>Raid<ul>
 <li><a href="https://www.warcraftlogs.com/character/id/77642992#zone=33">CE Abberus</a></li>
 <li><a href="https://www.warcraftlogs.com/character/id/77642992#zone=33&amp;difficulty=4">BM Hunter Heroic Abberus 99 avg</a></li>
-<li><a href="https://www.warcraftlogs.com/character/id/77642992">Current tier prog</a></li>
+<li><a href="https://www.warcraftlogs.com/character/id/77642992#partition=-1">CE Fyrakk</a></li>
 </ul>
 </li>
 <li>Mythic+<ul>
-<li><a href="https://raider.io/characters/us/zuljin/Syrifpriest?season=season-df-2">Shadowpriest Season 2 3.5k io</a></li>
-<li><a href="https://raider.io/characters/us/stormrage/Syrifmage">Playing mage for the first time ever</a></li>
+<li><a href="https://raider.io/characters/us/zuljin/Syrifpriest?season=season-df-2">Shadowpriest Season 2 3514 io</a></li>
+<li><a href="https://raider.io/characters/us/stormrage/Syrifpriest?season=season-df-3">Shadowpriest Season 3 3546 io</a></li>
+<li><a href="https://raider.io/characters/us/stormrage/Syrifpriest">Shadowpriest current season 4</a></li>
 </ul>
 </li>
 <li>Custom APL written for Fistweave, Fire Mage (no it&#39;s not available anymore pls don&#39;t ask)</li>
