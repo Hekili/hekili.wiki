@@ -24,7 +24,7 @@
 * Priest
    * [Shadow Priest m+ UI](<https://wago.io/wT7KqvI-L>) - **Syrif**
 * Rogue
-   * Sadge
+   * [Assassination Rogue](<https://wago.io/ZLK9dsP63>) - **Wolfgang**
 * Shaman
    * [Enhance Shaman](<https://wago.io/SJAPy5qBG>) - **Alarius**
 * Warrior
