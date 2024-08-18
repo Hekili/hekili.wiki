@@ -1,3 +1,5 @@
+# Helli, I am the tier list. Yes I am up to date for TWW.
+
 **Note**:  Thanks to [@PandaTVoce](https://twitter.com/PandaTVoce/) / [Twitch](http://twitch.tv/pandatv) for supporting the upkeep of this article.
 
 ## Which Specializations Work Best with Hekili?
