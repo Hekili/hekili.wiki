@@ -87,6 +87,11 @@ If you answered yes to all of these, ask in our discord!
 </details>
 
 <details> 
+  <summary>My Spellflash isn't working </summary>
+   <br> If you have SpellFlash (or SpellFlashCore) installed as a separate addon, remove it. You may also need to confirm your keybinds if it isn't working for macro'd spells.
+</details>
+
+<details> 
   <summary>Can I modify the Spellflash Texture? </summary>
    <br> SpellFlash sets up a single texture per action button, so this addon can allow you to pick the flash texture for all displays, but all displays will share that same texture.  If you need to distinguish display flashes from one another, you can use texture size or color to make that distinction.
 </details>
