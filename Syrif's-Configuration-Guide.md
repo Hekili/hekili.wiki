@@ -81,7 +81,8 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 ### Displays
 <details> 
   <summary>Option 1: Import Syrif's Visual display to skip some steps </summary>
-   <br> <p><code>Hekili:TA1wZnQnu4FrXdGnG5Xex7gpnb7gyNE5bTvgKnAIarfc749H(BVNJe2yyDNDNP7Kmd665Y3335itCjPKKCQMrI9C8M546fmXXD28PbKe95AgjPrFwaFQPNfsAoE8TkEjvDghYkRLNyQswL2mTIUtWYjprsoiKNWVub)qfj5LLRG93lR0jw7L(86f)YMpL(Y64LKKZKyhsYhK4hC9ijzsHub2l218VhS5K5UrboHrK4P4rJNH7ObZxLvaNn5PnPPBETZd8VaPJBij5VBzT2WbxNK8OItf)ZFftvki60Dr5Wa34CE1bawy7PTc9W4XzsKFxiHdWOzYuV(aQuMJOf)dM4w)xWpuairHgMaNIxLZZOAPQzK3)WaexYQ3w)ZpNERzm4eC)DTCHEDfUKuLZuOZt0u1bMEGf3DXI94IxWf4Ei215RBOORSZxZhUMm3TpT)pWxfT6aBukALv0DCbxF2CxbTPyuuNjl3r12rxD(Q5H(rrZMo1pWZnAAKhz)d(t7dOvbZIIM66577f54f4hG7h0hKnT11kwtdA2DcE174G9avLBGgystnd8pqPGkCNc5Rk88XUooDN8P(vXZBLAbEMKfP8flJtx(gkEe0ZgUyi0)DILJPG9uqwDraCx0UJOzIJT8fsPixEQYeJw8(ZFo(XEkpDZwBfj7dnRk3kkhCv0z7SARHmZEEpTyktYa6RzurITczCXQUGN9Ufq9X5VZy1pcqEM(nQMlrxw1wUotcboCviJwb83mGUJMpl0jC2CxKsNnhXHvpe4f5hgg6fonk0jyEiUL)aP2xKYslGPOLSxyhbgc4sGD4n1a)SvYrGeqdi(P1qmunUGCi711n7cjFpMcyiFNXfYxAp9DW(FZEwGmdqRJSujjjzXBlxg3LFjAfvtjjVU8Nw)Px7SKP)oxbymKCx7OCINRlaFcYC5(9nm9VtIdVJcWKVMU7xZ5MAAgY7afMuWmT0UXo)X96F19eIDMH3pVd7awD4)DbYWNrU43RXkRMcyc7xrKWEdq6kWNSYOnMjw4(LVEPfF744m(E1LZV6E1KzBLk9MJmLIBRF)aVQD5)0koNeCRf6E7YBGg8MThj2glwwwc3P0IraNtB0BzkUeAP5c0vfis6F(oP2o45osevTfqyUPSIVybAZUd8BwXcU)rEdVRXnqC08JaIB9F9rJuRRVnMKOTEv2wPT9nOItydrt6BouQ55kZcurDb1msFDXlVLI6hqPimWxElvGFvmAgwdy0Os7NwTSekmYSnZQpw)JoEU(Zn6AB0vuRn)r(3)</code></p>
+<br> <p><li><a href="https://pastebin.com/DNi4qeEU">Pastebin Link</a></li>   
+</p>
 
 ![image](https://github.com/Hekili/hekili/assets/139663837/30fdc7a9-4844-4bfe-a58f-b241837caf2e)
 
