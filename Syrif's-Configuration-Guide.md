@@ -81,7 +81,7 @@ My wife would tell you that my opinion does not, in fact, matter 🙃  .. but I 
 ### Displays
 <details> 
   <summary>Option 1: Import Syrif's Visual display to skip some steps </summary>
-<br> <p><li><a href="https://pastebin.com/DNi4qeEU">Pastebin Link</a></li>   
+<br> <p><li><a href="https://pastebin.com/dAbTPaJ0">Pastebin Link</a></li>   
 </p>
 
 ![image](https://github.com/Hekili/hekili/assets/139663837/30fdc7a9-4844-4bfe-a58f-b241837caf2e)
