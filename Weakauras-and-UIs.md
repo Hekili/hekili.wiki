@@ -14,7 +14,7 @@
    * [Devastation Evoker](<https://wago.io/IjYaVyaks>) - **AJ**
 * Hunter
    * [BM Hunter](<https://wago.io/MoDcN8j2m>) - **Alarius**
-   * [BM Hunter Edit/fork of Alarius](<https://wago.io/d_MN_Dj72>) - **Syrif**
+   * [All specs Edit/fork of Adriox](<https://wago.io/QeYSj7TBg>) - **Syrif**
 * Mage
    * [Frost Mage](<https://wago.io/1BDO2cVwK>) - **Syrif**
 * Monk
