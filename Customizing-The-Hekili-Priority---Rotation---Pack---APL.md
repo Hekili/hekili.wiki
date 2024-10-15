@@ -1,4 +1,3 @@
-# Customizing The Hekili Priority / Rotation / Pack / APL
 ## Things to understand before proceeding
 
 ### Terms
