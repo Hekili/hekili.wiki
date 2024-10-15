@@ -37,3 +37,13 @@
 * [Hekili Trigger](<https://wago.io/JksSkiOp7>) - **Crelam**
 * [Hekili Funnel Toggle Display](<https://wago.io/kW8jHhRo6>) - **Emka**
 * [Text to speech meme WA](<https://wago.io/yiGNs2B2T>) - **Eryx**
+
+
+**PhantumJak's [Visual Styling WA](https://wago.io/5A67gEPw6)**
+
+Instructions
+1. Make sure "Show Icons" in the Hekili menu is set to "2"
+2. Make sure "Alpha" in Hekili is NOT 0%
+3. Re-size your Hekili Primary display so that it's small enough to hide behind the WeakAura's primary icon. (Move it obviously)
+4. This WA does NOT support items. Disable all item-related things in Hekili. Spells only.
+5. (OPTIONAL). To enable keybind text on the primary icon, open WA and navigate to the Primary Icon (There's 2 WAs for the Primary, make sure to do this on both) > Display Tab > Select "Show" on Text 1
