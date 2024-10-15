@@ -36,18 +36,75 @@ One important thing to remember is that "default" packs are written in Blizzard 
 
 ![image](https://github.com/user-attachments/assets/cc6eb0f9-60ec-4f6d-b28e-1baaccaebdf0)
 
-If you want to make more permanent changes, you should make a copy of the default pack and then edit it. Any changes made to the default pack in the future by the developer must be manually recreated in your custom pack. _**No support is offered for maintaining your custom packs, it is purely a self-led endeavor. **_
+If you want to make more permanent changes, you should make a copy of the default pack and then edit it. Any changes made to the default pack in the future by the developer must be manually recreated in your custom pack. **_No support is offered for maintaining your custom packs, it is purely a self-led endeavor._**
 
 To create a copy of the default pack:
-![image](https://github.com/user-attachments/assets/b5fcd810-d244-449a-85b3-7b86b52446d2)
+
+![image](https://github.com/user-attachments/assets/b11b81f5-bf9e-4565-abea-ee187b2eec1d)
+
 
 > [!NOTE]  
 > You need to have your new custom pack "active" before it will work, be sure to click the checkbox (which is unchecked in the above screenshot) for your new pack, whose name is written in white text. You can also rename it to something more meaningful.
 
 
 
-## Modifying the Pack
+## Understanding how the pack works
 
+### Precombat list
+The addon starts with the precombat list. This is typically used for
+- Pre-casting (such as Aimed Shot, or Wrath)
+- Buff maintenance (Hunters Mark, Mark of the Wild, Arcane Intellect, summoning pets, etc)
+- Variables
+  - Variables in the pre-combat list will continue to be reevaluated during combat, even if the other spells are skipped/ignored once combat starts.
+
+### Default list
+
+After the precombat list, the addon moves to the default list. It will start at the first item and suggest it if:
+* The conditions in the box evaluate to true
+* The ability is useable based on other factors such as
+  * being off cooldown, having enough resources, having the required proc, etc.
+
+If it cannot be chosen, it will continue iterating the list until it finds something that passes the checks.
+
+Some abilities may be assigned to different displays. In the below example, Tranquilizing Shot and Counter Shot are both set to the interrupts display, which I have chosen to display separately. This means the addon will iterate both displays at once, assigning recommendations to each display as appropriate. This can stop things like an interrupt from locking up your DPS rotation.
+
+#### BM Hunter default list Example
+
+The following list translates into the screenshot below in-game.
+```
+actions+=/counter_shot
+actions+=/tranquilizing_shot
+actions+=/mend_pet,if=pet.health_pct<pet_healing
+actions+=/call_action_list,name=cds
+actions+=/call_action_list,name=trinkets
+actions+=/hunters_mark,if=(settings.mark_any|target.is_boss)&active_dot.hunters_mark=0&target.time_to_pct_80>20
+actions+=/call_action_list,name=st,strict=1,if=active_enemies<2|!talent.beast_cleave&active_enemies<3
+actions+=/call_action_list,name=cleave,strict=1,if=active_enemies>2|talent.beast_cleave&active_enemies>1
+```
+
+![image](https://github.com/user-attachments/assets/3cb2052f-d311-4199-9747-19e577385a77)
+
+
+### Sub-lists
+Some lines in the default list refer to another list, which I will call sub-lists here for clarity.
+
+`actions+=/call_action_list,name=st,strict=1,if=active_enemies<2|!talent.beast_cleave&active_enemies<3`
+
+This line will tell the addon to look for and enter the sub-list called `st`, if and only if you are fightin less than 2 enemies, or, you are fighting 1-2 enemies but don't have beast cleave talented.
+
+> [!NOTE]  
+> - `Call action list` means that if the addon iterates the whole sub-list and does not find a suitable option, it will come back and continue iterating down the Default list.
+> - `Run action list` will simply stop when it reaches the end of the sub-list and fail to generate a recommendation, and is generally not recommended outside of niche use cases.
+> - The `strict` setting here means that if the list fails, it won't bother checking any individual entries inside, saving computation time.
+
+
+-
+-
+-
+-
+-
+-
+-
 
 4.  The **Profile** tab shows what was imported from SimulationCraft to build this priority.  There are often notes about changes that were made to adjust the priority to work in-game.  If you are well-versed in [SimulationCraft conditional expressions](https://github.com/simulationcraft/simc/wiki/Conditional-expressions), you could edit this profile directly and click **Accept** then **Import** to load changes all at once.  This explanation will demonstrate the **Action Lists** section instead.
 
