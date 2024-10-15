@@ -1,22 +1,53 @@
+# Customizing The Hekili Priority / Rotation / Pack / APL
+## Things to understand before proceeding
+
+### Terms
 > [!NOTE]  
-> This page is under Construction!
+> In this context, the terms Priority, Rotation, Pack and APL are essentially interchangeable. A rotation is the way you decide what ability to use in-game. It is often based on a priority system. In Simulationcraft, the "sims" are an Action Priority List (APL) which is a more advanced, nuanced version of the priority that involves logic and coding. Hekili translates these APLs into Packs in the addon.
 
-***
+### Simulation Craft (SIMC) Default Priorities
 
-## How do I modify the priority to recommend `ability`?
+The default priorities are imported from SimulationCraft profiles, meaning that they are tested in SimulationCraft (the engine behind Raidbots) to prove that they have optimal DPS benefit. Sometimes this leads to behavior that appears different from what you may see in a class guide.  These differences can occur for many reasons, some good and some bad.  Before making changes to the addon priority, I strongly encourage you to make changes in your sim profile and test in multiple fight styles (Patchwerk, Hectic Add Cleave, DungeonSlice *for some specs*) so you're aware of the benefits and risks before proceeding.
 
-> [!CAUTION]  
-> The default priorities are imported from SimulationCraft profiles, meaning that they are tested in SimulationCraft to prove that they have optimal DPS benefit.  Sometimes, this leads to behavior that appears different from what you may see in a class guide.  These differences can occur for many reasons, some good and some bad.  Before making changes to the addon priority, I strongly encourage you to make changes in your sim profile and test in multiple fight styles (Patchwerk, Hectic Add Cleave, DungeonSlice *for some specs*) so you're aware of the benefits and risks before proceeding.
+### Hekili and SIMC are not 1:1 imports
 
-With that said:
+There are nuances and differences between the Hekili APLs and the SIMC APLs. Attempting to simply import a SIMC APL into the Hekili addon rarely works correctly.
 
-1.  Make a copy of the default priority.  If you edit a default priority (which will have its name in Blizzard blue), your changes will be overwritten the next time the default priority is updated.  Click the **Copy Priority** icon, which is two overlapping squares to the right of the **Priority Name** field.  Click **Accept** when asked whether to create a copy of this priority pack.
+Let's look at an excerpt example of Shadow Priest.
 
-![A screenshot of /hekili > Priorities > Feral, showing the Copy Priority icon, which is two overlapping squares.](https://i.imgur.com/QNP5NnZ.png)
+SIMC Shadow Priest "Empowered Filler" sublist excerpt, October 15 2024
+```
+actions.empowered_filler=mind_spike_insanity,target_if=max:dot.devouring_plague.remains
+actions.empowered_filler+=/mind_flay_insanity,target_if=max:dot.devouring_plague.remains
+```
 
-2.  On the **Summary** tab of your new priority, check **Active** to make this your new active priority for the listed **Specialization**.
+Hekili addon Shadow Priest "Empowered Filler" sublist excerpt, October 15 2024
 
-3.  Rename the new priority to something more meaningful.  I'm renaming this to **Feral with Regrowth**.  Press Enter or click Okay to save changes after providing a new name.
+```
+actions.empowered_filler+=/mind_spike_insanity,cycle_targets=1
+actions.empowered_filler+=/mind_flay_insanity,cycle_targets=1
+```
+
+While these 2 sections do the same thing, the syntax is different.
+
+### Default packs are overwritten on new updates
+
+One important thing to remember is that "default" packs are written in Blizzard Blue text in the addon, and if an update is made to them any edits you have made will be lost.
+
+![image](https://github.com/user-attachments/assets/cc6eb0f9-60ec-4f6d-b28e-1baaccaebdf0)
+
+If you want to make more permanent changes, you should make a copy of the default pack and then edit it. Any changes made to the default pack in the future by the developer must be manually recreated in your custom pack. _**No support is offered for maintaining your custom packs, it is purely a self-led endeavor. **_
+
+To create a copy of the default pack:
+![image](https://github.com/user-attachments/assets/b5fcd810-d244-449a-85b3-7b86b52446d2)
+
+> [!NOTE]  
+> You need to have your new custom pack "active" before it will work, be sure to click the checkbox (which is unchecked in the above screenshot) for your new pack, whose name is written in white text. You can also rename it to something more meaningful.
+
+
+
+## Modifying the Pack
+
 
 4.  The **Profile** tab shows what was imported from SimulationCraft to build this priority.  There are often notes about changes that were made to adjust the priority to work in-game.  If you are well-versed in [SimulationCraft conditional expressions](https://github.com/simulationcraft/simc/wiki/Conditional-expressions), you could edit this profile directly and click **Accept** then **Import** to load changes all at once.  This explanation will demonstrate the **Action Lists** section instead.
 
