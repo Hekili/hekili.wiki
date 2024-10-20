@@ -1,4 +1,4 @@
-* Abilities
+## Abilities
   * Disable it
   * Change the toggle / show in a different display
   * Fix the keybind
