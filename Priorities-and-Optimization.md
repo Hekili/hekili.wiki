@@ -1,4 +1,4 @@
-### The information on this page is intended for power users who write new priorities or customize their priorities.  For the everyday user, you DO NOT need to import/revise the addon's default priorities.
+**The information on this page is intended for power users who write new priorities or customize their priorities.  For the everyday user, you DO NOT need to import/revise the addon's default priorities.**
 
 In general, Hekili's priorities are translated or adapted from SimulationCraft to ensure that its recommendations will match up.  Some expressions and syntax are automatically translated at import, but other nuances may require manual editing.
 
