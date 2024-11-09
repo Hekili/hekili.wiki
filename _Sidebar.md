@@ -6,7 +6,7 @@
 * Community-Created Content
   * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide)
   * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs)
-  * [WIP: Spec-Specific Tips, Tricks & Settings](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
+* [Macro Guide](https://github.com/Hekili/hekili/wiki/Hekili,-Macros-and-You)
 * [WIP: Customizing the APL](https://github.com/Hekili/hekili/wiki/Customizing-A-Hekili-Priority)
 * [Report an issue](https://github.com/Hekili/hekili/wiki/Report-An-Issue)
 * [Advanced Technical Info](https://github.com/Hekili/hekili/wiki/Advanced-Technical-Info)
