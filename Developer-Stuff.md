@@ -36,9 +36,9 @@ page to put things and stuff
 
 ### Updated `ProfileCPU` function
 This is the function that allows you to write stuff like this to have a function added to the profiler
-`Hekili:ProfileCPU( "QueueEvent", state.QueueEvent )`
-`Hekili:ProfileCPU( "ThreadedUpdate", Hekili.Update )`
-`Hekili:ProfileCPU( "GetNextPrediction", Hekili.GetNextPrediction )`
+- `Hekili:ProfileCPU( "QueueEvent", state.QueueEvent )`
+- `Hekili:ProfileCPU( "ThreadedUpdate", Hekili.Update )`
+- `Hekili:ProfileCPU( "GetNextPrediction", Hekili.GetNextPrediction )`
 
 Theoretically, you can add any function you want.
 
