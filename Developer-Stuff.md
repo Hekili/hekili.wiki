@@ -18,6 +18,16 @@ page to put things and stuff
 
 # Profiling Code
 
+If you want generic plug-and-play, you need from below:
+
+- The macros
+- Updated ProfileCPU function: `function Hekili:ProfileCPU( name, func )`
+- Data storage function: `function Hekili:AddProfileData( name, timeSpent )`
+- Printer function: `function Hekili:PrintProfileSummary()`
+- Storage cleanup: `function Hekili:ClearProfileData()`
+
+Anything else is optional
+
 ## In-Game Macros
 
 ### Print the profiles after combat
@@ -47,17 +57,17 @@ Theoretically, you can add any function you want.
     local cpuProfileDB = {}
     Hekili.CPUProfileResults = {}
     
-    function Hekili:ProfileCPU(name, func)
+    function Hekili:ProfileCPU( name, func )
         -- Store the original function for reference
-        cpuProfileDB[name] = func
+        cpuProfileDB[ name ] = func
     
         -- Wrap the function to measure CPU time
-        self.CPUProfileResults[name] = { totalCPUTime = 0, calls = 0, maxCPU = 0, minCPU = math.huge }
+        self.CPUProfileResults[ name ] = { totalCPUTime = 0, calls = 0, maxCPU = 0, minCPU = math.huge }
     
         -- Redefine the function with a profiling wrapper
-        self[name] = function(...)
+        self[ name ] = function( ... )
             local startCPU = debugprofilestop()
-            local result = { func(...) }
+            local result = { func( ... ) }
             local endCPU = debugprofilestop()
     
             -- Calculate CPU time for this call
@@ -78,18 +88,18 @@ Theoretically, you can add any function you want.
 
 ### Function for storing data over time (live profiling), scalable
 ```
-function Hekili:AddProfileData(name, timeSpent)
+function Hekili:AddProfileData( name, timeSpent )
     self.ProfileResults = self.ProfileResults or {}
 
-    if not self.ProfileResults[name] then
-        self.ProfileResults[name] = { totalTime = 0, count = 0, max = 0, min = math.huge }
+    if not self.ProfileResults[ name ] then
+        self.ProfileResults[ name ] = { totalTime = 0, count = 0, max = 0, min = math.huge }
     end
 
-    local result = self.ProfileResults[name]
+    local result = self.ProfileResults[ name ]
     result.totalTime = result.totalTime + timeSpent
     result.count = result.count + 1
-    result.max = math.max(result.max, timeSpent)
-    result.min = math.min(result.min, timeSpent)
+    result.max = math.max( result.max, timeSpent )
+    result.min = math.min( result.min, timeSpent )
 end
 ```
 
