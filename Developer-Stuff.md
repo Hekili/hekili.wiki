@@ -1,12 +1,40 @@
 page to put things and stuff
 
+- [Profiling Code](#profiling-code)
+  * [In-Game Macros](#in-game-macros)
+    + [Print the profiles after combat](#print-the-profiles-after-combat)
+    + [Clear the data after printing](#clear-the-data-after-printing)
+  * [`Hekili.lua`](#-hekililua-)
+    + [Updated `ProfileCPU` function](#updated--profilecpu--function)
+    + [Function for storing data over time (live profiling), scalable](#function-for-storing-data-over-time--live-profiling---scalable)
+    + [Print Function for the profiler](#print-function-for-the-profiler)
+    + [Clear data for print function](#clear-data-for-print-function)
+    + [`GetNextPrediction` Profile printer (real time instead of CPU time)](#-getnextprediction--profile-printer--real-time-instead-of-cpu-time-)
+    + [Clear data from `GetNextPrediction` Profile printer](#clear-data-from--getnextprediction--profile-printer)
+  * [`Scripts.lua`](#-scriptslua-)
+    + [Updated CheckScript with profiling for individual APL entries](#updated-checkscript-with-profiling-for-individual-apl-entries)
+    + [`GetModifiers` with profiling](#-getmodifiers--with-profiling)
+    + [`GetConditionsAndValues` with profiling](#-getconditionsandvalues--with-profiling)
+
 # Profiling Code
+
+## In-Game Macros
+
+### Print the profiles after combat
+```
+/run Hekili:PrintProfileSummary()
+/run Hekili:PrintNextPredictionProfile()
+```
+
+### Clear the data after printing
+```
+/run Hekili:ClearProfileData()
+/run Hekili:ResetNextPredictionProfile()
+```
 
 ## `Hekili.lua`
 
-### no it isn't spaced properly pls don't yell
-
-Updated `ProfileCPU` function
+### Updated `ProfileCPU` function
 ```
     local cpuProfileDB = {}
     Hekili.CPUProfileResults = {}
@@ -40,7 +68,7 @@ Updated `ProfileCPU` function
     end
 ```
 
-Function for storing data over time (live profiling)
+### Function for storing data over time (live profiling), scalable
 ```
 function Hekili:AddProfileData(name, timeSpent)
     self.ProfileResults = self.ProfileResults or {}
@@ -57,7 +85,7 @@ function Hekili:AddProfileData(name, timeSpent)
 end
 ```
 
-Print it out!
+### Print Function for the profiler
 ```
 function Hekili:PrintProfileSummary()
     -- Ensure there is profiling data to print
@@ -133,7 +161,7 @@ function Hekili:PrintProfileSummary()
 end
 ```
 
-Clear data for above function
+### Clear data for print function
 ```
 -- Function to clear all profiling data
 function Hekili:ClearProfileData()
@@ -173,9 +201,7 @@ end
 ```
 
 
-
-
-`GetNextPrediction` Profile printer (real time instead of CPU time)
+### `GetNextPrediction` Profile printer (real time instead of CPU time)
 ```
 function Hekili:PrintNextPredictionProfile()
     local data = self.NextPredictionProfile
@@ -193,7 +219,7 @@ function Hekili:PrintNextPredictionProfile()
         data.totalTime, data.count, avgTime, data.inCombat and "(In Combat)" or "(Out of Combat)"))
 end
 ```
-Clear data from above print function
+### Clear data from `GetNextPrediction` Profile printer
 ```
 function Hekili:ResetNextPredictionProfile()
     self.NextPredictionProfile.totalTime = 0
@@ -203,7 +229,7 @@ end
 ```
 
 ## `Scripts.lua`
-Updated CheckScript with profiling for individual APL entries
+### Updated CheckScript with profiling for individual APL entries
 ```
 
 function scripts:CheckScript(scriptID, action, elem)
@@ -301,7 +327,7 @@ function scripts:CheckScript(scriptID, action, elem)
 end
 ```
 
-`GetModifiers` with profiling
+### `GetModifiers` with profiling
 ```
 function scripts:GetModifiers(scriptID, out)
     print("GetModifiers called for scriptID:", scriptID)  -- Debug print
@@ -360,7 +386,7 @@ end
 ```
 
 
-`GetConditionsAndValues` with profiling
+### `GetConditionsAndValues` with profiling
 ```
     function scripts:GetConditionsAndValues(scriptID, listName, actID, recheck)
         -- Skip if snapshot or debug is not enabled
