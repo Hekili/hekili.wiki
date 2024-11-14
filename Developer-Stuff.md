@@ -202,6 +202,7 @@ function Hekili:ResetNextPredictionProfile()
 end
 ```
 
+## `Scripts.lua`
 Updated CheckScript with profiling for individual APL entries
 ```
 
