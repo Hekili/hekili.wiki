@@ -462,3 +462,77 @@ end
         return result
     end
 ```
+
+# Projects
+
+## Track refreshable status of debuffs in real-time across all enemies
+
+Has a lot of potential, needs work.
+
+### `Targets.lua`
+```
+ns.refreshableAuraCount = function(auraName)
+    local startTime = debugprofilestop()  -- Start timing
+
+    local aura = class.auras[auraName]
+    if not aura then 
+        return 0 
+    end
+
+    local auraID = aura.id
+    -- Handle dynamic duration (if duration is a function, evaluate it)
+    local duration = type(aura.duration) == "function" and aura.duration() or aura.duration or 30
+    local refreshThreshold = 0.3 * duration  -- Calculate threshold as 30% of the duration
+    local refreshableCount = 0
+
+    -- Iterate over each nameplate unit (up to 40)
+    for i = 1, 40 do
+        local unit = "nameplate" .. i
+        if not UnitExists(unit) then break end -- Stop if no more nameplates are present
+
+        local auraFound = false
+
+        -- Check each debuff slot on the unit to find the specific aura
+        for j = 1, 40 do
+            local auraData = C_UnitAuras.GetAuraDataBySlot(unit, j)
+            
+            if auraData and auraData.spellId == auraID then
+                auraFound = true
+                local currentTime = GetTime()
+                local expirationTime = auraData.expirationTime or 0
+                local remainingTime = expirationTime - currentTime
+
+                if remainingTime <= refreshThreshold then
+                    refreshableCount = refreshableCount + 1
+                end
+                break
+            end
+        end
+
+        if not auraFound then
+            -- If the aura is not found on the unit, consider it refreshable.
+            refreshableCount = refreshableCount + 1
+        end
+    end
+
+    -- Calculate elapsed time and add it to the profiling data
+    local timeSpent = debugprofilestop() - startTime
+    Hekili:AddProfileData("Refreshable", timeSpent)
+
+    return refreshableCount
+end
+
+```
+
+### `SPECFILE.lua`
+```
+-- Count of refreshable Garrotes
+spec:RegisterStateExpr( "refreshable_garrotes", function ()
+    return ns.refreshableAuraCount("garrote")
+end )
+
+-- Count of refreshable Ruptures
+spec:RegisterStateExpr( "refreshable_ruptures", function ()
+    return ns.refreshableAuraCount("rupture")
+end )
+```
