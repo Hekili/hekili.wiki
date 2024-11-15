@@ -52,41 +52,52 @@ This is the function that allows you to write stuff like this to have a function
 
 Theoretically, you can add any function you want.
 
-
 ```
-    local cpuProfileDB = {}
-    Hekili.CPUProfileResults = {}
-    
-    function Hekili:ProfileCPU( name, func )
-        -- Store the original function for reference
-        cpuProfileDB[ name ] = func
-    
-        -- Wrap the function to measure CPU time
-        self.CPUProfileResults[ name ] = { totalCPUTime = 0, calls = 0, maxCPU = 0, minCPU = math.huge }
-    
-        -- Redefine the function with a profiling wrapper
-        self[ name ] = function( ... )
-            local startCPU = debugprofilestop()
-            local result = { func( ... ) }
-            local endCPU = debugprofilestop()
-    
-            -- Calculate CPU time for this call
-            local cpuTime = endCPU - startCPU
-    
-            -- Update profiling data
-            local profileData = self.CPUProfileResults[name]
-            profileData.totalCPUTime = profileData.totalCPUTime + cpuTime
-            profileData.calls = profileData.calls + 1
-            profileData.maxCPU = math.max(profileData.maxCPU, cpuTime)
-            profileData.minCPU = math.min(profileData.minCPU, cpuTime)
-    
-            -- Return the original function's results
-            return unpack(result)
-        end
-    end
+            local cpuProfileDB = {}
+            Hekili.CPUProfileResults = {}
+        
+            function Hekili:ProfileCPU(name, func)
+                -- Store the original function for reference
+                print("Profiling function:", name)
+                cpuProfileDB[name] = func
+        
+                -- Initialize profiling data if it doesn’t already exist
+                if not self.CPUProfileResults[name] then
+                    self.CPUProfileResults[name] = {
+                        totalCPUTime = 0,
+                        calls = 0,
+                        maxCPU = 0,
+                        minCPU = math.huge
+                    }
+                end
+        
+                -- Redefine the function with a profiling wrapper
+                self[name] = function(...)
+                    local startCPU = debugprofilestop()
+                    local result = { func(...) }
+                    local endCPU = debugprofilestop()
+        
+                    -- Calculate CPU time for this call
+                    local cpuTime = endCPU - startCPU
+        
+                    -- Ensure profileData is available
+                    local profileData = self.CPUProfileResults[name]
+                    if profileData then
+                        profileData.totalCPUTime = profileData.totalCPUTime + cpuTime
+                        profileData.calls = profileData.calls + 1
+                        profileData.maxCPU = math.max(profileData.maxCPU, cpuTime)
+                        profileData.minCPU = math.min(profileData.minCPU, cpuTime)
+                    else
+                        self:Debug("Warning: profileData is nil for function " .. name)
+                    end
+        
+                    -- Return the original function's results
+                    return unpack(result)
+                end
+            end  
 ```
 
-### Function for storing data over time (live profiling), scalable
+### `Hekili:AddProfileData( name, timeSpent )` - Function for storing data over time (live profiling), scalable
 ```
 function Hekili:AddProfileData( name, timeSpent )
     self.ProfileResults = self.ProfileResults or {}
@@ -103,40 +114,54 @@ function Hekili:AddProfileData( name, timeSpent )
 end
 ```
 
-### Print Function for the profiler
+### `Hekili:PrintProfileSummary()` - Print Function for the profiler
 ```
 function Hekili:PrintProfileSummary()
     -- Ensure there is profiling data to print
     if not self.ProfileResults or next(self.ProfileResults) == nil then
         print("No profiling data recorded.")
-    else
-        -- Prepare a list of keys sorted by total time in descending order
-        local sortedEntries = {}
-        for name, data in pairs(self.ProfileResults) do
-            table.insert(sortedEntries, { name = name, data = data })
-        end
+        return
+    end
 
-        -- Sort by totalTime in descending order
-        table.sort(sortedEntries, function(a, b)
-            return a.data.totalTime > b.data.totalTime
-        end)
+    -- Prepare a list of keys sorted by total time in descending order
+    local sortedEntries = {}
+    for name, data in pairs(self.ProfileResults) do
+        table.insert(sortedEntries, { name = name, data = data })
+    end
 
-        -- Print the top 10 entries by total time
-        print("Top 10 APL Entries (Sorted by Total Time in Descending Order):")
-        for i = 1, math.min(10, #sortedEntries) do
-            local entry = sortedEntries[i]
-            local name = entry.name
-            local data = entry.data
+    -- Sort by totalTime in descending order
+    table.sort(sortedEntries, function(a, b)
+        return a.data.totalTime > b.data.totalTime
+    end)
+
+    -- General profiling summary
+    print("\nProfiling Summary:")
+    print(string.format("%-25s | %12s | %8s | %10s | %10s | %10s", "Function Name", "Total Time", "Calls", "Avg Time", "Max Time", "Min Time"))
+    print(string.rep("-", 85))
+
+    for _, entry in ipairs(sortedEntries) do
+        local name, data = entry.name, entry.data
+        local avg = data.totalTime / data.count
+        print(string.format("%-25s | %10.3f ms | %6d | %8.3f ms | %8.3f ms | %8.3f ms",
+            name, data.totalTime, data.count, avg, data.max, data.min))
+    end
+
+    -- Specific section for entries containing "reset" or "Reset"
+    print("\nReset Profiling Summary:")
+    print(string.format("%-25s | %12s | %8s | %10s | %10s | %10s", "Reset Entry", "Total Time", "Calls", "Avg Time", "Max Time", "Min Time"))
+    print(string.rep("-", 85))
+
+    for _, entry in ipairs(sortedEntries) do
+        local name, data = entry.name, entry.data
+        if name:match("[rR]eset") then  -- Match any entry containing "reset" or "Reset"
             local avg = data.totalTime / data.count
-            local pack, list, entryNumber = name:match("Conditions:(.-):(.-):(%d+)")
-            
-            print(string.format("Conditions: %s: %s - Total Time: %.1f ms | Calls: %d | Avg: %.3f ms | Max: %.3f ms | Min: %.3f ms",
-                list or "N/A", entryNumber or "N/A", data.totalTime, data.count, avg, data.max, data.min))
+            print(string.format("%-25s | %10.3f ms | %6d | %8.3f ms | %8.3f ms | %8.3f ms",
+                name, data.totalTime, data.count, avg, data.max, data.min))
         end
     end
 
-      -- Check for CPU profiling data
-      if Hekili.CPUProfileResults then
+    -- Check for CPU profiling data
+    if Hekili.CPUProfileResults then
         print("\nCPU Profile Summary:")
 
         -- Sort CPU profiling data by total CPU time in descending order
@@ -149,15 +174,24 @@ function Hekili:PrintProfileSummary()
             return a.data.totalCPUTime > b.data.totalCPUTime
         end)
 
-        -- Print the top entries by total CPU time
-        for i = 1, math.min(10, #cpuSortedEntries) do
+        -- Print all entries where the call count is greater than 0
+        for i = 1, #cpuSortedEntries do
             local entry = cpuSortedEntries[i]
             local funcName = entry.funcName
             local data = entry.data
-            local avgCPU = data.totalCPUTime / data.calls
 
-            print(string.format("Function: %s - Total CPU Time: %.1f ms | Calls: %d | Avg CPU: %.3f ms | Max CPU: %.3f ms | Min CPU: %.3f ms",
-                funcName, data.totalCPUTime, data.calls, avgCPU, data.maxCPU, data.minCPU))
+            if data.calls > 0 then  -- Only print entries with calls > 0
+                local avgCPU = data.totalCPUTime / data.calls
+
+                -- Top row: function name
+                print(string.format("Function: %-22s", funcName))
+
+                -- Second row: table format for profiling data
+                print(string.format("Calls | Total CPU Time |   Avg CPU   |   Max CPU   |   Min CPU"))
+                print(string.format(" %6d | %14.3f ms | %9.3f ms | %9.3f ms | %9.3f ms",
+                    data.calls, data.totalCPUTime, avgCPU, data.maxCPU, data.minCPU))
+                print(string.rep("-", 60))  -- Separator line for better readability
+            end
         end
     else
         print("No CPU profiling data recorded.")
@@ -167,19 +201,20 @@ function Hekili:PrintProfileSummary()
     if Hekili.Engine and Hekili.Engine.threadUpdates then
         local engineData = Hekili.Engine.threadUpdates
         print("\nEngine Thread Performance Summary:")
-        print(string.format("Updates Per Second: %.2f", engineData.updatesPerSec or 0))
-        print(string.format("Mean Clock Time: %.3f ms | Peak Clock Time: %.3f ms", engineData.meanClockTime or 0, engineData.peakClockTime or 0))
-        print(string.format("Mean Work Time: %.3f ms | Peak Work Time: %.3f ms", engineData.meanWorkTime or 0, engineData.peakWorkTime or 0))
-        print(string.format("Mean Frames: %.2f | Peak Frames: %.2f", engineData.meanFrames or 0, engineData.peakFrames or 0))
-        print(string.format("Total Wasted Time: %.3f ms | Peak Wasted Time: %.3f ms | Mean Wasted Time: %.3f ms",
-            engineData.totalWasted or 0, engineData.peakWasted or 0, engineData.meanWasted or 0))
+        print(string.format("%-25s |     %-4s |     %-4s", "Metric", "Mean", "Peak"))
+        print(string.rep("-", 55))  -- Reduced width for separator line
+        print(string.format("%-18s | %7.3f ms | %7.3f ms", "Mean Clock Time", engineData.meanClockTime or 0, engineData.peakClockTime or 0))
+        print(string.format("%-18s | %7.3f ms | %7.3f ms", "Mean Work Time", engineData.meanWorkTime or 0, engineData.peakWorkTime or 0))
+        print(string.format("%-20s | %7.3f    | %7.3f", "Mean Frames", engineData.meanFrames or 0, engineData.peakFrames or 0))
+        print(string.format("%-18s | %7.3f ms | %7.3f ms", "Total Wasted Time", engineData.totalWasted or 0, engineData.peakWasted or 0))
+        print(string.format("%-14s | %7.3f ms", "Mean Wasted Time", engineData.meanWasted or 0))
     else
         print("No engine performance data recorded.")
     end
 end
 ```
 
-### Clear data for print function
+### `Hekili:ClearProfileData()` - Clear data for print function
 ```
 -- Function to clear all profiling data
 function Hekili:ClearProfileData()
@@ -217,39 +252,9 @@ function Hekili:ClearProfileData()
     end
 end
 ```
-
-
-### `GetNextPrediction` Profile printer (real time instead of CPU time)
-```
-function Hekili:PrintNextPredictionProfile()
-    local data = self.NextPredictionProfile
-
-    if data.count == 0 then
-        print("No GetNextPrediction calls have been recorded.")
-        return
-    end
-
-    -- Calculate average time
-    local avgTime = data.totalTime / data.count
-
-    -- Print the results with combat status
-    print(string.format("GetNextPrediction - Total Time: %.4f ms, Calls: %d, Average Time per Call: %.4f ms %s", 
-        data.totalTime, data.count, avgTime, data.inCombat and "(In Combat)" or "(Out of Combat)"))
-end
-```
-### Clear data from `GetNextPrediction` Profile printer
-```
-function Hekili:ResetNextPredictionProfile()
-    self.NextPredictionProfile.totalTime = 0
-    self.NextPredictionProfile.count = 0
-    print("GetNextPrediction profiling data has been reset.")
-end
-```
-
 ## `Scripts.lua`
 ### Updated CheckScript with profiling for individual APL entries
 ```
-
 function scripts:CheckScript(scriptID, action, elem)
     -- Capture the action we're checking.
     local prev_action = state.this_action
