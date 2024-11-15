@@ -6,15 +6,13 @@ page to put things and stuff
     + [Clear the data after printing](#clear-the-data-after-printing)
   * [`Hekili.lua`](#-hekililua-)
     + [Updated `ProfileCPU` function](#updated--profilecpu--function)
-    + [Function for storing data over time (live profiling), scalable](#function-for-storing-data-over-time--live-profiling---scalable)
-    + [Print Function for the profiler](#print-function-for-the-profiler)
-    + [Clear data for print function](#clear-data-for-print-function)
-    + [`GetNextPrediction` Profile printer (real time instead of CPU time)](#-getnextprediction--profile-printer--real-time-instead-of-cpu-time-)
-    + [Clear data from `GetNextPrediction` Profile printer](#clear-data-from--getnextprediction--profile-printer)
+    + [`Hekili:AddProfileData( name, timeSpent )` - Function for storing data over time (live profiling), scalable](#-hekili-addprofiledata--name--timespent------function-for-storing-data-over-time--live-profiling---scalable)
+    + [`Hekili:PrintProfileSummary()` - Print Function for the profiler](#-hekili-printprofilesummary------print-function-for-the-profiler)
+    + [`Hekili:ClearProfileData()` - Clear data for print function](#-hekili-clearprofiledata------clear-data-for-print-function)
   * [`Scripts.lua`](#-scriptslua-)
     + [Updated CheckScript with profiling for individual APL entries](#updated-checkscript-with-profiling-for-individual-apl-entries)
-    + [`GetModifiers` with profiling](#-getmodifiers--with-profiling)
-    + [`GetConditionsAndValues` with profiling](#-getconditionsandvalues--with-profiling)
+- [Projects](#projects)
+  * [Track refreshable status of debuffs in real-time across all enemies](#track-refreshable-status-of-debuffs-in-real-time-across-all-enemies)
 
 # Profiling Code
 
