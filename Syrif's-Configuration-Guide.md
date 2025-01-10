@@ -166,19 +166,6 @@ Display mode
 
 ### Addon Performance
 
-I have gone back and forth on the performance settings a lot in the last few months, but these are my current recommendations.
-
-#### In-Combat Timer
-This setting controls how often the addon will _**force**_ an update. It already updates on important events like procs, but you can make it update on an interval outside of that. The default setting forces it up update every 0.25 seconds, aka 4 times per second. You can lower this to a maximum of 0.05 seconds, which is 20 times per second.
-
-In my opinion, the best thing to do is make it as low as you can _**without impacting performance on the rest of your game**_. If you lower this setting but your CPU can't keep up, it's kind of pointless and the addon won't seem any better. But if your rig doesn't suffer from lowering this, you may experience faster/smoother recommendations (in my experience). You will need to do this for each spec.
-
-<details> 
-  <summary>Where do I change it? </summary>
-   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/281a9d1f-0905-4b01-897a-58ed390e0615" alt="image"></p>
-
-</details>
-
 <details> 
   <summary>Some general tips on WoW CPU/fps performance? </summary>
    <br> <p><a href="https://www.youtube.com/watch?v=-vR6nJLLoe4">Watch this video by Quazii on WoW settings</a></p>
