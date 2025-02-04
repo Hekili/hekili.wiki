@@ -105,7 +105,7 @@ This line will tell the addon to look for and enter the sub-list called `st`, if
 -
 -
 
-4.  The **Profile** tab shows what was imported from SimulationCraft to build this priority.  There are often notes about changes that were made to adjust the priority to work in-game.  If you are well-versed in [SimulationCraft conditional expressions](https://github.com/simulationcraft/simc/wiki/Conditional-expressions), you could edit this profile directly and click **Accept** then **Import** to load changes all at once.  This explanation will demonstrate the **Action Lists** section instead.
+4.  The **Profile** tab shows what was imported from SimulationCraft to build this priority.  There are often notes about changes that were made to adjust the priority to work in-game.  If you are well-versed in [SimulationCraft conditional expressions](https://github.com/simulationcraft/simc/wiki/Action-List-Conditional-Expressions), you could edit this profile directly and click **Accept** then **Import** to load changes all at once.  This explanation will demonstrate the **Action Lists** section instead.
 
 5.  Click the **Action Lists** tab.  You will be down the first entry in the *default* **Action List**.  Both *default* and *precombat* are built in lists that the addon uses internally.  Before combat, the addon will review *precombat* list for recommendations first, then move onto the *default* list and any additional lists that are run/called from there.  In combat, the addon will mostly ignore the *precombat* list, unless there are essential abilities included -- things like maintenance buffs that you wouldn't want to drop during a raid fight and then leave off for the rest of the fight.
 
