@@ -9,6 +9,7 @@
 * [Macro Guide](https://github.com/Hekili/hekili/wiki/Hekili,-Macros-and-You)
 * [WIP: Customizing the APL](https://github.com/Hekili/hekili/wiki/Customizing-A-Hekili-Priority)
 * [Report an issue](https://github.com/Hekili/hekili/wiki/Report-An-Issue)
+* [Project List](https://github.com/Hekili/hekili/wiki/Developer-Stuff)
 * [Advanced Technical Info](https://github.com/Hekili/hekili/wiki/Advanced-Technical-Info)
 * [WIP: Spec tier list](https://github.com/Hekili/hekili/wiki/Specialization-Tier-List)
 * [Support this Addon](https://github.com/Hekili/hekili/wiki/Support-the-Developer-and-Addon!)
