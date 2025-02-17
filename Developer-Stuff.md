@@ -1,4 +1,23 @@
 # Projects / TODO List
+- [Projects / TODO List](#projects---todo-list)
+  * [Track refreshable status of debuffs in real-time across all enemies](#track-refreshable-status-of-debuffs-in-real-time-across-all-enemies)
+  * [Priority View that shows all abilities/items that are actually used in that priority.](#priority-view-that-shows-all-abilities-items-that-are-actually-used-in-that-priority)
+  * [Persistent List Insertions](#persistent-list-insertions)
+  * [Ability Modifiers](#ability-modifiers)
+  * [Ability Handlers](#ability-handlers)
+  * [In-game spell names](#in-game-spell-names)
+  * [Global item / trinket toggle](#global-item---trinket-toggle)
+  * [Sandbox encounter timer system](#sandbox-encounter-timer-system)
+  * [Make Fire mage great again (projectiles)](#make-fire-mage-great-again--projectiles-)
+  * [More Weakaura hooks](#more-weakaura-hooks)
+  * [In-game tutorial/walkthrough via dialogue boxes](#in-game-tutorial-walkthrough-via-dialogue-boxes)
+  * [More target count options](#more-target-count-options)
+  * [Macro'd cooldowns](#macro-d-cooldowns)
+  * [More visual indicators](#more-visual-indicators)
+  * [More snapshot output](#more-snapshot-output)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Track refreshable status of debuffs in real-time across all enemies
 Has a lot of potential, needs work.
 ### Targets.lua
