@@ -138,3 +138,59 @@ Allow users to input their own timers for an NPC / encounter ID and have this ti
 ## Make Fire mage great again (projectiles)
 ## More Weakaura hooks
 ## In-game tutorial/walkthrough via dialogue boxes
+## More target count options
+- Such as a "max" number of targets, or a N-target display
+## Macro'd cooldowns
+## More visual indicators
+## More snapshot output
+### Flags
+- Hero Tree Selection
+- combat status / timer
+### Per-Recommendation
+- When an ability is chosen, list some of the effects that will happen via handler
+Example for Beast Mastery Cobra Shot
+```LUA
+        handler = function ()
+
+            if talent.dire_summons.enabled then reduceCooldown( "howl_of_the_pack_leader", 1 ) end
+
+            if talent.serpentine_rhythm.enabled then
+                if buff.serpentine_rhythm.stacks == 3 then
+                    removeBuff( "serpentine_rhythm" )
+                    applyBuff( "serpentine_blessing" )
+                else addStack( "serpentine_rhythm" )
+                end
+            end
+
+            if talent.barbed_scales.enabled then
+                gainChargeTime( "barbed_shot", 2 )
+            end
+
+            if talent.killer_cobra.enabled and buff.bestial_wrath.up then setCooldown( "kill_command", 0 ) end
+
+            -- Legacy / PvP Stuff
+            if debuff.concussive_shot.up then debuff.concussive_shot.expires = debuff.concussive_shot.expires + 3 end
+            if set_bonus.tier30_4pc > 0 then reduceCooldown( "bestial_wrath", 1 ) end
+        end,
+    },
+```
+The snapshot output may say something like
+```
+Cobra shot was chosen
+    Handler Analysis
+            if talent.dire_summons.enabled[true] then reduceCooldown( "howl_of_the_pack_leader", 1 ) end
+            if talent.serpentine_rhythm.enabled[false] then
+                if buff.serpentine_rhythm.stacks == 3 then
+                    removeBuff( "serpentine_rhythm" )
+                    applyBuff( "serpentine_blessing" )
+                else addStack( "serpentine_rhythm" )
+                end
+            end
+            if talent.barbed_scales.enabled[true] then
+                gainChargeTime( "barbed_shot", 2 )
+            end
+            if talent.killer_cobra.enabled and buff.bestial_wrath.up[false] then setCooldown( "kill_command", 0 ) end
+    Effects applied by this action
+            reduceCooldown( "howl_of_the_pack_leader", 1 )
+            gainChargeTime( "barbed_shot", 2 )
+```
