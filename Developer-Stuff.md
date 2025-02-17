@@ -1,4 +1,5 @@
 # Projects / TODO List
+## Table of Contents
 - [Projects / TODO List](#projects---todo-list)
   * [Track refreshable status of debuffs in real-time across all enemies](#track-refreshable-status-of-debuffs-in-real-time-across-all-enemies)
   * [Priority View that shows all abilities/items that are actually used in that priority.](#priority-view-that-shows-all-abilities-items-that-are-actually-used-in-that-priority)
