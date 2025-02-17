@@ -15,7 +15,7 @@
   * [Macro'd cooldowns](#macro-d-cooldowns)
   * [More visual indicators](#more-visual-indicators)
   * [More snapshot output](#more-snapshot-output)
-
+  * [More snapshot output](#more-snapshot-output)
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Track refreshable status of debuffs in real-time across all enemies
@@ -213,3 +213,15 @@ Cobra shot was chosen
             reduceCooldown( "howl_of_the_pack_leader", 1 )
             gainChargeTime( "barbed_shot", 2 )
 ```
+## Auto-Removal of useless variables
+Example: Unholy DK
+
+```
+actions+=/mind_freeze
+## actions+=/variable,name=st_planning,op=set,value=active_enemies=1
+## actions+=/variable,name=adds_remain,op=set,value=active_enemies>1
+```
+Replace `st_planning` with `active_enemies=1`
+Replace `adds_remain` with `active_enemies>1`
+
+Currently this is done manually, and occasionally gets overwritten. Make specific cases in the SIMC importer function to translate them inside the addon?
