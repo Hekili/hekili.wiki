@@ -15,7 +15,8 @@
   * [Macro'd cooldowns](#macro-d-cooldowns)
   * [More visual indicators](#more-visual-indicators)
   * [More snapshot output](#more-snapshot-output)
-  * [Auto-Removal of useless variables](#more-snapshot-output)
+  * [Auto-Removal of useless variables](https://github.com/Hekili/hekili/wiki/Developer-Stuff#auto-removal-of-useless-variables)
+
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 ## Track refreshable status of debuffs in real-time across all enemies
