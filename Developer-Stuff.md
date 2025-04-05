@@ -227,3 +227,57 @@ Replace `st_planning` with `active_enemies=1`
 Replace `adds_remain` with `active_enemies>1`
 
 Currently this is done manually, and occasionally gets overwritten. Make specific cases in the SIMC importer function to translate them inside the addon?
+
+
+### MRT hook?
+```
+function Hekili:ParseMRTCooldownSchedule()
+    if not VMRT or not VMRT.Note or not VMRT.Note.SelfText then return end
+
+    local note = VMRT.Note.SelfText
+    self.MRTCooldownToggles = {}
+
+    for line in note:gmatch("[^\r\n]+") do
+        local timeStr, content = line:match("{time:(%d+:%d+)}%s*%-%s*(Hekili:cds_[a-z]+)")
+        if timeStr and content then
+            local mins, secs = timeStr:match("(%d+):(%d+)")
+            local totalTime = tonumber(mins) * 60 + tonumber(secs)
+
+            local state = content:match("cds_(on)") and "on" or
+                          content:match("cds_(off)") and "off" or nil
+
+            if state then
+                table.insert(self.MRTCooldownToggles, {
+                    time = totalTime,
+                    state = state,
+                    triggered = false
+                })
+            end
+        end
+    end
+
+    table.sort(self.MRTCooldownToggles, function(a, b) return a.time < b.time end)
+end
+
+function Hekili:EvaluateMRTCooldownToggles()
+    if not self.MRTCooldownToggles or not self.EncounterStartTime then return end
+
+    local elapsed = GetTime() - self.EncounterStartTime
+
+    for _, entry in ipairs(self.MRTCooldownToggles) do
+        if not entry.triggered and elapsed >= entry.time then
+            self:FireToggle("cooldowns", entry.state)
+            entry.triggered = true
+        end
+    end
+end
+
+function Hekili.EvalScript( str )
+    local func, err = loadstring( "return " .. str )
+    if not func then return false, err end
+
+    setfenv( func, state ) -- optional sandboxing
+    local ok, result = pcall( func )
+    return ok and result
+end
+```
