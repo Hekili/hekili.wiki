@@ -3,6 +3,7 @@
 * [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started)
 * [FAQ & Common Issues](https://github.com/Hekili/hekili/wiki/Frequently-Asked-Questions)
   * [How do I ...](https://github.com/Hekili/hekili/wiki/How-do-I-...)
+  * [In-Game performance issues](https://github.com/Hekili/hekili/wiki/In%E2%80%90Game-Performance-Issues)
 * Community-Created Content
   * [Syrif's Configuration Guide](https://github.com/Hekili/hekili/wiki/Syrif's-Configuration-Guide)
   * [Weakaura UIs for Hekili](https://github.com/Hekili/hekili/wiki/Weakauras-and-UIs)
