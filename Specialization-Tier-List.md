@@ -1,7 +1,7 @@
 # Syrif's unofficial tier list
 
-* S: Follows the sim APLs incredibly well in all situations
-* A: Follows the sim APLs very well, but maybe not in _**every**_ situation
+* S: Follows the sim APLs very accurately in all situations
+* A: Follows the sim APLs very accurately, but maybe not in _**every**_ situation
 * B: Can struggle more with complex scenarios like m+ and may require more fiddling to achieve purple-orange parse in mythic raid or do high keys
 * F: I hate fire mage
 
