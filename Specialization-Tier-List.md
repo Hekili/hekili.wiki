@@ -1,5 +1,21 @@
-# Hello, I am the tier list. Yes I am up to date for TWW.
+# Syrif's unofficial tier list
 
+* S: Follows the sim APLs incredibly well in all situations
+* A: Follows the sim APLs very well, but maybe not in _**every**_ situation
+* B: Can struggle more with complex scenarios like m+ and may require more fiddling to achieve purple-orange parse in mythic raid or do high keys
+* F: I hate fire mage
+
+Tier | Specializations
+--- | ---
+S | Assassination, Feral, Retribution, Outlaw, Fury, Marksmanship, Survival, Beast Mastery, Arms, Shadow
+A | Frost Mage, Frost DK, Windwalker, Subtlety,  Devastation, Enhancement, Unholy
+B | Arcane, Balance, Augmentation, Elemental, Demonology, Destruction, Havoc, Affliction,
+C | 
+F-- | Fire mage 🤮
+
+
+
+# The "official" tier list
 **Note**:  Thanks to [@PandaTVoce](https://twitter.com/PandaTVoce/) / [Twitch](http://twitch.tv/pandatv) for supporting the upkeep of this article.
 
 ## Which Specializations Work Best with Hekili?
