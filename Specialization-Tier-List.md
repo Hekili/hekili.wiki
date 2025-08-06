@@ -7,8 +7,8 @@
 
 Tier | Specializations
 --- | ---
-S | Assassination, Feral, Retribution, Outlaw, Fury, Marksmanship, Survival, Beast Mastery, Arms, Shadow
-A | Frost Mage, Frost DK, Windwalker, Subtlety,  Devastation, Enhancement, Unholy
+S | Assassination, Feral, Retribution, Outlaw, Fury, Marksmanship, Survival, Beast Mastery, Arms, Shadow, Frost DK
+A | Frost Mage, Windwalker, Subtlety, Devastation, Enhancement, Unholy
 B | Arcane, Balance, Augmentation, Elemental, Demonology, Destruction, Havoc, Affliction,
 C | 
 F-- | Fire mage 🤮
