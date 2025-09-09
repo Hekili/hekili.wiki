@@ -154,12 +154,11 @@ Display mode
 
 # Configuration & Settings
 ### Trinkets
-- Turn off most trinkets (under the `Gear and Items` tab), unless you need to do something really specific with a trinket such as puzzlebox
+- Turn off trinkets (under the `Gear and Items` tab), unless you need to do something really specific with a trinket such as puzzlebox
  - Most trinkets will be macro'd to your CDs anwyays, so this just makes noise in the rotation bar by leaving it on. 
- - Unfortunately you need to do it per-trinket-per-spec, or turn off items completely in the action list.
 <details> 
   <summary>How to turn off items/trinkets </summary>
-   <br> <p><img src="https://github.com/Hekili/hekili/assets/139663837/0620de38-de8b-4b10-a3b5-7a456aa8bae7" alt="image"></p>
+   <br> <p><img src="https://github.com/user-attachments/assets/58dae5a3-0d5e-4ab9-9846-1e8c6d3ff927" alt="image"></p>
 </details>
 
 ***
@@ -171,20 +170,12 @@ Display mode
    <br> <p><a href="https://www.youtube.com/watch?v=-vR6nJLLoe4">Watch this video by Quazii on WoW settings</a></p>
 </details>
 
-#### Spellqueuewindow
-- Set your spell queue window to ping + 150 as a baseline, adjust as necessary until it feels natural and you're able to change your globals "at the last second"
- - You can use [this weakaura](<https://wago.io/8g88Gj3sn>) or alternatively [this guide](<http://thedefiantguild.com/forums/discussion/15431.html>) to set the window
- - with a fast reaction time, this can allow you to apply last-second Hekili recommendations, and will make proc-heavy specs feel better.
- - with too small of a window, you may miss out on GCDs over the course of a fight
- - with too big of a window, you may cast the wrong spell when trying to react to a proc at the last moment
-
 ***
 
 ### Subjective settings
 #### Core Spec Options
 - `SPEC`  -> `Core` tab
  - Read your spec options and see what makes sense for you. Try out different ones.
- - You may find suggestions for your spec [here](https://github.com/Hekili/hekili/wiki/Spec%E2%80%90Specific-Recommendations)
 
 #### Targeting
 For dot/ranged classes, you may need to play with **SPEC -> Targeting** to get it feeling right. Personally I turned target swaps off on my shadowpriest, but left them on with my feral. You'll figure out what feels right for you.
@@ -222,12 +213,7 @@ I recommend starting with these settings, and adjust until it feels right for yo
 
 ***
 
-### Macros/Keybinds
-
--  Toggle "funnel" mode on/off for specs such as Sub Rogue
- -  `/hek set priority_rotation`
-
-#### Cooldown Toggling - AKA, the Hekili Cheatcode
+### Cooldown Toggling - AKA, the Hekili Cheatcode
 - **VERY IMPORTANT**: Under the `toggles`, you should keybind `Cooldowns` to something you can use easily.
  - I left mine as the default alt-shift-r, personally. There is also a [clickable weakaura](<https://wago.io/HekiliToggles>) for it
  - If you're at the end of a pack, a boss is about to phase, or you need to hold cooldowns, TOGGLE THEM so you don't send them like an idiot. Then turn it back on when it's time. 
