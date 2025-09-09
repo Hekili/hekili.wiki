@@ -6,7 +6,7 @@ Hekili is a priority helper addon for **World of Warcraft** that can make recomm
 
 
 > [!NOTE]  
-> All <img src="https://github.com/syrifgit/hekili/assets/139663837/fb61903c-829f-4abe-bd46-445ed749da61" alt="drawing" width="15"/> DPS and <img src="https://github.com/syrifgit/hekili/assets/139663837/091f5f66-612f-452a-bdf8-ceca59607155" alt="drawing" width="15"/> Tank specializations are currently supported. You _**can**_ use this addon with healer specializations, but it will _only_ help with your damage rotation.
+> All 🗡️DPS and 🛡️Tank specializations are currently supported. You _**can**_ use this addon with healer specializations, but it will _only_ help with your damage rotation.
 
 
 ## Demonstration
@@ -15,7 +15,6 @@ Click to watch some video demonstration / showcase from one of our community mem
 
 * Shadowpriest Demo: [+28 Ataldazar](https://youtu.be/V9Z5AFM_tT4)
 * BM Hunter Demo: [Mythic Smolderon Prog Kill](https://www.youtube.com/watch?v=4AIcN8xH-ZE)
-
 
 ## Installing
 The addon must be installed in your `World of Warcraft\_retail_\Interface\AddOns` folder.  You can download the addon from [Curse](https://curseforge.com/wow/addons/hekili), [WoW Interface](https://www.wowinterface.com/downloads/info24608-Hekili-PriorityHelperforBattleforAzeroth.html), or from the [Releases](https://github.com/Hekili/hekili/releases) section on GitHub.
