@@ -22,4 +22,4 @@ The addon must be installed in your `World of Warcraft\_retail_\Interface\AddOns
 For more details on what you should know when first using the addon, see [Getting Started](https://github.com/Hekili/hekili/wiki/Getting-Started).
 
 ## Discord Community
-[<img src="https://github.com/syrifgit/hekili/assets/139663837/becd1d71-2020-400c-94d2-835dd777e2ee" width="200">](https://discord.gg/3cCTFxM)
+[<img src="https://github.com/user-attachments/assets/14c815fa-5b0d-4e91-88e7-af456abb6ac5" width="200">](https://discord.gg/3cCTFxM)
